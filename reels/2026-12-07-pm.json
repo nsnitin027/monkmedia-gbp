@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-07",
+  "slot": "pm",
+  "topic": "Google Ads pe paisa jal raha hai, leads nahi — 3 wajah",
+  "scenes": [
+    {"type": "statement", "voice": ["[en:Google Ads] पे पैसा लगाया, क्लिक भी आए,", "पर फोन, एक बार भी नहीं बजा?"],
+     "lines": ["Google Ads pe paisa lagaya,", "clicks bhi aaye..."], "big": ["PAR CALL", "ZERO?"]},
+    {"type": "pains", "voice": ["हर दिन का बजट, दोपहर तक खत्म हो जाता है, पर एक भी कॉल नहीं?", "रिपोर्ट में क्लिक बढ़ते दिखते हैं, पर दुकान में ग्राहक नहीं बढ़ते?"],
+     "title": ["Kya aapke saath", "bhi yahi hua?"], "cards": [["Roz ka budget", "dopahar tak khatam...", "Calls: 0"], ["Report mein clicks", "badhte dikhte hain...", "Customer: 0"]]},
+    {"type": "twist", "voice": ["सच ये है, गलती [en:Google Ads] में नहीं, उसकी सेटिंग में है।", "ये रहीं, तीन बड़ी वजह।"],
+     "l1": "Problem", "struck": "GOOGLE ADS mein", "l2": "Setup mein hai", "big": ["3 BADI", "WAJAH"]},
+    {"type": "card", "voice": ["पहली वजह, गलत लोग क्लिक कर रहे हैं। [en:negative keywords] नहीं डाले, तो फ्री या नौकरी ढूंढने वाले भी क्लिक करते हैं, और पैसा कटता है।"],
+     "num": "01", "title": ["Galat log", "click kar rahe"], "bullets": ["Negative keywords nahi", "'free', 'job' wale bhi aaye", "Har click ka paisa kata"]},
+    {"type": "card", "voice": ["दूसरी वजह, ऐड से ग्राहक सीधे [en:homepage] पे जाता है। वहां ना ऑफर दिखता है, ना कॉल का बटन, तो वो वापस चला जाता है।"],
+     "num": "02", "title": ["Ad ka click", "homepage pe"], "bullets": ["Offer kahin dikhta nahi", "Call button chhupa hua", "Customer wapas chala gaya"]},
+    {"type": "card", "voice": ["तीसरी वजह, किस ऐड से कॉल आई, ये पता ही नहीं। [en:tracking] नहीं है, तो बजट अंदाजे से लगता है, और खराब ऐड्स चलते रहते हैं।"],
+     "num": "03", "title": ["Kaunsa ad call laaya,", "pata hi nahi"], "bullets": ["Conversion tracking off", "Budget andaaze se", "Kharab ads chalte rahe"]},
+    {"type": "card", "voice": ["तो करना क्या है? [en:negative keywords] डालो, ऐड को सही पेज पे भेजो, और कॉल [en:tracking] लगाओ।"],
+     "tone": "good", "title": ["Toh karna", "kya hai?"], "bullets": ["Negative keywords daalo", "Ad ko sahi page pe bhejo", "Call tracking lagao"]},
+    {"type": "statement", "voice": ["अब सच बताइए, आपके ऐड्स से कॉल आती हैं, या नहीं?", "कमेंट में लिखो, हां, या ना।"],
+     "lines": ["Sach batao...", "aapke ads se calls aati hain?"], "big": ["HAAN", "YA NA?"], "sub": "Comment mein likho"},
+    {"type": "cta", "q": ["Ads ke saath FREE", "SEO audit bhi?"]}
+  ]
+}
