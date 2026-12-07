@@ -1,2 +1,5 @@
 tools/node_modules/
 tools/_render.html
+reels/tools/_work/
+reels/tools/_voice/
+reels/tools/__pycache__/

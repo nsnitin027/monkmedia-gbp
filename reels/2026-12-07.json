@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-07",
+  "topic": "Google pe business nahi dikhta — 3 galtiyan",
+  "scenes": [
+    {"type": "search", "voice": ["क्या आपका बिजनेस, गूगल पे दिखता ही नहीं?", "कस्टमर, गूगल पे सर्च करता है, और कॉल सीधा आपके कंपीटीटर को जाती है।"],
+     "line1": "Google pe aapka", "line2": "business", "big1": "DIKHTA HI", "big2": "NAHI?", "query": "best cafe near me",
+     "results": [["Competitor Cafe", "4.8"], ["Competitor Bistro", "4.6"], ["Competitor Bakers", "4.5"]], "missing": ["Aapka business?", "Kahin nahi"]},
+    {"type": "pains", "voice": ["हर महीने हजारों रुपये, ऐड्स पे जा रहे हैं, पर लीड्स नहीं आ रहीं?", "इंस्टाग्राम पे रोज पोस्ट डालते हो, पर एक भी इंक्वायरी नहीं?"],
+     "title": ["Kya ye aapki", "kahani hai?"], "cards": [["Har mahine ads pe", "hazaron rupaye...", "Leads: 0"], ["Insta pe roz", "posts daalte ho...", "Enquiry: 0"]]},
+    {"type": "twist", "voice": ["तो प्रॉब्लम आपके बिजनेस में नहीं, आपकी ऑनलाइन पहचान में है।", "ये रहीं, तीन बड़ी गलतियां।"],
+     "l1": "Problem aapke", "struck": "BUSINESS mein", "l2": "Online pehchaan mein hai", "big": ["3 BADI", "GALTIYAN"]},
+    {"type": "card", "voice": ["पहली गलती, गूगल बिजनेस प्रोफाइल अधूरा है। पुरानी फोटो, रिव्यू का कोई जवाब नहीं, और महीनों से कोई पोस्ट नहीं।"],
+     "num": "01", "title": ["Google Business", "Profile adhoora"], "bullets": ["Purani photos", "Reviews ka reply nahi", "Mahino se koi post nahi"]},
+    {"type": "card", "voice": ["दूसरी गलती, वेबसाइट धीमी है, और मोबाइल पे ठीक से खुलती नहीं। कस्टमर बस तीन सेकंड रुकेगा, फिर वापस चला जाएगा।"],
+     "num": "02", "title": ["Website slow,", "mobile pe kharab"], "bullets": ["Mobile pe theek se nahi khulti", "Customer sirf 3 sec rukega", "Phir... wapas chala gaya"]},
+    {"type": "card", "voice": ["तीसरी गलती, लोकल कीवर्ड ही नहीं हैं। सिर्फ बेस्ट सर्विस लिखने से, गूगल को पता ही नहीं चलता, कि आप सोनीपत में हो।"],
+     "num": "03", "title": ["Local keywords", "gayab"], "bullets": ["Sirf 'best service' likha", "'Sonipat' kahin nahi", "Google confuse"]},
+    {"type": "numbers", "voice": ["अब ईमानदारी से बताइए, इनमें से कितनी गलतियां आप कर रहे हो? कमेंट में नंबर लिखो, एक, दो, या तीनों?"],
+     "pre": "Sach batao...", "big": "KITNI GALTIYAN", "sub": "aap kar rahe ho?", "ask": "Comment mein number likho", "options": ["1", "2", "3"], "after": "ya teeno?"},
+    {"type": "cta", "q": ["Chahiye FREE", "SEO audit?"]}
+  ],
+  "caption": "(see posts log)"
+}

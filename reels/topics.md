@@ -1,0 +1,13 @@
+# Reel topics (one per day, top to bottom)
+- Google pe business nahi dikhta — 3 galtiyan [done 2026-12-07]
+- Google Ads pe paisa jal raha hai, leads nahi — 3 wajah
+- Website hai par call nahi aati — 3 cheezein jo missing hain
+- Google reviews ka jawab dena kyun zaroori hai
+- ChatGPT / AI search mein aapka business kyun nahi aata (AI SEO / GEO)
+- Instagram pe roz post, phir bhi enquiry zero — kya galat hai
+- "Near me" search mein top 3 kaise aayein (Google Maps)
+- Sasta website vs kaam ki website — fark kya hai
+- Meta ads boost button vs proper ads campaign
+- SEO mein result kitne time mein aata hai — sach
+- Competitor aage kyun hai — 3 cheezein check karo
+- WhatsApp button aur call button — website pe kyun zaroori
