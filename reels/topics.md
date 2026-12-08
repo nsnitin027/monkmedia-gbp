@@ -1,7 +1,7 @@
 # Reel topics (one per day, top to bottom)
 - Google pe business nahi dikhta — 3 galtiyan [done 2026-12-07]
 - Google Ads pe paisa jal raha hai, leads nahi — 3 wajah [done 2026-12-07-pm]
-- Website hai par call nahi aati — 3 cheezein jo missing hain
+- Website hai par call nahi aati — 3 cheezein jo missing hain [done 2026-12-08-am]
 - Google reviews ka jawab dena kyun zaroori hai
 - ChatGPT / AI search mein aapka business kyun nahi aata (AI SEO / GEO)
 - Instagram pe roz post, phir bhi enquiry zero — kya galat hai
