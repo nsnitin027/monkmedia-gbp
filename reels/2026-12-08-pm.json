@@ -1,0 +1,164 @@
+{
+ "date": "2026-12-08",
+ "slot": "pm",
+ "topic": "Google reviews ka jawab dena kyun zaroori hai",
+ "bpm": 96,
+ "scenes": [
+  {
+   "type": "search",
+   "voice": [
+    "गूगल पे रिव्यू तो आते हैं, पर क्या आपने कभी उनका जवाब दिया?",
+    "नया ग्राहक सर्च करता है, रिव्यू पढ़ता है, और देखता है, कि दुकान वाला सुनता भी है या नहीं।"
+   ],
+   "line1": "Google pe reviews aaye...",
+   "line2": "par kya aapne",
+   "big1": "JAWAB",
+   "big2": "DIYA?",
+   "query": "best salon near me",
+   "results": [
+    [
+     "Competitor Salon",
+     "4.7"
+    ],
+    [
+     "Competitor Studio",
+     "4.6"
+    ],
+    [
+     "Competitor Parlour",
+     "4.5"
+    ]
+   ],
+   "missing": [
+    "Aapke reviews?",
+    "Reply: 0"
+   ]
+  },
+  {
+   "type": "pains",
+   "voice": [
+    "अच्छे रिव्यू पड़े हैं, पर किसी का धन्यवाद तक नहीं किया?",
+    "एक खराब रिव्यू आया, और आपने सोचा, छोड़ो, कौन पढ़ता है?"
+   ],
+   "title": [
+    "Kya aapke saath",
+    "bhi yahi hai?"
+   ],
+   "cards": [
+    [
+     "Achhe reviews pade hain,",
+     "thank you bhi nahi...",
+     "Reply: 0"
+    ],
+    [
+     "Ek kharab review aaya,",
+     "socha 'chhodo'...",
+     "Jawab: 0"
+    ]
+   ]
+  },
+  {
+   "type": "twist",
+   "voice": [
+    "सच ये है, रिव्यू सिर्फ स्टार नहीं हैं, आपका जवाब भी नया ग्राहक पढ़ता है।",
+    "ये रहीं, तीन आम गलतियां।"
+   ],
+   "l1": "Review mein sirf",
+   "struck": "STARS",
+   "nahi": "NAHI",
+   "l2": "Aapka jawab bhi padha jaata hai",
+   "big": [
+    "3 AAM",
+    "GALTIYAN"
+   ]
+  },
+  {
+   "type": "card",
+   "voice": [
+    "पहली गलती, जवाब ही नहीं देना। ग्राहक को लगता है, यहां कोई सुनता ही नहीं।"
+   ],
+   "num": "01",
+   "title": [
+    "Reviews ka",
+    "jawab hi nahi"
+   ],
+   "bullets": [
+    "Mahino se koi reply nahi",
+    "Lagta hai koi sunta nahi",
+    "Naya customer ruk gaya"
+   ]
+  },
+  {
+   "type": "card",
+   "voice": [
+    "दूसरी गलती, खराब रिव्यू पे गुस्सा, या बहस। वो जवाब, हर नया ग्राहक पढ़ता है, और डर जाता है।"
+   ],
+   "num": "02",
+   "title": [
+    "Kharab review pe",
+    "gussa ya behas"
+   ],
+   "bullets": [
+    "Customer se behas",
+    "Sab log padhte hain",
+    "Bharosa toot gaya"
+   ]
+  },
+  {
+   "type": "card",
+   "voice": [
+    "तीसरी गलती, हर रिव्यू पे एक ही कॉपी किया हुआ, थैंक यू। लगता है, मशीन जवाब दे रही है।"
+   ],
+   "num": "03",
+   "title": [
+    "Har jagah same",
+    "copy-paste reply"
+   ],
+   "bullets": [
+    "Sirf 'Thank you'",
+    "Naam tak nahi liya",
+    "Machine jaisa lagta hai"
+   ]
+  },
+  {
+   "type": "card",
+   "voice": [
+    "तो करना क्या है? हर रिव्यू का जल्दी जवाब दो, ग्राहक का नाम लो, और खराब रिव्यू पे, शांति से माफी, और हल बताओ।"
+   ],
+   "tone": "good",
+   "title": [
+    "Toh karna",
+    "kya hai?"
+   ],
+   "bullets": [
+    "Har review ka jaldi reply",
+    "Customer ka naam lo",
+    "Kharab review: maafi + hal"
+   ]
+  },
+  {
+   "type": "numbers",
+   "voice": [
+    "अब सच बताइए, आपने आखिरी बार, रिव्यू का जवाब कब दिया था?",
+    "कमेंट में लिखो, आज, इस महीने, या कभी नहीं।"
+   ],
+   "pre": "Sach batao...",
+   "big": "AAKHRI REPLY KAB?",
+   "sub": "Google review pe",
+   "ask": "Comment mein likho",
+   "options": [
+    "AAJ",
+    "MAHINA",
+    "NEVER"
+   ],
+   "after": "sach-sach likhna"
+  },
+  {
+   "type": "cta",
+   "q": [
+    "Google profile ka FREE",
+    "SEO audit chahiye?"
+   ]
+  }
+ ]
+}
