@@ -3,7 +3,7 @@
 - Google Ads pe paisa jal raha hai, leads nahi — 3 wajah [done 2026-12-07-pm]
 - Website hai par call nahi aati — 3 cheezein jo missing hain [done 2026-12-08-am]
 - Website pe 6 cheezein jo call laati hain (hub style, same theme as 12-08-am) [done 2026-12-09-am, pre-scheduled]
-- Google reviews ka jawab dena kyun zaroori hai
+- Google reviews ka jawab dena kyun zaroori hai [done 2026-12-08-pm]
 - ChatGPT / AI search mein aapka business kyun nahi aata (AI SEO / GEO)
 - Instagram pe roz post, phir bhi enquiry zero — kya galat hai
 - "Near me" search mein top 3 kaise aayein (Google Maps)
