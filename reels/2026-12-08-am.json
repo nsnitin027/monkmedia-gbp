@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-08",
+  "slot": "am",
+  "topic": "Website hai par call nahi aati — 3 cheezein jo missing hain",
+  "bpm": 108,
+  "scenes": [
+    {"type": "statement", "voice": ["लोग आपकी वेबसाइट खोलते हैं, पढ़ते हैं,", "पर फोन क्यों नहीं करते?"],
+     "lines": ["Log website kholte hain,", "padhte hain..."], "big": ["PAR CALL", "KYUN NAHI?"]},
+    {"type": "pains", "voice": ["पैसे देकर वेबसाइट बनवाई, पर महीने में एक भी इंक्वायरी नहीं आई?", "विजिटर आते हैं, थोड़ा देखते हैं, और चुपचाप चले जाते हैं?"],
+     "title": ["Kya aapke saath", "bhi aisa hota hai?"], "cards": [["Paise dekar website", "banwayi...", "Enquiry: 0"], ["Visitors aate hain,", "dekhte hain...", "Calls: 0"]]},
+    {"type": "twist", "voice": ["असल में, कमी वेबसाइट के डिजाइन में नहीं, उसमें गायब चीजों में है।", "ये रहीं, तीन चीजें जो गायब हैं।"],
+     "l1": "Kami aapke", "struck": "DESIGN mein", "l2": "Gayab cheezon mein hai", "big": ["3 CHEEZEIN", "GAYAB"]},
+    {"type": "card", "voice": ["पहली चीज, एक टैप में कॉल या [en:WhatsApp] का बटन। नंबर नीचे कहीं छुपा है, तो ग्राहक ढूंढेगा नहीं।"],
+     "num": "01", "title": ["Call aur WhatsApp", "button gayab"], "bullets": ["Number neeche chhupa hai", "Ek tap mein call nahi", "Customer dhoondhega nahi"]},
+    {"type": "card", "voice": ["दूसरी चीज, भरोसा। असली फोटो, ग्राहकों के रिव्यू, और आपका पूरा पता। ये नहीं दिखे, तो लोग डरते हैं।"],
+     "num": "02", "title": ["Bharosa dikhta", "hi nahi"], "bullets": ["Asli photos nahi", "Customer reviews nahi", "Pura address nahi"]},
+    {"type": "card", "voice": ["तीसरी चीज, साफ बात। पहली नजर में ही पता चले, कि आप क्या करते हो, और ग्राहक को अब क्या करना है।"],
+     "num": "03", "title": ["Pehli nazar mein", "baat saaf nahi"], "bullets": ["Aap kya karte ho? Confuse", "Koi clear offer nahi", "Agla step kya hai? Pata nahi"]},
+    {"type": "card", "voice": ["तो करना क्या है? ऊपर ही कॉल का बटन लगाओ, असली रिव्यू दिखाओ, और एक लाइन में अपनी बात साफ लिखो।"],
+     "tone": "good", "title": ["Toh karna", "kya hai?"], "bullets": ["Upar hi call button", "Asli reviews dikhao", "Ek line mein baat saaf"]},
+    {"type": "numbers", "voice": ["अब अपनी वेबसाइट खोलो, और बताओ, कॉल का बटन कहां है?", "कमेंट में लिखो, ऊपर, नीचे, या है ही नहीं?"],
+     "pre": "Apni website kholo...", "big": "CALL BUTTON KAHAN?", "sub": "sach batao", "ask": "Comment mein likho", "options": ["UPAR", "NEECHE", "NAHI"], "after": "ya hai hi nahi?"},
+    {"type": "cta", "q": ["Website ka FREE", "SEO audit chahiye?"]}
+  ]
+}
