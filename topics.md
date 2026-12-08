@@ -1,7 +1,7 @@
 # Topic queue (layout in brackets)
 
 - Free SEO audit — is your business on Google page 1 in Sonipat? (serp) [done 2026-12-07]
-- Show up in "near me" searches with a complete Google Business Profile (maps)
+- Show up in "near me" searches with a complete Google Business Profile (maps) [done 2026-12-08]
 - 5 must-haves on a local business website (checklist)
 - Google Ads: get leads from day one while SEO builds (ads)
 - A slow website loses customers — speed matters (website)
