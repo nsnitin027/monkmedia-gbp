@@ -1,25 +1,342 @@
 {
-  "date": "2026-12-08",
-  "slot": "am",
-  "topic": "Website hai par call nahi aati — 3 cheezein jo missing hain",
-  "bpm": 108,
-  "scenes": [
-    {"type": "statement", "voice": ["लोग आपकी वेबसाइट खोलते हैं, पढ़ते हैं,", "पर फोन क्यों नहीं करते?"],
-     "lines": ["Log website kholte hain,", "padhte hain..."], "big": ["PAR CALL", "KYUN NAHI?"]},
-    {"type": "pains", "voice": ["पैसे देकर वेबसाइट बनवाई, पर महीने में एक भी इंक्वायरी नहीं आई?", "विजिटर आते हैं, थोड़ा देखते हैं, और चुपचाप चले जाते हैं?"],
-     "title": ["Kya aapke saath", "bhi aisa hota hai?"], "cards": [["Paise dekar website", "banwayi...", "Enquiry: 0"], ["Visitors aate hain,", "dekhte hain...", "Calls: 0"]]},
-    {"type": "twist", "voice": ["असल में, कमी वेबसाइट के डिजाइन में नहीं, उसमें गायब चीजों में है।", "ये रहीं, तीन चीजें जो गायब हैं।"],
-     "l1": "Kami aapke", "struck": "DESIGN mein", "l2": "Gayab cheezon mein hai", "big": ["3 CHEEZEIN", "GAYAB"]},
-    {"type": "card", "voice": ["पहली चीज, एक टैप में कॉल या [en:WhatsApp] का बटन। नंबर नीचे कहीं छुपा है, तो ग्राहक ढूंढेगा नहीं।"],
-     "num": "01", "title": ["Call aur WhatsApp", "button gayab"], "bullets": ["Number neeche chhupa hai", "Ek tap mein call nahi", "Customer dhoondhega nahi"]},
-    {"type": "card", "voice": ["दूसरी चीज, भरोसा। असली फोटो, ग्राहकों के रिव्यू, और आपका पूरा पता। ये नहीं दिखे, तो लोग डरते हैं।"],
-     "num": "02", "title": ["Bharosa dikhta", "hi nahi"], "bullets": ["Asli photos nahi", "Customer reviews nahi", "Pura address nahi"]},
-    {"type": "card", "voice": ["तीसरी चीज, साफ बात। पहली नजर में ही पता चले, कि आप क्या करते हो, और ग्राहक को अब क्या करना है।"],
-     "num": "03", "title": ["Pehli nazar mein", "baat saaf nahi"], "bullets": ["Aap kya karte ho? Confuse", "Koi clear offer nahi", "Agla step kya hai? Pata nahi"]},
-    {"type": "card", "voice": ["तो करना क्या है? ऊपर ही कॉल का बटन लगाओ, असली रिव्यू दिखाओ, और एक लाइन में अपनी बात साफ लिखो।"],
-     "tone": "good", "title": ["Toh karna", "kya hai?"], "bullets": ["Upar hi call button", "Asli reviews dikhao", "Ek line mein baat saaf"]},
-    {"type": "numbers", "voice": ["अब अपनी वेबसाइट खोलो, और बताओ, कॉल का बटन कहां है?", "कमेंट में लिखो, ऊपर, नीचे, या है ही नहीं?"],
-     "pre": "Apni website kholo...", "big": "CALL BUTTON KAHAN?", "sub": "sach batao", "ask": "Comment mein likho", "options": ["UPAR", "NEECHE", "NAHI"], "after": "ya hai hi nahi?"},
-    {"type": "cta", "q": ["Website ka FREE", "SEO audit chahiye?"]}
-  ]
+ "date": "2026-12-08",
+ "slot": "am",
+ "style": "hub",
+ "topic": "Website hai par call nahi aati — website pe 6 cheezein jo call laati hain",
+ "header": [
+  "WEBSITE HAI PAR",
+  "CALL NAHI AATI?"
+ ],
+ "pill": "WEBSITE JO CALL LAAYE",
+ "hub_label": "AAPKI WEBSITE",
+ "nodes": [
+  {
+   "name": "CALL BUTTON",
+   "label": "Call/Button",
+   "icon": "phone",
+   "glow": "green",
+   "chips": [
+    [
+     "phone",
+     "1 tap call",
+     -195,
+     20
+    ],
+    [
+     "web",
+     "Upar hi",
+     170,
+     -135
+    ]
+   ],
+   "panel": "NUMBER DHOONDHNA NA PADE",
+   "rows": [
+    [
+     "Sabse upar call button",
+     ""
+    ],
+    [
+     "Ek tap mein call",
+     "Mobile"
+    ],
+    [
+     "Har page pe dikhe",
+     ""
+    ]
+   ]
+  },
+  {
+   "name": "WHATSAPP",
+   "label": "WhatsApp",
+   "icon": "whatsapp",
+   "glow": "green",
+   "chips": [
+    [
+     "chat",
+     "Seedha chat",
+     -195,
+     20
+    ],
+    [
+     "whatsapp",
+     "1 click",
+     170,
+     -135
+    ]
+   ],
+   "panel": "JO CALL NAHI KARTE, WO CHAT KARTE HAIN",
+   "rows": [
+    [
+     "WhatsApp button",
+     "1 click"
+    ],
+    [
+     "Pehle se likha message",
+     ""
+    ],
+    [
+     "Jaldi reply",
+     ""
+    ]
+   ]
+  },
+  {
+   "name": "REVIEWS",
+   "label": "Reviews",
+   "icon": "star",
+   "glow": "yellow",
+   "chips": [
+    [
+     "star",
+     "Asli reviews",
+     -195,
+     20
+    ],
+    [
+     "chat",
+     "Feedback",
+     170,
+     -135
+    ]
+   ],
+   "panel": "BHAROSA PEHLE, CALL BAAD MEIN",
+   "rows": [
+    [
+     "Asli customer reviews",
+     ""
+    ],
+    [
+     "Google reviews ka link",
+     ""
+    ],
+    [
+     "Naam ke saath",
+     ""
+    ]
+   ]
+  },
+  {
+   "name": "PHOTOS + ADDRESS",
+   "label": "Photos +/Address",
+   "icon": "pin",
+   "glow": "blue",
+   "chips": [
+    [
+     "camera",
+     "Asli photos",
+     -195,
+     20
+    ],
+    [
+     "pin",
+     "Map",
+     170,
+     -135
+    ]
+   ],
+   "panel": "DIKHAO KI AAP ASLI HO",
+   "rows": [
+    [
+     "Dukaan aur team ki photos",
+     ""
+    ],
+    [
+     "Pura address + map",
+     "Sonipat"
+    ],
+    [
+     "Timing",
+     ""
+    ]
+   ]
+  },
+  {
+   "name": "SAAF BAAT",
+   "label": "Saaf/Baat",
+   "icon": "megaphone",
+   "glow": "purple",
+   "chips": [
+    [
+     "target",
+     "Clear offer",
+     -195,
+     20
+    ],
+    [
+     "chat",
+     "1 line",
+     170,
+     -135
+    ]
+   ],
+   "panel": "PEHLI NAZAR MEIN SAMAJH AAYE",
+   "rows": [
+    [
+     "Aap kya karte ho",
+     "1 line"
+    ],
+    [
+     "Kis shehar mein",
+     ""
+    ],
+    [
+     "Ab kya karna hai",
+     "Call karo"
+    ]
+   ]
+  },
+  {
+   "name": "MOBILE PE FAST",
+   "label": "Mobile/Fast",
+   "icon": "spark",
+   "glow": "orange",
+   "chips": [
+    [
+     "phone",
+     "Mobile",
+     -195,
+     20
+    ],
+    [
+     "chart",
+     "Speed",
+     170,
+     -135
+    ]
+   ],
+   "panel": "ZYADATAR LOG PHONE SE AATE HAIN",
+   "rows": [
+    [
+     "Jaldi khule",
+     ""
+    ],
+    [
+     "Text bada aur saaf",
+     ""
+    ],
+    [
+     "Form chhota",
+     ""
+    ]
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "voice": [
+    "लोग आपकी वेबसाइट खोलते हैं, पढ़ते हैं, पर फोन क्यों नहीं करते?"
+   ],
+   "pill": "SACH BATAO",
+   "small": "VISITORS AATE HAIN",
+   "big": "CALL KYUN NAHI?",
+   "color": "orange"
+  },
+  {
+   "type": "pains",
+   "voice": [
+    "पैसे देकर वेबसाइट बनवाई, पर एक भी इंक्वायरी नहीं?",
+    "लोग आते हैं, थोड़ा देखते हैं, और चुपचाप चले जाते हैं?"
+   ],
+   "pill": "KYA YE AAPKI KAHANI HAI?",
+   "cards": [
+    [
+     "Website banwayi, par?",
+     "0 ENQUIRY"
+    ],
+    [
+     "Log aate, chale jaate?",
+     "0 CALLS"
+    ]
+   ],
+   "small": "YE PROBLEM",
+   "big": "AAPKI BHI?",
+   "color": "red"
+  },
+  {
+   "type": "twist",
+   "voice": [
+    "कमी डिजाइन में नहीं, उन चीजों में है जो गायब हैं।",
+    "ये रहीं, छह चीजें जो कॉल लाती हैं।"
+   ],
+   "small": "KAMI DESIGN MEIN NAHI",
+   "big": "6 CHEEZEIN",
+   "color": "orange"
+  },
+  {
+   "type": "node",
+   "node": 0,
+   "voice": [
+    "पहली, कॉल का बटन. सबसे ऊपर रखो, ताकि एक टैप में कॉल हो जाए।"
+   ],
+   "small": "PEHLI HAI",
+   "big": "CALL BUTTON",
+   "color": "green"
+  },
+  {
+   "type": "node",
+   "node": 1,
+   "voice": [
+    "दूसरी, [en:WhatsApp] का बटन. जो लोग फोन नहीं करते, वो सीधे चैट कर लेते हैं।"
+   ],
+   "small": "DOOSRI HAI",
+   "big": "WHATSAPP",
+   "color": "green"
+  },
+  {
+   "type": "node",
+   "node": 2,
+   "voice": [
+    "तीसरी, असली रिव्यू. नया ग्राहक पहले भरोसा ढूंढता है, फिर कॉल करता है।"
+   ],
+   "small": "TEESRI HAI",
+   "big": "REVIEWS",
+   "color": "orange"
+  },
+  {
+   "type": "node",
+   "node": 3,
+   "voice": [
+    "चौथी, असली फोटो और पूरा पता. ताकि ग्राहक को लगे, आप सच में हो।"
+   ],
+   "small": "CHAUTHI HAI",
+   "big": "PHOTOS + ADDRESS",
+   "color": "blue"
+  },
+  {
+   "type": "node",
+   "node": 4,
+   "voice": [
+    "पांचवीं, साफ बात. पहली नजर में पता चले, आप क्या करते हो, और कहां हो।"
+   ],
+   "small": "PAANCHVI HAI",
+   "big": "SAAF BAAT",
+   "color": "purple"
+  },
+  {
+   "type": "node",
+   "node": 5,
+   "voice": [
+    "छठी, मोबाइल पे तेज. ज्यादातर लोग फोन से ही आते हैं, धीमी वेबसाइट पे वो रुकते नहीं।"
+   ],
+   "small": "CHHATHI HAI",
+   "big": "MOBILE PE FAST",
+   "color": "orange"
+  },
+  {
+   "type": "question",
+   "voice": [
+    "अब अपनी वेबसाइट खोलो, और बताओ, इन छह में से कितनी हैं?",
+    "कमेंट में नंबर लिखो।"
+   ],
+   "pill": "COMMENT MEIN LIKHO",
+   "small": "6 MEIN SE AAPKI WEBSITE PE",
+   "big": "KITNI HAIN?",
+   "color": "orange"
+  },
+  {
+   "type": "cta",
+   "pill": "FREE SEO AUDIT"
+  }
+ ]
 }
