@@ -17,6 +17,7 @@ Buffer: organization "My organization" (id 6b09854f49dfaac5874f0ed8). Instagram 
 The scheduled task's prompt says which slot. Morning and evening reels on the same day must have different topics and different hooks.
 
 ## Steps
+0. **Already done?** If `reels/SLOTNAME.json` already exists for today's slot and `reels/log.md` shows it scheduled/sent (e.g. pre-scheduled by an earlier run on owner's request), do NOT make another reel: just `get_post` that Buffer id, confirm it's `scheduled`/`sent` with no error, and finish (notify only if there's a problem).
 1. Research (10 min max): WebSearch 2–3 queries for what's working now in agency / local-business marketing reels and hooks (e.g. "digital marketing agency reel hooks", "instagram reels trends this week", "local business marketing mistakes"). Note 1–2 ideas. (Instagram itself can't be scraped — use articles.)
 2. Topic: first line in `reels/topics.md` without `[done]`; if all done, add 10 new varied ones (SEO, GBP, Ads, website, social, AI search/GEO, white label) and use the first. Blend in today's research idea for the hook.
 3. Write `reels/SLOTNAME.json` (e.g. `2026-12-08-am.json`) (IST date). Scene types in `tools/reel.py`: `search`, `pains`, `twist`, `card` (with `num`, `tone: bad|good`), `numbers`, `statement`, `cta` (last; voice is fixed). See `reels/2026-12-07.json` for the full approved example. Vary the scene mix day to day — don't copy the example every time. Keep each scene's voice to 1–2 sentences; total voice ≈ 55–60 sec.
