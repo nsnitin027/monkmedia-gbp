@@ -1,0 +1,161 @@
+{
+ "date": "2026-12-09",
+ "slot": "pm",
+ "topic": "ChatGPT / AI search mein aapka business kyun nahi aata (AI SEO / GEO)",
+ "bpm": 104,
+ "scenes": [
+  {
+   "type": "statement",
+   "voice": [
+    "क्या आपने कभी [en:ChatGPT] से पूछा, कि आपके शहर में सबसे अच्छा कौन है?",
+    "और क्या उस जवाब में, आपका नाम आया?"
+   ],
+   "lines": [
+    "ChatGPT se poocha:",
+    "'shehar mein best kaun?'"
+   ],
+   "big": [
+    "AAPKA NAAM",
+    "AAYA?"
+   ]
+  },
+  {
+   "type": "search",
+   "voice": [
+    "आजकल ग्राहक [en:AI] से भी पूछता है।",
+    "और [en:AI] उसी का नाम लेता है, जिसकी जानकारी हर जगह साफ मिलती है।"
+   ],
+   "line1": "Ab log sirf Google nahi,",
+   "line2": "AI se bhi poochte hain",
+   "big1": "AI KA",
+   "big2": "JAWAB",
+   "query": "Sonipat mein best dentist kaun?",
+   "results": [
+    [
+     "Competitor Clinic",
+     "4.8"
+    ],
+    [
+     "Competitor Dental",
+     "4.6"
+    ],
+    [
+     "Competitor Care",
+     "4.5"
+    ]
+   ],
+   "missing": [
+    "Aapka naam?",
+    "Gayab"
+   ]
+  },
+  {
+   "type": "pains",
+   "voice": [
+    "सालों से अच्छा काम कर रहे हो, पर ऑनलाइन कोई जानता नहीं?",
+    "ग्राहक पूछता है, और नाम किसी और का आता है?"
+   ],
+   "title": [
+    "Kya ye aapke",
+    "saath bhi hai?"
+   ],
+   "cards": [
+    [
+     "Saalon ka kaam,",
+     "par online pehchaan nahi...",
+     "AI: ?"
+    ],
+    [
+     "Customer poochta hai,",
+     "naam kisi aur ka aata hai...",
+     "Aap: 0"
+    ]
+   ]
+  },
+  {
+   "type": "twist",
+   "voice": [
+    "सच ये है, गलती [en:AI] की नहीं, आपकी अधूरी जानकारी की है।",
+    "ये रहीं, तीन बड़ी गलतियां।"
+   ],
+   "l1": "Galti",
+   "struck": "AI ki",
+   "l2": "Adhoori jaankari ki hai",
+   "big": [
+    "3 BADI",
+    "GALTIYAN"
+   ]
+  },
+  {
+   "type": "card",
+   "voice": [
+    "पहली गलती, वेबसाइट पे साफ नहीं लिखा, कि आप क्या करते हो, और किस शहर में।"
+   ],
+   "num": "01",
+   "title": [
+    "Website pe",
+    "saaf jawab nahi"
+   ],
+   "bullets": [
+    "Kya karte ho, likha nahi",
+    "Shehar ka naam gayab",
+    "Sawal-jawab section nahi"
+   ]
+  },
+  {
+   "type": "card",
+   "voice": [
+    "दूसरी गलती, नाम, पता और नंबर, हर जगह अलग। कहीं पुराना नंबर, कहीं अधूरा पता, तो [en:AI] भरोसा नहीं करता।"
+   ],
+   "num": "02",
+   "title": [
+    "Naam, pata, number",
+    "har jagah alag"
+   ],
+   "bullets": [
+    "Kahin purana number",
+    "Kahin adhoora address",
+    "AI confuse"
+   ]
+  },
+  {
+   "type": "card",
+   "voice": [
+    "तीसरी गलती, गूगल प्रोफाइल अधूरा, और रिव्यू कम। जिसके बारे में लोग बात करते हैं, [en:AI] उसी का नाम लेता है।"
+   ],
+   "num": "03",
+   "title": [
+    "Google profile adhoora,",
+    "reviews kam"
+   ],
+   "bullets": [
+    "Profile pe jaankari kam",
+    "Reviews ka reply nahi",
+    "Koi charcha nahi"
+   ]
+  },
+  {
+   "type": "numbers",
+   "voice": [
+    "अब आज ही, [en:ChatGPT] से अपने काम के बारे में पूछो।",
+    "और कमेंट में बताओ, आपका नाम आया, या नहीं?"
+   ],
+   "pre": "Aaj hi test karo...",
+   "big": "ChatGPT SE POOCHO",
+   "sub": "Aapka naam aaya?",
+   "ask": "Comment mein likho",
+   "options": [
+    "HAAN",
+    "NAHI"
+   ],
+   "after": "sach-sach batana"
+  },
+  {
+   "type": "cta",
+   "q": [
+    "Google + AI ke liye FREE",
+    "SEO audit chahiye?"
+   ]
+  }
+ ]
+}
