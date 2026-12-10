@@ -1,0 +1,148 @@
+{
+ "date": "2026-12-10",
+ "slot": "am",
+ "topic": "Instagram pe roz post, phir bhi enquiry zero — kya galat hai",
+ "bpm": 100,
+ "scenes": [
+  {
+   "type": "statement",
+   "voice": [
+    "रोज [en:Instagram] पे पोस्ट डालते हो, फिर भी कोई ग्राहक पूछने नहीं आता?"
+   ],
+   "lines": [
+    "Roz Instagram pe post...",
+    "phir bhi enquiry zero?"
+   ],
+   "big": [
+    "POST ROZ,",
+    "ENQUIRY ZERO?"
+   ]
+  },
+  {
+   "type": "pains",
+   "voice": [
+    "घंटों लगाकर पोस्ट बनाते हो, और लाइक बस दोस्तों के आते हैं?",
+    "लोग देखते हैं, पर कोई फोन या मैसेज नहीं करता?"
+   ],
+   "title": [
+    "Kya ye aapke",
+    "saath bhi hota hai?"
+   ],
+   "cards": [
+    [
+     "Ghanton mein post banayi,",
+     "likes sirf doston ke...",
+     "0 GRAHAK"
+    ],
+    [
+     "Log dekhte hain,",
+     "par call ya DM koi nahi...",
+     "0 DM"
+    ]
+   ]
+  },
+  {
+   "type": "statement",
+   "voice": [
+    "सच ये है, सिर्फ पोस्ट डालने से ग्राहक नहीं आते।",
+    "पोस्ट को ग्राहक तक पहुंचाना पड़ता है। ये रहीं, तीन बड़ी गलतियां।"
+   ],
+   "lines": [
+    "Sirf post daalna",
+    "kaafi nahi hai"
+   ],
+   "big": [
+    "3 BADI",
+    "GALTIYAN"
+   ]
+  },
+  {
+   "type": "card",
+   "num": "01",
+   "voice": [
+    "पहली गलती, प्रोफाइल अधूरा। ना शहर का नाम, ना नंबर, ना [en:WhatsApp] का लिंक। तो ग्राहक संपर्क कैसे करे?"
+   ],
+   "title": [
+    "Profile / bio",
+    "adhoora"
+   ],
+   "bullets": [
+    "Shehar ka naam nahi",
+    "Call / WhatsApp button nahi",
+    "Kya karte ho, saaf nahi"
+   ]
+  },
+  {
+   "type": "card",
+   "num": "02",
+   "voice": [
+    "दूसरी गलती, सिर्फ सुंदर फोटो और त्योहार की बधाई। ग्राहक की परेशानी की कोई बात ही नहीं।"
+   ],
+   "title": [
+    "Sirf sundar photos,",
+    "kaam ki baat nahi"
+   ],
+   "bullets": [
+    "Sirf greetings aur offers",
+    "Grahak ki problem ki baat nahi",
+    "Sawal-jawab wali reel nahi"
+   ]
+  },
+  {
+   "type": "card",
+   "num": "03",
+   "voice": [
+    "तीसरी गलती, पोस्ट के आखिर में कोई बुलावा नहीं। ग्राहक को साफ बताओ, कॉल करो, या मैसेज करो।"
+   ],
+   "title": [
+    "Post ke end mein",
+    "koi bulawa nahi"
+   ],
+   "bullets": [
+    "'Call karo' likha nahi",
+    "'DM karo' bola nahi",
+    "Grahak confuse"
+   ]
+  },
+  {
+   "type": "card",
+   "tone": "good",
+   "voice": [
+    "और जब मैसेज आए, तो जल्दी जवाब दो। देर हुई, तो ग्राहक किसी और के पास चला जाता है।"
+   ],
+   "title": [
+    "Aur ek kaam:",
+    "jaldi reply karo"
+   ],
+   "bullets": [
+    "DM ka jawab jaldi",
+    "Har comment ka reply",
+    "Grahak ko intezaar nahi"
+   ]
+  },
+  {
+   "type": "numbers",
+   "voice": [
+    "अब सच बताओ, इन तीन में से, आप कौन सी गलती कर रहे हो?",
+    "कमेंट में नंबर लिखो, एक, दो, या तीन।"
+   ],
+   "pre": "Sach batao...",
+   "big": "KAUNSI GALTI?",
+   "sub": "Aap kaunsi kar rahe ho?",
+   "ask": "Comment mein number likho",
+   "options": [
+    "1",
+    "2",
+    "3"
+   ],
+   "after": "sach-sach batana"
+  },
+  {
+   "type": "cta",
+   "q": [
+    "Enquiry badhani hai?",
+    "Shuru karo yahan se"
+   ]
+  }
+ ]
+}
