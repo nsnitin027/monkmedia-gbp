@@ -4,3 +4,4 @@
 |---|---|---|---|
 | 2026-12-07 | Free SEO audit | serp | 6b163a85214dac02093df0e7 |
 | 2026-12-08 | Show up in "near me" searches (GBP) | maps | 6b17922ffefd84487b459667 |
+| 2026-12-10 | 5 must-haves on a local business website | checklist | 6b1a3407563a660e279c5f17 |
