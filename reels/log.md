@@ -9,3 +9,4 @@
 | 2026-12-09-am (hub style, pre-scheduled 8 Dec on owner request) | Website pe 6 cheezein jo call laati hain | 6b1780538f7a00e624eff0bc | scheduled 09:00 IST 9 Dec |
 | 2026-12-08-pm | Google reviews ka jawab dena kyun zaroori hai | 6b17fc3e039f2c689bf6178b | scheduled 20:30 IST 8 Dec |
 | 2026-12-09-pm | ChatGPT / AI search mein aapka business kyun nahi aata (AI SEO / GEO) | 6b194d9d0364404755dfeec0 | scheduled 20:30 IST 9 Dec |
+| 2026-12-10-am | Instagram pe roz post, phir bhi enquiry zero — kya galat hai | 6b1a054c37ad1d34ffc7ce47 | scheduled 09:00 IST 10 Dec |
