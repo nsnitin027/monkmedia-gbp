@@ -10,3 +10,4 @@
 | 2026-12-08-pm | Google reviews ka jawab dena kyun zaroori hai | 6b17fc3e039f2c689bf6178b | scheduled 20:30 IST 8 Dec |
 | 2026-12-09-pm | ChatGPT / AI search mein aapka business kyun nahi aata (AI SEO / GEO) | 6b194d9d0364404755dfeec0 | scheduled 20:30 IST 9 Dec |
 | 2026-12-10-am | Instagram pe roz post, phir bhi enquiry zero — kya galat hai | 6b1a054c37ad1d34ffc7ce47 | scheduled 09:00 IST 10 Dec |
+| 2026-12-13-am | "Near me" search mein top 3 kaise aayein (Google Maps) | 6b1dfaf64e5641fbcc9582a6 | scheduled 09:00 IST 13 Dec (video uploaded via upload_asset) |
