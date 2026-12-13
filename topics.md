@@ -3,7 +3,7 @@
 - Free SEO audit — is your business on Google page 1 in Sonipat? (serp) [done 2026-12-07]
 - Show up in "near me" searches with a complete Google Business Profile (maps) [done 2026-12-08]
 - 5 must-haves on a local business website (checklist) [done 2026-12-10]
-- Google Ads: get leads from day one while SEO builds (ads)
+- Google Ads: get leads from day one while SEO builds (ads) [done 2026-12-13]
 - A slow website loses customers — speed matters (website)
 - Why Google reviews matter and how to ask customers for them (maps)
 - AI search (ChatGPT, Gemini, Google AI Overviews): will your business be mentioned? (serp)
