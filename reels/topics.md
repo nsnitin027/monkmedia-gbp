@@ -7,7 +7,7 @@
 - ChatGPT / AI search mein aapka business kyun nahi aata (AI SEO / GEO) [done 2026-12-09-pm]
 - Instagram pe roz post, phir bhi enquiry zero — kya galat hai [done 2026-12-10-am]
 - "Near me" search mein top 3 kaise aayein (Google Maps) [done 2026-12-13-am]
-- Sasta website vs kaam ki website — fark kya hai
+- Sasta website vs kaam ki website — fark kya hai [done 2026-12-13-pm]
 - Meta ads boost button vs proper ads campaign
 - SEO mein result kitne time mein aata hai — sach
 - Competitor aage kyun hai — 3 cheezein check karo
