@@ -1,0 +1,31 @@
+{
+ "date": "2026-12-14",
+ "slot": "am",
+ "topic": "Meta ads boost button vs proper ads campaign",
+ "bpm": 104,
+ "scenes": [
+  {"type": "pains",
+   "voice": ["[en:Instagram] पे [en:boost] का बटन दबाया, लाइक्स आए, पर क्या एक भी कॉल आई?", "और हर बार पैसे कटे, पर पूछने वाला, कोई नहीं आया?"],
+   "title": ["Boost dabaya...", "par call aayi?"],
+   "cards": [["Boost dabaya,", "likes bhi aaye...", "CALLS: 0"], ["Har baar paise kate,", "poochhne wala koi nahi...", "ENQUIRY: 0"]]},
+  {"type": "twist",
+   "voice": ["सच ये है, [en:boost] आसान है, पर उसमें कंट्रोल बहुत कम होता है।", "ग्राहक लाने के लिए, सही लक्ष्य, सही लोग, और सही एड चाहिए। तो देखो, तीन बातें।"],
+   "l1": "Grahak laane ke liye", "struck": "SIRF BOOST", "nahi": "KAAFI NAHI", "l2": "Sahi goal + sahi log + sahi ad", "big": ["PROPER", "CAMPAIGN"]},
+  {"type": "card", "num": "01", "tone": "good",
+   "voice": ["पहला, सही लक्ष्य चुनो। लाइक्स नहीं, कॉल, मैसेज, या फॉर्म भरने वाले लोग।"],
+   "title": ["Pehle goal chuno:", "likes nahi, leads"], "bullets": ["Call ya WhatsApp message", "Lead form", "Website visit"]},
+  {"type": "card", "num": "02", "tone": "good",
+   "voice": ["दूसरा, सही लोग चुनो। अपना शहर और आसपास, और जो पहले आपकी पोस्ट देख चुके हैं, उन्हें दोबारा दिखाओ।"],
+   "title": ["Sahi log,", "sahi jagah"], "bullets": ["Apna shehar + aas-paas", "Sahi umar, sahi pasand", "Jo dekh chuke, unhe dobara"]},
+  {"type": "card", "num": "03", "tone": "good",
+   "voice": ["तीसरा, एक नहीं, दो तीन अलग एड चलाओ, और जो ज्यादा काम करे, पैसा उसी पे लगाओ।"],
+   "title": ["Ek nahi,", "2-3 ad try karo"], "bullets": ["Alag photo ya video", "Alag pehli line", "Jo chale, usi pe paisa"]},
+  {"type": "statement",
+   "voice": ["[en:boost] बुरा नहीं है। पर याद रखो, लाइक्स गिनने से दुकान नहीं चलती, ग्राहक गिनो।"],
+   "lines": ["Boost bura nahi hai..."], "big": ["LIKES NAHI,", "GRAHAK GINO"]},
+  {"type": "numbers",
+   "voice": ["अब सच बताओ, आपने अब तक, एड्स के लिए क्या किया है?", "कमेंट में लिखो, बूस्ट, एड्स, या, नहीं किया।"],
+   "pre": "Sach batao...", "big": "ABHI TAK KYA KIYA?", "sub": "Ads ke liye", "ask": "Comment mein likho", "options": ["BOOST", "ADS", "NAHI"], "after": "sach-sach batana"},
+  {"type": "cta", "q": ["Ads se asli leads", "chahiye?"]}
+ ]
+}
