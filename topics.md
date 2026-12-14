@@ -4,7 +4,7 @@
 - Show up in "near me" searches with a complete Google Business Profile (maps) [done 2026-12-08]
 - 5 must-haves on a local business website (checklist) [done 2026-12-10]
 - Google Ads: get leads from day one while SEO builds (ads) [done 2026-12-13]
-- A slow website loses customers — speed matters (website)
+- A slow website loses customers — speed matters (website) [done 2026-12-14]
 - Why Google reviews matter and how to ask customers for them (maps)
 - AI search (ChatGPT, Gemini, Google AI Overviews): will your business be mentioned? (serp)
 - On-page SEO basics: titles, headings, city + service keywords (checklist)

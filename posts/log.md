@@ -6,3 +6,4 @@
 | 2026-12-08 | Show up in "near me" searches (GBP) | maps | 6b17922ffefd84487b459667 |
 | 2026-12-10 | 5 must-haves on a local business website | checklist | 6b1a3407563a660e279c5f17 |
 | 2026-12-13 | Google Ads: leads from day one while SEO builds | ads | 6b1e29ca4e5641fbcca146ca |
+| 2026-12-14 | A slow website loses customers — speed matters | website | 6b1f7b4a5f81751efe4cfcba |
