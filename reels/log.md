@@ -12,3 +12,4 @@
 | 2026-12-10-am | Instagram pe roz post, phir bhi enquiry zero — kya galat hai | 6b1a054c37ad1d34ffc7ce47 | scheduled 09:00 IST 10 Dec |
 | 2026-12-13-am | "Near me" search mein top 3 kaise aayein (Google Maps) | 6b1dfaf64e5641fbcc9582a6 | scheduled 09:00 IST 13 Dec (video uploaded via upload_asset) |
 | 2026-12-13-pm | Sasta website vs kaam ki website — fark kya hai | 6b1e93d04e5641fbccc0c83f | scheduled 20:30 IST 13 Dec (video uploaded via upload_asset; no FB page connected) |
+| 2026-12-14-am | Meta ads boost button vs proper ads campaign | 6b1f4c755764005428b29875 | scheduled 09:00 IST 14 Dec (video uploaded via upload_asset; no FB page connected) |
