@@ -7,3 +7,4 @@
 | 2026-12-10 | 5 must-haves on a local business website | checklist | 6b1a3407563a660e279c5f17 |
 | 2026-12-13 | Google Ads: leads from day one while SEO builds | ads | 6b1e29ca4e5641fbcca146ca |
 | 2026-12-14 | A slow website loses customers — speed matters | website | 6b1f7b4a5f81751efe4cfcba |
+| 2026-12-15 | Why Google reviews matter and how to ask for them | maps | 6b20ccd256bbeac77809dd3e |
