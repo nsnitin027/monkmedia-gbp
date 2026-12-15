@@ -1,0 +1,136 @@
+{
+ "date": "2026-12-15",
+ "slot": "pm",
+ "topic": "WhatsApp button aur call button — website pe kyun zaroori",
+ "bpm": 96,
+ "scenes": [
+  {
+   "type": "statement",
+   "voice": [
+    "ग्राहक आपकी वेबसाइट पे आया, पर नंबर ढूंढते ढूंढते, वापस चला गया?",
+    "क्या आपको पता भी चला, कि वो आया था?"
+   ],
+   "lines": [
+    "Grahak website pe aaya...",
+    "number dhoondhta raha..."
+   ],
+   "big": [
+    "AUR WAPAS",
+    "CHALA GAYA?"
+   ]
+  },
+  {
+   "type": "pains",
+   "voice": [
+    "क्या लोग वेबसाइट देखते हैं, पर फोन नहीं करते?",
+    "और जो पूछते हैं, वो भी बोलते हैं, नंबर कहां है?"
+   ],
+   "title": [
+    "Kya ye",
+    "aapke saath hota hai?"
+   ],
+   "cards": [
+    [
+     "Log website dekhte hain,",
+     "par call nahi karte...",
+     "KYUN?"
+    ],
+    [
+     "\"Aapka number",
+     "kahan hai?\"",
+     "SUNA HAI?"
+    ]
+   ]
+  },
+  {
+   "type": "card",
+   "num": "01",
+   "tone": "bad",
+   "voice": [
+    "पहली गलती, नंबर सिर्फ लिखा है, दबाने से कॉल नहीं लगती। ग्राहक को नंबर याद करके, खुद मिलाना पड़ता है।"
+   ],
+   "title": [
+    "Number likha hai,",
+    "par tap nahi hota"
+   ],
+   "bullets": [
+    "Photo mein number",
+    "Copy karke milao",
+    "Grahak thak jaata hai"
+   ]
+  },
+  {
+   "type": "card",
+   "num": "02",
+   "tone": "bad",
+   "voice": [
+    "दूसरी गलती, बटन सबसे नीचे छुपा है। फोन पे, ग्राहक वहां तक पहुंचता ही नहीं, और बीच में ही, दूसरी वेबसाइट खोल लेता है।"
+   ],
+   "title": [
+    "Button sabse",
+    "neeche chhupa hai"
+   ],
+   "bullets": [
+    "Sirf contact page pe",
+    "Phone pe dikhta nahi",
+    "Scroll karte karte gaya"
+   ]
+  },
+  {
+   "type": "card",
+   "num": "03",
+   "tone": "good",
+   "voice": [
+    "सही तरीका, फोन पे हमेशा सामने, एक कॉल और एक [en:WhatsApp] बटन। और [en:WhatsApp] पे, पहले से लिखा हुआ, छोटा सा मैसेज।"
+   ],
+   "title": [
+    "Sahi tarika:",
+    "hamesha saamne"
+   ],
+   "bullets": [
+    "Call button, ek tap mein",
+    "WhatsApp button, har page pe",
+    "Pehle se likha message"
+   ]
+  },
+  {
+   "type": "twist",
+   "voice": [
+    "याद रखो, वेबसाइट सिर्फ दिखाने के लिए नहीं है।",
+    "उसका काम है, ग्राहक से आपकी बात कराना। तो आज ही, खुद दबा के देखो।"
+   ],
+   "l1": "Website sirf",
+   "struck": "DIKHANE KE LIYE",
+   "nahi": "NAHI",
+   "l2": "Kaam hai: grahak se baat karana",
+   "big": [
+    "AAJ HI",
+    "KHUD TEST KARO"
+   ]
+  },
+  {
+   "type": "numbers",
+   "voice": [
+    "अब बताओ, आपकी वेबसाइट पे, कौन सा बटन है?",
+    "कमेंट में लिखो, कॉल, [en:WhatsApp], दोनों, या फिर, कोई भी नहीं।"
+   ],
+   "pre": "Sach batao...",
+   "big": "KAUN SA BUTTON?",
+   "sub": "Aapki website pe",
+   "ask": "Comment mein likho",
+   "options": [
+    "CALL",
+    "WA",
+    "DONO"
+   ],
+   "after": "ya koi bhi nahi?"
+  },
+  {
+   "type": "cta",
+   "q": [
+    "Website se calls",
+    "nahi aa rahi?"
+   ]
+  }
+ ]
+}
