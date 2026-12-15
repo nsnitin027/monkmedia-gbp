@@ -10,6 +10,6 @@
 - Sasta website vs kaam ki website — fark kya hai [done 2026-12-13-pm]
 - Meta ads boost button vs proper ads campaign [done 2026-12-14-am]
 - SEO mein result kitne time mein aata hai — sach [done 2026-12-14-pm]
-- Competitor aage kyun hai — 3 cheezein check karo
+- Competitor aage kyun hai — 3 cheezein check karo [done 2026-12-15-am]
 - WhatsApp button aur call button — website pe kyun zaroori
 - Business ko online grow karne ke liye 6 cheezein (hub style) [done 2026-12-07-hub]
