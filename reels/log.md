@@ -16,3 +16,4 @@
 | 2026-12-14-pm | SEO mein result kitne time mein aata hai — sach | 6b1fe54db61c0e45aefdb07f | scheduled 20:30 IST 14 Dec (video uploaded via upload_asset; no FB page connected) |
 | 2026-12-15-am | Competitor aage kyun hai — 3 cheezein check karo | 6b209def8f61f5c2da46ae9e | scheduled 09:00 IST 15 Dec (video uploaded via upload_asset; no FB page connected) |
 | 2026-12-15-pm | WhatsApp button aur call button — website pe kyun zaroori | 6b2136d3e1a1ca8c1a926f49 | scheduled 20:30 IST 15 Dec (video uploaded via upload_asset; no FB page connected) |
+| 2026-12-16-am | Google profile bana ke bhool gaye? — profile ko zinda rakho | 6b21ef7e3bd148c2c9a01872 | scheduled 09:00 IST 16 Dec (video uploaded via upload_asset; no FB page connected) |
