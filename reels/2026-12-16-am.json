@@ -1,0 +1,136 @@
+{
+ "date": "2026-12-16",
+ "slot": "am",
+ "topic": "Google profile bana ke bhool gaye? — profile ko zinda rakho",
+ "bpm": 98,
+ "scenes": [
+  {
+   "type": "pains",
+   "voice": [
+    "आपकी गूगल प्रोफाइल पे, आखिरी फोटो, कब डाली थी?",
+    "याद नहीं? क्या प्रोफाइल बना के, बस भूल गए?"
+   ],
+   "title": [
+    "Aakhri photo",
+    "kab daali thi?"
+   ],
+   "cards": [
+    [
+     "Profile bana di,",
+     "phir bhool gaye...",
+     "YAAD HAI?"
+    ],
+    [
+     "Photos bahut",
+     "purani hain...",
+     "SACH?"
+    ]
+   ]
+  },
+  {
+   "type": "statement",
+   "voice": [
+    "क्या लोग आपकी प्रोफाइल देखते हैं, पर कॉल नहीं करते?",
+    "और नई खुली दुकानें, आपसे ऊपर दिखने लगी हैं?"
+   ],
+   "lines": [
+    "Log profile dekhte hain..."
+   ],
+   "big": [
+    "PAR CALL",
+    "NAHI KARTE?"
+   ],
+   "sub": "aur naye log upar dikhne lage?"
+  },
+  {
+   "type": "twist",
+   "voice": [
+    "गूगल प्रोफाइल, एक बार बना के, छोड़ देने वाली चीज नहीं है।",
+    "ग्राहक देखता है, कि दुकान आज भी चालू है, या नहीं।"
+   ],
+   "l1": "Google profile",
+   "struck": "BANAO AUR BHOOLO",
+   "nahi": "NAHI",
+   "l2": "Grahak dekhta hai: dukaan chalu hai?",
+   "big": [
+    "ZINDA DIKHNA",
+    "ZAROORI HAI"
+   ]
+  },
+  {
+   "type": "card",
+   "num": "01",
+   "tone": "good",
+   "voice": [
+    "पहला, हर हफ्ते, नई और असली फोटो डालो। दुकान की, काम की, और अपनी टीम की। पुरानी फोटो देख के, लगता है, दुकान बंद हो गई।"
+   ],
+   "title": [
+    "Har hafte",
+    "nayi photos"
+   ],
+   "bullets": [
+    "Asli dukaan ki photo",
+    "Kaam ki photo",
+    "Team ki photo"
+   ]
+  },
+  {
+   "type": "card",
+   "num": "02",
+   "tone": "good",
+   "voice": [
+    "दूसरा, प्रोफाइल पे अपडेट डालते रहो। नया ऑफर, नया काम, या त्योहार पे, खुलने का समय।"
+   ],
+   "title": [
+    "Updates",
+    "daalte raho"
+   ],
+   "bullets": [
+    "Naya offer ya kaam",
+    "Tyohaar ki timing",
+    "Profile pe post karo"
+   ]
+  },
+  {
+   "type": "card",
+   "num": "03",
+   "tone": "bad",
+   "voice": [
+    "और ये गलती मत करना, गलत समय, या पुराना नंबर। ग्राहक आया, दुकान बंद मिली, तो वो दोबारा नहीं आएगा।"
+   ],
+   "title": [
+    "Galat timing,",
+    "purana number"
+   ],
+   "bullets": [
+    "Dukaan band mili",
+    "Phone nahi laga",
+    "Grahak wapas nahi aaya"
+   ]
+  },
+  {
+   "type": "numbers",
+   "voice": [
+    "अब सच बताओ, आपने आखिरी बार, प्रोफाइल पे फोटो कब डाली थी?",
+    "कमेंट में लिखो, इस हफ्ते, इस महीने, या साल भर पहले।"
+   ],
+   "pre": "Sach batao...",
+   "big": "AAKHRI PHOTO KAB?",
+   "sub": "Google profile pe",
+   "ask": "Comment mein likho",
+   "options": [
+    "HAFTA",
+    "MAHINA",
+    "SAAL"
+   ],
+   "after": "sach sach comment karo"
+  },
+  {
+   "type": "cta",
+   "q": [
+    "Google profile se",
+    "calls badhani hain?"
+   ]
+  }
+ ]
+}

@@ -13,3 +13,13 @@
 - Competitor aage kyun hai — 3 cheezein check karo [done 2026-12-15-am]
 - WhatsApp button aur call button — website pe kyun zaroori [done 2026-12-15-pm]
 - Business ko online grow karne ke liye 6 cheezein (hub style) [done 2026-12-07-hub]
+- Google profile bana ke bhool gaye? — profile ko zinda rakho [done 2026-12-16-am]
+- Reel banane se darr lagta hai? — bina camera ke darr ke shuru karo
+- Sirf Instagram, website nahi — kitna risky hai
+- Google Ads mein galat keywords — paisa kahan jaata hai
+- Ads ko homepage pe bhejna vs sahi landing page
+- Grahak ke sawaal = aapke content ideas
+- Naam, pata, number har jagah same kyun hona chahiye
+- Jo website pe aaya aur chala gaya — use wapas kaise laayein (retargeting)
+- Blog likhna ab bhi kaam karta hai? (AI search ke zamane mein)
+- Agency ho? White label SEO / ads kya hota hai
