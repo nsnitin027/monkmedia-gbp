@@ -9,3 +9,4 @@
 | 2026-12-14 | A slow website loses customers — speed matters | website | 6b1f7b4a5f81751efe4cfcba |
 | 2026-12-15 | Why Google reviews matter and how to ask for them | maps | 6b20ccd256bbeac77809dd3e |
 | 2026-12-16 | AI search: will your business be mentioned? | serp | 6b221d267015302f331cf518 |
+| 2026-12-17 | On-page SEO basics: titles, headings, city + service keywords | checklist | 6b236e9fdf101201b0d4cb72 |

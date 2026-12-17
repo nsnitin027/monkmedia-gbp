@@ -7,7 +7,7 @@
 - A slow website loses customers — speed matters (website) [done 2026-12-14]
 - Why Google reviews matter and how to ask customers for them (maps) [done 2026-12-15]
 - AI search (ChatGPT, Gemini, Google AI Overviews): will your business be mentioned? (serp) [done 2026-12-16]
-- On-page SEO basics: titles, headings, city + service keywords (checklist)
+- On-page SEO basics: titles, headings, city + service keywords (checklist) [done 2026-12-17]
 - Meta (Facebook/Instagram) ads for local businesses in Sonipat (ads)
 - Mobile-first websites: most visitors come from phones (website)
 - Google Business Profile posts and photos keep your listing active (maps)
