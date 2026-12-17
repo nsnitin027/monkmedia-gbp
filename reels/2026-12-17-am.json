@@ -1,0 +1,136 @@
+{
+ "date": "2026-12-17",
+ "slot": "am",
+ "topic": "Reel banane se darr lagta hai? — bina camera ke darr ke shuru karo",
+ "bpm": 104,
+ "scenes": [
+  {
+   "type": "statement",
+   "voice": [
+    "क्या आप भी, रील बनाने से, डरते हो?",
+    "कैमरा ऑन करते ही, लगता है, लोग क्या कहेंगे?"
+   ],
+   "lines": [
+    "Reel banane se",
+    "darr lagta hai?"
+   ],
+   "big": [
+    "LOG KYA",
+    "KAHENGE?"
+   ],
+   "sub": "camera on karte hi ruk jaate ho?"
+  },
+  {
+   "type": "pains",
+   "voice": [
+    "क्या आपके पास, समय नहीं है? या आइडिया ही नहीं आता?",
+    "और जो दुकान, रोज रील डालती है, क्या वो आपसे आगे निकल रही है?"
+   ],
+   "title": [
+    "Sach batao..."
+   ],
+   "cards": [
+    [
+     "Time nahi hai,",
+     "idea nahi aata...",
+     "SAHI?"
+    ],
+    [
+     "Doosri dukaan roz",
+     "reel daalti hai...",
+     "AAGE NIKLI?"
+   ]
+   ]
+  },
+  {
+   "type": "twist",
+   "voice": [
+    "पर सच ये है, कि ग्राहक, फिल्म जैसी वीडियो नहीं ढूंढता।",
+    "वो आपकी असली दुकान, और असली काम देखना चाहता है।"
+   ],
+   "l1": "Grahak ko chahiye",
+   "struck": "FILM JAISI VIDEO",
+   "nahi": "NAHI",
+   "l2": "Asli dukaan, asli kaam",
+   "big": [
+    "ASLI VIDEO",
+    "CHALTI HAI"
+   ]
+  },
+  {
+   "type": "card",
+   "num": "01",
+   "tone": "good",
+   "voice": [
+    "पहला, चेहरा दिखाना जरूरी नहीं। अपने हाथ से काम करते हुए, सामान पैक करते हुए, या दुकान खुलते हुए, वीडियो बनाओ।"
+   ],
+   "title": [
+    "Chehra dikhana",
+    "zaroori nahi"
+   ],
+   "bullets": [
+    "Haath se kaam",
+    "Saamaan pack karna",
+    "Dukaan khulte hue"
+   ]
+  },
+  {
+   "type": "card",
+   "num": "02",
+   "tone": "good",
+   "voice": [
+    "दूसरा, ग्राहक जो सवाल, रोज पूछते हैं, उसी का जवाब, एक छोटी रील में दे दो। आइडिया की कमी, कभी नहीं होगी।"
+   ],
+   "title": [
+    "Grahak ke sawaal",
+    "= reel ke idea"
+   ],
+   "bullets": [
+    "Roz ka ek sawaal",
+    "Chhota sa jawaab",
+    "Bas phone kaafi hai"
+   ]
+  },
+  {
+   "type": "card",
+   "num": "03",
+   "tone": "bad",
+   "voice": [
+    "और ये गलती मत करना, एकदम सही वीडियो के चक्कर में, महीनों तक, कुछ डालना ही नहीं। पहली रील खराब होगी, और ये ठीक है।"
+   ],
+   "title": [
+    "Perfect ke chakkar",
+    "mein zero post"
+   ],
+   "bullets": [
+    "Mahino tak intezaar",
+    "Kuch post hi nahi",
+    "Pehli reel = practice"
+   ]
+  },
+  {
+   "type": "numbers",
+   "voice": [
+    "अब बताओ, आपको रील बनाने में, सबसे बड़ी दिक्कत क्या है?",
+    "कमेंट में लिखो, एक, कैमरा। दो, समय। या तीन, आइडिया।"
+   ],
+   "pre": "Ab batao...",
+   "big": "SABSE BADI DIKKAT?",
+   "sub": "reel banane mein",
+   "ask": "Comment mein number likho",
+   "options": [
+    "1",
+    "2",
+    "3"
+   ],
+   "after": "1 camera · 2 time · 3 idea"
+  },
+  {
+   "type": "cta",
+   "q": [
+    "Reels se business",
+    "badhana hai?"
+   ]
+  }
+ ]
+}
