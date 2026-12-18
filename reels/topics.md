@@ -15,7 +15,7 @@
 - Business ko online grow karne ke liye 6 cheezein (hub style) [done 2026-12-07-hub]
 - Google profile bana ke bhool gaye? — profile ko zinda rakho [done 2026-12-16-am]
 - Reel banane se darr lagta hai? — bina camera ke darr ke shuru karo [done 2026-12-17-am]
-- Sirf Instagram, website nahi — kitna risky hai
+- Sirf Instagram, website nahi — kitna risky hai [done 2026-12-18-am]
 - Google Ads mein galat keywords — paisa kahan jaata hai
 - Ads ko homepage pe bhejna vs sahi landing page
 - Grahak ke sawaal = aapke content ideas

@@ -18,3 +18,4 @@
 | 2026-12-15-pm | WhatsApp button aur call button — website pe kyun zaroori | 6b2136d3e1a1ca8c1a926f49 | scheduled 20:30 IST 15 Dec (video uploaded via upload_asset; no FB page connected) |
 | 2026-12-16-am | Google profile bana ke bhool gaye? — profile ko zinda rakho | 6b21ef7e3bd148c2c9a01872 | scheduled 09:00 IST 16 Dec (video uploaded via upload_asset; no FB page connected) |
 | 2026-12-17-am | Reel banane se darr lagta hai? — bina camera ke darr ke shuru karo | 6b2340e27f34d5a51fca3738 | scheduled 09:00 IST 17 Dec (video uploaded via upload_asset; no FB page connected; note: no 12-16-pm reel exists) |
+| 2026-12-18-am | Sirf Instagram, website nahi — kitna risky hai | 6b24927cc0c7ba1de16ce8f8 | scheduled 09:00 IST 18 Dec (video uploaded via upload_asset; no FB page connected; note: no 12-17-pm reel exists) |
