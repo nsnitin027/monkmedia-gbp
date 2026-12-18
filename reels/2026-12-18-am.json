@@ -1,0 +1,136 @@
+{
+ "date": "2026-12-18",
+ "slot": "am",
+ "topic": "Sirf Instagram, website nahi — kitna risky hai",
+ "bpm": 100,
+ "scenes": [
+  {
+   "type": "pains",
+   "voice": [
+    "अगर कल, आपका [en:Instagram] अकाउंट, बंद हो जाए, तो ग्राहक आपको, कहाँ ढूंढेगा?",
+    "क्या आपका पूरा बिजनेस, बस एक ऐप पे टिका है?"
+   ],
+   "title": [
+    "Kal account band",
+    "ho gaya toh?"
+   ],
+   "cards": [
+    [
+     "Grahak aapko",
+     "kahan dhoondhega?",
+     "SOCHA HAI?"
+    ],
+    [
+     "Poora business",
+     "ek app pe tika...",
+     "SACH?"
+    ]
+   ]
+  },
+  {
+   "type": "statement",
+   "voice": [
+    "क्या ग्राहक, आपका रेट, टाइमिंग, और पता, बार बार मैसेज में पूछते हैं?",
+    "और हर बार, आप वही जवाब लिखते हो?"
+   ],
+   "lines": [
+    "Rate, timing, address..."
+   ],
+   "big": [
+    "ROZ WAHI",
+    "SAWAAL?"
+   ],
+   "sub": "har baar wahi jawaab type karte ho?"
+  },
+  {
+   "type": "card",
+   "num": "01",
+   "tone": "bad",
+   "voice": [
+    "पहला खतरा, अकाउंट हैक हो गया, या बंद हो गया, तो सारी पोस्ट, सारे फॉलोअर्स, और ग्राहकों के मैसेज, एक दिन में गायब।"
+   ],
+   "title": [
+    "Account hack",
+    "ya band ho gaya"
+   ],
+   "bullets": [
+    "Saari posts gayab",
+    "Followers gayab",
+    "Grahak ke messages gayab"
+   ]
+  },
+  {
+   "type": "card",
+   "num": "02",
+   "tone": "bad",
+   "voice": [
+    "दूसरा, जो ग्राहक, [en:Google] पे आपका काम ढूंढ रहा है, वो आप तक पहुँचता ही नहीं, और सीधा, दूसरी दुकान पे चला जाता है।"
+   ],
+   "title": [
+    "Google wala grahak",
+    "miss ho jaata hai"
+   ],
+   "bullets": [
+    "Google pe search kiya",
+    "Aap mile hi nahi",
+    "Doosri dukaan pe gaya"
+   ]
+  },
+  {
+   "type": "twist",
+   "voice": [
+    "सच ये है, कि [en:Instagram] पेज, आपकी अपनी दुकान नहीं है, वो किराए की जगह है।",
+    "वेबसाइट, इंटरनेट पे, आपकी अपनी जगह है।"
+   ],
+   "l1": "Instagram page aapki",
+   "struck": "APNI DUKAAN",
+   "nahi": "NAHI",
+   "l2": "Wo kiraye ki jagah hai",
+   "big": [
+    "WEBSITE =",
+    "APNI JAGAH"
+   ]
+  },
+  {
+   "type": "card",
+   "num": "03",
+   "tone": "good",
+   "voice": [
+    "तो क्या करें? [en:Instagram] चलाते रहो, पर साथ में, एक सीधी सी वेबसाइट, और गूगल प्रोफाइल बनाओ, और बायो में लिंक डालो।"
+   ],
+   "title": [
+    "Instagram + website",
+    "dono saath"
+   ],
+   "bullets": [
+    "Simple website",
+    "Google profile",
+    "Bio mein website link"
+   ]
+  },
+  {
+   "type": "numbers",
+   "voice": [
+    "अब बताओ, क्या आपके बिजनेस की, अपनी वेबसाइट है?",
+    "कमेंट में लिखो, एक, हाँ है। दो, नहीं है। या तीन, बन रही है।"
+   ],
+   "pre": "Ab batao...",
+   "big": "WEBSITE HAI?",
+   "sub": "aapke business ki",
+   "ask": "Comment mein number likho",
+   "options": [
+    "1",
+    "2",
+    "3"
+   ],
+   "after": "1 haan · 2 nahi · 3 ban rahi"
+  },
+  {
+   "type": "cta",
+   "q": [
+    "Online pehchaan",
+    "pakki karni hai?"
+   ]
+  }
+ ]
+}
