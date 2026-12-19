@@ -3,3 +3,5 @@ tools/_render.html
 reels/tools/_work/
 reels/tools/_voice/
 reels/tools/__pycache__/
+# Local secrets written by `elevenlabs onboard`
+/.env
