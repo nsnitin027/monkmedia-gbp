@@ -268,7 +268,7 @@ def build(spec, out, stills=False):
     # "cuts": [[start, end], ...] in seconds, one pair per voice line. Then the CTA must have cuts too.
     vfile = spec.get("voice_file")
     if vfile and not os.path.isabs(vfile): vfile = os.path.join(SPEC_DIR, vfile)
-    if not vfile: scenes[-1]["voice"] = [CTA_VOICE]   # fixed CTA voice, never the brand name
+    if not vfile and not spec.get("preview_silent"): scenes[-1]["voice"] = [CTA_VOICE]   # fixed CTA voice, never the brand name
     pad = spec.get("scene_pad", 0.0)
     paper_ = spec.get("style") == "paper"
     if paper_:
@@ -277,7 +277,16 @@ def build(spec, out, stills=False):
     plan, starts, tcur, k, sr = [], [], 0.0, 0, None
     for i, S in enumerate(scenes):
         ss, tt = [], 0.0
-        if vfile:
+        if spec.get("preview_silent"):
+            # preview without voice: line length estimated at Roger's pace (~10.4 chars/sec), music only
+            from cuts import weight as _w
+            for v in S["voice"]:
+                k += 1; d_ = _w(v) / 10.4; sr = 44100; o_ = f"{WORK}/vo{k}.wav"
+                w_ = wave.open(o_, "w"); w_.setnchannels(1); w_.setsampwidth(2); w_.setframerate(sr)
+                w_.writeframes(b"\x00\x00" * int(d_ * sr)); w_.close()
+                ss.append(round(tt, 3)); starts.append((k, round(tcur + tt, 3))); tt += d_ + GAP
+            tt += pad
+        elif vfile:
             for a_, b_ in S["cuts"]:
                 k += 1; o_ = f"{WORK}/vo{k}.wav"
                 subprocess.check_call(["ffmpeg", "-y", "-loglevel", "error", "-i", vfile, "-ss", str(a_), "-to", str(b_),
@@ -325,7 +334,7 @@ def build(spec, out, stills=False):
     for kk, st in starts:
         w = wave.open(f"{WORK}/vo{kk}.wav"); a = np.frombuffer(w.readframes(w.getnframes()), np.int16).astype(float) / 32768
         i0 = int(st * sr); voice[i0:i0 + len(a)] += a[:len(voice) - i0]
-    voice = voice / np.max(np.abs(voice)) * 0.9
+    voice = voice / max(1e-6, np.max(np.abs(voice))) * 0.9
     w = wave.open(f"{WORK}/voice.wav", "w"); w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr); w.writeframes((voice * 32767).astype(np.int16).tobytes()); w.close()
     music(TOTAL, f"{WORK}/music.wav", spec.get("bpm", 100))
     flt = ("[1:a]aresample=44100,apad,highpass=f=90,equalizer=f=250:t=q:w=1:g=-3,equalizer=f=3200:t=q:w=1.2:g=5,equalizer=f=8000:t=h:w=1:g=2,"

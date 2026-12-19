@@ -1,0 +1,243 @@
+{
+ "date": "2026-12-19",
+ "slot": "am-demo",
+ "topic": "Google December core update poora hua — ab kya karein (LinkedIn post 6b254107d23ca1e3f1c36eb7)",
+ "style": "paper",
+ "preview_silent": true,
+ "bpm": 98,
+ "scene_pad": 0.45,
+ "chapters": [
+  "HOOK",
+  "UPDATE",
+  "GALTI",
+  "KARO",
+  "JANUARY",
+  "BATAO",
+  "AUDIT"
+ ],
+ "scenes": [
+  {
+   "type": "search",
+   "ch": 0,
+   "title": [
+    "Calls ",
+    "kam ho gayi?"
+   ],
+   "wm": "GOOGLE",
+   "voice": [
+    "क्या पिछले दो हफ्ते में, आपकी calls या ranking, ऊपर नीचे हुई हैं?",
+    "हो सकता है, ये Google का बड़ा update हो।"
+   ],
+   "query": "best salon near me",
+   "results": [
+    [
+     "Competitor Salon & Spa",
+     "example-salon.in"
+    ],
+    [
+     "Aapki Dukaan — Salon",
+     "aapkidukaan.in"
+    ],
+    [
+     "Another Studio",
+     "example-studio.in"
+    ]
+   ],
+   "highlight": 1,
+   "stamp": "RANK HILI?",
+   "stamp_kind": "bad",
+   "stamp_line": 1,
+   "stamp_at": 0.4,
+   "art": [
+    {
+     "e": "1f914",
+     "x": 930,
+     "y": 1330,
+     "s": 170,
+     "line": 1,
+     "at": 0.8
+    }
+   ]
+  },
+  {
+   "type": "headline",
+   "ch": 1,
+   "dark": true,
+   "title": [
+    "Google ",
+    "core update"
+   ],
+   "wm": "UPDATE",
+   "voice": [
+    "Google का December core update, दो से अठारह दिसंबर तक चला, और अब पूरा हो गया है।",
+    "ये हर भाषा, और हर देश पे लागू हुआ।"
+   ],
+   "date": "18 Dec",
+   "tag": "GOOGLE CORE UPDATE",
+   "headline": [
+    "December core update",
+    "ab poora ho gaya"
+   ],
+   "points": [
+    "2 Dec se 18 Dec tak chala",
+    "Har bhasha, har desh"
+   ],
+   "source": "Google Search Status Dashboard",
+   "stamp": "CONFIRMED",
+   "stamp_kind": "tag",
+   "stamp_line": 1,
+   "stamp_at": 1.6
+  },
+  {
+   "type": "checklist",
+   "ch": 2,
+   "title": [
+    "Ye galti ",
+    "mat karna"
+   ],
+   "wm": "RUKO",
+   "voice": [
+    "क्या आप घबरा के, पूरी website बदलने वाले हो? रुकिए।",
+    "छुट्टियों में, ग्राहक वैसे भी कम ज़्यादा होते हैं।"
+   ],
+   "app": "galtiyan / mat-karo",
+   "rows": [
+    [
+     "Ghabra ke poori website badalna",
+     false
+    ],
+    [
+     "Ek keyword dekh ke faisla",
+     false
+    ],
+    [
+     "Chhutti ka dip = update samajhna",
+     false
+    ]
+   ],
+   "step": 1.4,
+   "stamp": "RUKO",
+   "stamp_kind": "bad",
+   "stamp_line": 1,
+   "stamp_at": 2.0,
+   "art": [
+    {
+     "e": "1f645-1f3fc-200d-2642-fe0f",
+     "x": 150,
+     "y": 1330,
+     "s": 190,
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "type": "checklist",
+   "ch": 3,
+   "dark": true,
+   "title": [
+    "Abhi ",
+    "kya karein?"
+   ],
+   "wm": "KARO",
+   "voice": [
+    "पहला, दो और अठारह दिसंबर की तारीख, अपनी report में लिख लो।",
+    "दूसरा, सिर्फ़ ranking नहीं, calls और enquiry गिनो।",
+    "तीसरा, एक हफ्ता रुक के, फिर compare करो।"
+   ],
+   "app": "checklist / aaj-hi",
+   "rows": [
+    "2 aur 18 Dec note karo",
+    "Calls aur enquiry gino",
+    "Ek hafta ruko, phir compare"
+   ],
+   "start": 0.5,
+   "step": 3.2,
+   "stamp": "SABR + DATA",
+   "stamp_kind": "good",
+   "stamp_line": 2,
+   "stamp_at": 2.4
+  },
+  {
+   "type": "compare",
+   "ch": 4,
+   "title": [
+    "January mein ",
+    "ek aur update"
+   ],
+   "wm": "TAAZA",
+   "voice": [
+    "और ध्यान दो, Google ने January में, एक और core update का ऐलान किया है।",
+    "इस बार फोकस है, ताज़ा और पूरी जानकारी पे।"
+   ],
+   "left": [
+    "PURANA PAGE",
+    [
+     "Saal purane rate",
+     "Adhoore jawab"
+    ]
+   ],
+   "right": [
+    "TAAZA PAGE",
+    [
+     "Aaj ke rate aur timing",
+     "Har sawaal ka poora jawab"
+    ]
+   ],
+   "stamp": "TAAZA RAKHO",
+   "stamp_kind": "good",
+   "stamp_line": 1,
+   "stamp_at": 2.0
+  },
+  {
+   "type": "comment",
+   "ch": 5,
+   "title": [
+    "Comment ",
+    "karo"
+   ],
+   "wm": "BATAO",
+   "voice": [
+    "अब बताओ, पिछले दो हफ्ते में, आपकी calls बढ़ीं या घटीं?",
+    "Comment में लिखो, बढ़ी या घटी।"
+   ],
+   "ask": "Pichhle 2 hafte mein calls?",
+   "comments": [
+    [
+     "salon_wala",
+     "Ghati"
+    ],
+    [
+     "cafe_corner",
+     "Badhi"
+    ],
+    [
+     "ca_office",
+     "Pata nahi"
+    ]
+   ],
+   "stamp": "COMMENT KARO",
+   "art": [
+    {
+     "e": "1f64b-1f3fe-200d-2640-fe0f",
+     "x": 160,
+     "y": 1340,
+     "s": 190,
+     "at": 0.8
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "ch": 6,
+   "dark": true,
+   "title": [
+    "Free ",
+    "SEO Audit"
+   ],
+   "wm": "AUDIT",
+   "voice": [
+    "और अगर free SEO audit चाहिए, तो comment करो AUDIT, या हमें DM करो।"
+   ]
+  }
+ ]
+}
