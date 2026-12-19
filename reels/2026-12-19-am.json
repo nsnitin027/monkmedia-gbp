@@ -1,0 +1,136 @@
+{
+ "date": "2026-12-19",
+ "slot": "am",
+ "topic": "Google Ads mein galat keywords — paisa kahan jaata hai",
+ "bpm": 98,
+ "scenes": [
+  {
+   "type": "pains",
+   "voice": [
+    "क्या आपके [en:Google Ads] पे, रोज पैसा कट रहा है, पर फोन नहीं बज रहा?",
+    "क्या कभी देखा है, कि लोग असल में, क्या लिख के, आपकी ऐड पे आए?"
+   ],
+   "title": [
+    "Ads ka paisa",
+    "kahan ja raha hai?"
+   ],
+   "cards": [
+    [
+     "Roz paisa katta hai,",
+     "phone nahi bajta...",
+     "SAHI?"
+    ],
+    [
+     "Log kya search karke",
+     "aaye, kabhi dekha?",
+     "KABHI?"
+    ]
+   ]
+  },
+  {
+   "type": "twist",
+   "voice": [
+    "सच ये है, कि दिक्कत, आपकी ऐड में नहीं, गलत शब्दों में है।",
+    "आपकी ऐड, उन लोगों को भी दिख रही है, जो खरीदने आए ही नहीं।"
+   ],
+   "l1": "Problem aapki",
+   "struck": "AD MEIN",
+   "nahi": "NAHI",
+   "l2": "Galat keywords mein hai",
+   "big": [
+    "GALAT",
+    "SHABD"
+   ]
+  },
+  {
+   "type": "card",
+   "num": "01",
+   "tone": "bad",
+   "voice": [
+    "पहली गलती, फ्री, नौकरी, और सीखने वाले शब्द। ऐसे लोग भी क्लिक करते हैं, और पैसा आपका कटता है।"
+   ],
+   "title": [
+    "'Free' aur 'job'",
+    "wale clicks"
+   ],
+   "bullets": [
+    "Free tips dhoondhne wale",
+    "Naukri dhoondhne wale",
+    "Course dhoondhne wale"
+   ]
+  },
+  {
+   "type": "card",
+   "num": "02",
+   "tone": "bad",
+   "voice": [
+    "दूसरी गलती, बहुत खुले शब्द। आप [en:AC repair] करते हो, पर ऐड, [en:AC] खरीदने वालों को भी दिख रही है।"
+   ],
+   "title": [
+    "Bahut khule",
+    "keywords"
+   ],
+   "bullets": [
+    "Aap AC repair karte ho",
+    "Ad dikhi AC kharidne walon ko",
+    "Click hua, kaam nahi"
+   ]
+  },
+  {
+   "type": "statement",
+   "voice": [
+    "क्या आपने कभी, वो लिस्ट खोली है, जिसमें लिखा होता है, कि लोगों ने असल में, क्या ढूंढा?",
+    "वहीं पता चलता है, कि पैसा कहाँ जा रहा है।"
+   ],
+   "lines": [
+    "Search terms wali list"
+   ],
+   "big": [
+    "KABHI",
+    "KHOLI?"
+   ],
+   "sub": "wahin dikhta hai paisa kahan gaya"
+  },
+  {
+   "type": "card",
+   "num": "03",
+   "tone": "good",
+   "voice": [
+    "तो क्या करें? हर हफ्ते, वो लिस्ट देखो, बेकार शब्दों को, [en:negative keywords] में डालो, और अपने काम, और अपने शहर वाले शब्द रखो।"
+   ],
+   "title": [
+    "Har hafte",
+    "safai karo"
+   ],
+   "bullets": [
+    "Search terms dekho",
+    "Bekaar shabd = negative",
+    "Kaam + shehar wale keywords"
+   ]
+  },
+  {
+   "type": "numbers",
+   "voice": [
+    "अब बताओ, आपने आखिरी बार, वो लिस्ट कब देखी थी?",
+    "कमेंट में लिखो, एक, इस हफ्ते। दो, इस महीने। या तीन, कभी नहीं।"
+   ],
+   "pre": "Sach batao...",
+   "big": "LIST KAB DEKHI?",
+   "sub": "search terms wali",
+   "ask": "Comment mein number likho",
+   "options": [
+    "1",
+    "2",
+    "3"
+   ],
+   "after": "1 is hafte · 2 is mahine · 3 kabhi nahi"
+  },
+  {
+   "type": "cta",
+   "q": [
+    "Ads ka paisa",
+    "bachana hai?"
+   ]
+  }
+ ]
+}
