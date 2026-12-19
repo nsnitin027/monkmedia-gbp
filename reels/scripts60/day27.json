@@ -1,0 +1,60 @@
+{
+ "day": 27,
+ "date": "2027-01-15",
+ "topic": "Restaurant ke liye website",
+ "status": "script",
+ "scenes": [
+  {
+   "part": "hook",
+   "voice": [
+    "क्या आपका खाना शानदार है, पर नए ग्राहक कम आते हैं?",
+    "शायद वो आपको online, ढूंढ ही नहीं पाते।"
+   ]
+  },
+  {
+   "part": "pain",
+   "voice": [
+    "क्या ग्राहक menu देखने के लिए, सिर्फ़ delivery app पे जाता है?",
+    "और वहाँ, हर order पे, commission कटता है?"
+   ]
+  },
+  {
+   "part": "twist",
+   "voice": [
+    "सच ये है, कि अपनी website, आपकी अपनी खिड़की है, बिना किसी के बीच में।",
+    "Menu, photos, और direct order, सब आपका।"
+   ]
+  },
+  {
+   "part": "p1",
+   "voice": [
+    "पहला, website पे, पूरा menu, rate के साथ, साफ़ डालो।"
+   ]
+  },
+  {
+   "part": "p2",
+   "voice": [
+    "दूसरा, खाने और जगह की, असली और अच्छी photos लगाओ।"
+   ]
+  },
+  {
+   "part": "p3",
+   "voice": [
+    "तीसरा, table booking या direct order के लिए, WhatsApp button रखो।"
+   ]
+  },
+  {
+   "part": "ask",
+   "voice": [
+    "अब बताओ, आपके ज़्यादातर order कहाँ से आते हैं?",
+    "Comment में लिखो, app, direct, या dine in।"
+   ]
+  },
+  {
+   "part": "cta",
+   "voice": [
+    "और अगर free SEO audit चाहिए, तो comment करो AUDIT, या हमें DM करो।"
+   ]
+  }
+ ]
+}

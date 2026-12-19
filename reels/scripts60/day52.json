@@ -1,0 +1,60 @@
+{
+ "day": 52,
+ "date": "2027-02-09",
+ "topic": "Website vs visiting card",
+ "status": "script",
+ "scenes": [
+  {
+   "part": "hook",
+   "voice": [
+    "क्या आप आज भी, नया ग्राहक मिलने पे, सिर्फ़ visiting card देते हो?",
+    "और वो card, उसकी जेब में ही खो जाता है?"
+   ]
+  },
+  {
+   "part": "pain",
+   "voice": [
+    "क्या card पे, सिर्फ़ नाम और number है?",
+    "आपके काम का, कोई सबूत नहीं?"
+   ]
+  },
+  {
+   "part": "twist",
+   "voice": [
+    "सच ये है, कि website, ऐसा visiting card है, जो कभी खोता नहीं।",
+    "और जिसमें, आपका पूरा काम दिखता है।"
+   ]
+  },
+  {
+   "part": "p1",
+   "voice": [
+    "पहला, अपने visiting card पे, website का पता डालो।"
+   ]
+  },
+  {
+   "part": "p2",
+   "voice": [
+    "दूसरा, card पे, एक QR code लगाओ, जो सीधे website खोले।"
+   ]
+  },
+  {
+   "part": "p3",
+   "voice": [
+    "तीसरा, website पे, वो सब रखो, जो card पे नहीं आ सकता।"
+   ]
+  },
+  {
+   "part": "ask",
+   "voice": [
+    "अब बताओ, आपके visiting card पे, website है?",
+    "Comment में लिखो, हाँ, नहीं, या card ही नहीं है।"
+   ]
+  },
+  {
+   "part": "cta",
+   "voice": [
+    "और अगर free SEO audit चाहिए, तो comment करो AUDIT, या हमें DM करो।"
+   ]
+  }
+ ]
+}

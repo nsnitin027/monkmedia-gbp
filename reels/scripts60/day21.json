@@ -1,0 +1,60 @@
+{
+ "day": 21,
+ "date": "2027-01-09",
+ "topic": "Enquiry form ya bas number",
+ "status": "script",
+ "scenes": [
+  {
+   "part": "hook",
+   "voice": [
+    "क्या आपकी website पे, सिर्फ़ एक number लिखा है?",
+    "तो जो ग्राहक call करने में झिझकता है, वो चुपचाप चला जाता है।"
+   ]
+  },
+  {
+   "part": "pain",
+   "voice": [
+    "क्या हर ग्राहक, उसी वक्त call कर सकता है?",
+    "office में बैठा, या रात को देर से search करने वाला?"
+   ]
+  },
+  {
+   "part": "twist",
+   "voice": [
+    "सच ये है, कि हर ग्राहक, अपने तरीके से बात करना चाहता है।",
+    "जितने आसान रास्ते, उतनी ज़्यादा enquiry।"
+   ]
+  },
+  {
+   "part": "p1",
+   "voice": [
+    "पहला, एक छोटा सा form रखो, बस नाम, number, और ज़रूरत।"
+   ]
+  },
+  {
+   "part": "p2",
+   "voice": [
+    "दूसरा, form भरते ही, आपके WhatsApp या email पे message आए।"
+   ]
+  },
+  {
+   "part": "p3",
+   "voice": [
+    "तीसरा, हर enquiry का, जितनी जल्दी हो सके, जवाब दो।"
+   ]
+  },
+  {
+   "part": "ask",
+   "voice": [
+    "अब बताओ, आपकी website पे enquiry form है?",
+    "Comment में लिखो, हाँ, नहीं, या बनवाना है।"
+   ]
+  },
+  {
+   "part": "cta",
+   "voice": [
+    "और अगर free SEO audit चाहिए, तो comment करो AUDIT, या हमें DM करो।"
+   ]
+  }
+ ]
+}

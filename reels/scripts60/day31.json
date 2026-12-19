@@ -1,0 +1,60 @@
+{
+ "day": 31,
+ "date": "2027-01-19",
+ "topic": "Gym / fitness website",
+ "status": "script",
+ "scenes": [
+  {
+   "part": "hook",
+   "voice": [
+    "क्या लोग आपके gym के बाहर से गुज़रते हैं, पर अंदर नहीं आते?",
+    "शायद वो पहले, online देखना चाहते हैं।"
+   ]
+  },
+  {
+   "part": "pain",
+   "voice": [
+    "क्या आपकी fees, timing, और trainers की जानकारी, कहीं online है?",
+    "या हर बार, लोगों को आके पूछना पड़ता है?"
+   ]
+  },
+  {
+   "part": "twist",
+   "voice": [
+    "सच ये है, कि नया member, join करने से पहले, माहौल देखना चाहता है।",
+    "Website पे वो माहौल, पहले से दिख सकता है।"
+   ]
+  },
+  {
+   "part": "p1",
+   "voice": [
+    "पहला, gym, machines, और trainers की असली photos और videos डालो।"
+   ]
+  },
+  {
+   "part": "p2",
+   "voice": [
+    "दूसरा, plans, timing, और location, साफ़ लिखो।"
+   ]
+  },
+  {
+   "part": "p3",
+   "voice": [
+    "तीसरा, free trial book करने का button रखो।"
+   ]
+  },
+  {
+   "part": "ask",
+   "voice": [
+    "अब बताओ, आपके gym में, नए members कैसे आते हैं?",
+    "Comment में लिखो, Google, Instagram, या दोस्तों से।"
+   ]
+  },
+  {
+   "part": "cta",
+   "voice": [
+    "और अगर free SEO audit चाहिए, तो comment करो AUDIT, या हमें DM करो।"
+   ]
+  }
+ ]
+}

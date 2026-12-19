@@ -4,6 +4,15 @@ Business: The Monk Media — digital marketing agency, Sonipat (only real office
 Services: SEO, AI SEO / GEO, Google Business Profile, Google Ads / PPC, Meta Ads, social media, website design & development, white label, free SEO audit.
 Buffer: organization "My organization" (id 6b09854f49dfaac5874f0ed8). Instagram channel `themonkmedia` id 6b1664c45ead0a865d411509 (business). Facebook page: not connected yet — if `list_channels` shows a facebook page, post the same reel there too (`metadata.facebook.type: "reel"`).
 
+## ★ 60-day plan (20 Dec 2026 → 17 Feb 2027) — ONE reel a day, 20:30 IST — overrides the slot sections below
+- The owner stopped the LinkedIn/morning reel. Only the evening website + SEO reel runs.
+- Scripts are fixed in advance: `reels/scripts60/dayNN.json` (day 1 = 2026-12-20; pick the file whose `date` = today IST). Voice lines are final — **never change their text** (they are already recorded). Index: `scripts60/INDEX.md`.
+- Voice file: `reels/audio/days/dayNN.mp3` (owner's ElevenLabs Roger recording, uploaded by him). If it is missing: run `python3 tools/eleven.py check`; if key OK, use `"voice_engine": "elevenlabs"` with the same lines; otherwise PushNotification the owner asking for that day's MP3 ("Day NN.mp3") in the run's chat and wait (post only before 20:30, or on his yes after).
+- Build `reels/YYYY-MM-DD-pm.json` (paper style) from the day file: one scene per `part` (hook, pain, twist, p1, p2, p3, ask, cta) — or merge p1–p3 into one `checklist` scene whose rows tick on each line (`step` ≈ line length) — choose scene types that SHOW the topic (search / chat / gbp / compare / checklist / phone / notes / comment / stat / compose / headline), 6–8 chapters, 1–2 Fluent 3D people. On-screen text = short Hinglish summary of each line (never contradict the voice).
+- Optional real stat (on screen only, `stat` scene or as a stamp) when it directly supports what the voice says; same sourcing rules as the evening section; else no stat.
+- `python3 tools/cuts.py SLOT.json audio/days/dayNN.mp3` → check plan → `--write`. Length must be 55–65 s: set `scene_pad` 0.45–1.0 and `end_hold` 1.2–2.5 as needed.
+- Then Phase B steps 6–11 (stills, render, push, Buffer customScheduled 20:30, caption with the topic + fixed CTA lines + hashtags, get_post, log). Update the day's row in `scripts60/INDEX.md` to `scheduled <Buffer id>`.
+
 ## Owner's rules (updated 19 Dec 2026)
 - **Style: "paper"** for every reel (`"style": "paper"` in the spec → `tools/paper.py`): cream graph-paper + dark plum scenes, serif title with magenta italic keyword, animated UI mock-ups, rubber stamps, chapter bar, line-art skyline. Approved example: `reels/2026-12-19-pm.json`.
 - **Voice: the owner's ElevenLabs voice ("Roger", same settings he used: Stability 50, Similarity 75).** NOT the built-in piper AI voice — never fall back to piper or to a silent reel. The owner generates the MP3 from the script we send and replies with it in the run's chat.

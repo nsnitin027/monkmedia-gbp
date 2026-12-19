@@ -1,0 +1,60 @@
+{
+ "day": 16,
+ "date": "2027-01-04",
+ "topic": "Domain aur email apne naam pe",
+ "status": "script",
+ "scenes": [
+  {
+   "part": "hook",
+   "voice": [
+    "क्या आपकी website का domain, आपके नाम पे है, या बनाने वाले के नाम पे?",
+    "क्या आपको, उसका password पता है?"
+   ]
+  },
+  {
+   "part": "pain",
+   "voice": [
+    "क्या आप business के लिए, आज भी gmail वाला email देते हो?",
+    "जबकि बड़े ग्राहक, company वाला email देखना पसंद करते हैं?"
+   ]
+  },
+  {
+   "part": "twist",
+   "voice": [
+    "सच ये है, कि domain, आपकी online ज़मीन है।",
+    "ज़मीन किसी और के नाम पे हो, तो खतरा हमेशा रहता है।"
+   ]
+  },
+  {
+   "part": "p1",
+   "voice": [
+    "पहला, check करो, domain और hosting, आपके नाम और email पे हों।"
+   ]
+  },
+  {
+   "part": "p2",
+   "voice": [
+    "दूसरा, सारे login और password, अपने पास सुरक्षित रखो।"
+   ]
+  },
+  {
+   "part": "p3",
+   "voice": [
+    "तीसरा, अपने domain वाला email बनाओ, जैसे info आपका domain।"
+   ]
+  },
+  {
+   "part": "ask",
+   "voice": [
+    "अब बताओ, आपकी website का login, आपके पास है?",
+    "Comment में लिखो, हाँ, नहीं, या पता नहीं।"
+   ]
+  },
+  {
+   "part": "cta",
+   "voice": [
+    "और अगर free SEO audit चाहिए, तो comment करो AUDIT, या हमें DM करो।"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "day": 2,
+ "date": "2026-12-21",
+ "topic": "Website nahi = bharosa kam",
+ "status": "script",
+ "scenes": [
+  {
+   "part": "hook",
+   "voice": [
+    "क्या ग्राहक आपसे पूछता है, भाई आपकी website है क्या?",
+    "और आप कहते हो, नहीं, बस Instagram है?"
+   ]
+  },
+  {
+   "part": "pain",
+   "voice": [
+    "क्या आपको लगता है, कि छोटे business को website की ज़रूरत नहीं?",
+    "तो फिर बड़ा order, दूसरे के पास क्यों चला जाता है?"
+   ]
+  },
+  {
+   "part": "twist",
+   "voice": [
+    "सच ये है, कि website आज, आपका visiting card नहीं, आपकी दुकान का शीशा है।",
+    "ग्राहक उसी से अंदाज़ा लगाता है, कि आप कितने भरोसेमंद हो।"
+   ]
+  },
+  {
+   "part": "p1",
+   "voice": [
+    "पहला, website पे असली photos डालो, अपनी दुकान, अपनी team, अपना काम।"
+   ]
+  },
+  {
+   "part": "p2",
+   "voice": [
+    "दूसरा, पूरा address, map, और GST जैसी जानकारी साफ़ दिखे।"
+   ]
+  },
+  {
+   "part": "p3",
+   "voice": [
+    "तीसरा, ग्राहकों के असली reviews, अपनी website पे भी दिखाओ।"
+   ]
+  },
+  {
+   "part": "ask",
+   "voice": [
+    "अब बताओ, आपके business की website है?",
+    "Comment में लिखो, हाँ, नहीं, या बन रही है।"
+   ]
+  },
+  {
+   "part": "cta",
+   "voice": [
+    "और अगर free SEO audit चाहिए, तो comment करो AUDIT, या हमें DM करो।"
+   ]
+  }
+ ]
+}

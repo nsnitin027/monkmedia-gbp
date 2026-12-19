@@ -1,0 +1,60 @@
+{
+ "day": 51,
+ "date": "2027-02-08",
+ "topic": "Mobile menu aur navigation",
+ "status": "script",
+ "scenes": [
+  {
+   "part": "hook",
+   "voice": [
+    "क्या आपकी website पे, ग्राहक को, menu ही नहीं मिलता?",
+    "या मिलता है, तो उसमें, बीस options?"
+   ]
+  },
+  {
+   "part": "pain",
+   "voice": [
+    "क्या ग्राहक, rate या contact page ढूंढते ढूंढते, थक जाता है?",
+    "और वापस, Google पे चला जाता है?"
+   ]
+  },
+  {
+   "part": "twist",
+   "voice": [
+    "सच ये है, कि ग्राहक को जो चाहिए, वो दो click में मिलना चाहिए।",
+    "भूलभुलैया में, कोई नहीं रुकता।"
+   ]
+  },
+  {
+   "part": "p1",
+   "voice": [
+    "पहला, menu में, बस ज़रूरी pages रखो, जैसे services, rate, और contact।"
+   ]
+  },
+  {
+   "part": "p2",
+   "voice": [
+    "दूसरा, phone पे, menu का button, साफ़ और बड़ा रखो।"
+   ]
+  },
+  {
+   "part": "p3",
+   "voice": [
+    "तीसरा, हर page से, contact तक, एक click का रास्ता हो।"
+   ]
+  },
+  {
+   "part": "ask",
+   "voice": [
+    "अब बताओ, आपकी website के menu में, कितने options हैं?",
+    "Comment में लिखो, पाँच तक, दस तक, या गिने नहीं।"
+   ]
+  },
+  {
+   "part": "cta",
+   "voice": [
+    "और अगर free SEO audit चाहिए, तो comment करो AUDIT, या हमें DM करो।"
+   ]
+  }
+ ]
+}

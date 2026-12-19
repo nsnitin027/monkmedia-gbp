@@ -1,0 +1,60 @@
+{
+ "day": 36,
+ "date": "2027-01-24",
+ "topic": "Price list website pe",
+ "status": "script",
+ "scenes": [
+  {
+   "part": "hook",
+   "voice": [
+    "क्या आप website पे rate नहीं डालते, सोच के कि competitor देख लेगा?",
+    "पर ग्राहक भी, rate ना देख के, चला जाता है।"
+   ]
+  },
+  {
+   "part": "pain",
+   "voice": [
+    "क्या हर दूसरा call, बस rate पूछने के लिए होता है?",
+    "और rate सुनते ही, आधे लोग गायब?"
+   ]
+  },
+  {
+   "part": "twist",
+   "voice": [
+    "सच ये है, कि rate छुपाने से, सही ग्राहक भी डर जाता है।",
+    "साफ़ rate, सही ग्राहक को लाता है, और टाइम बचाता है।"
+   ]
+  },
+  {
+   "part": "p1",
+   "voice": [
+    "पहला, कम से कम, शुरुआती rate या range, website पे ज़रूर लिखो।"
+   ]
+  },
+  {
+   "part": "p2",
+   "voice": [
+    "दूसरा, साथ में बताओ, उस rate में क्या क्या शामिल है।"
+   ]
+  },
+  {
+   "part": "p3",
+   "voice": [
+    "तीसरा, custom काम के लिए, quote का form रखो।"
+   ]
+  },
+  {
+   "part": "ask",
+   "voice": [
+    "अब बताओ, आप अपनी website पे rate डालते हो?",
+    "Comment में लिखो, हाँ, नहीं, या कुछ ही।"
+   ]
+  },
+  {
+   "part": "cta",
+   "voice": [
+    "और अगर free SEO audit चाहिए, तो comment करो AUDIT, या हमें DM करो।"
+   ]
+  }
+ ]
+}

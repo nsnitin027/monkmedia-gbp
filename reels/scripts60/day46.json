@@ -1,0 +1,60 @@
+{
+ "day": 46,
+ "date": "2027-02-03",
+ "topic": "Festive season ki taiyari",
+ "status": "script",
+ "scenes": [
+  {
+   "part": "hook",
+   "voice": [
+    "क्या त्योहार के season में, आप बस, दुकान सजाते हो?",
+    "पर online दुकान, वैसी की वैसी?"
+   ]
+  },
+  {
+   "part": "pain",
+   "voice": [
+    "क्या ग्राहक, त्योहार से पहले ही, online offers ढूंढ लेता है?",
+    "और आप, तब तक, तैयार ही नहीं होते?"
+   ]
+  },
+  {
+   "part": "twist",
+   "voice": [
+    "सच ये है, कि त्योहार की खरीदारी, search से, बहुत पहले शुरू हो जाती है।",
+    "पहले तैयार, तो पहले दिखोगे।"
+   ]
+  },
+  {
+   "part": "p1",
+   "voice": [
+    "पहला, त्योहार से पहले, website पे offer का page बनाओ।"
+   ]
+  },
+  {
+   "part": "p2",
+   "voice": [
+    "दूसरा, Google profile पे, offer की post डालो।"
+   ]
+  },
+  {
+   "part": "p3",
+   "voice": [
+    "तीसरा, timing बदली है, तो हर जगह update करो।"
+   ]
+  },
+  {
+   "part": "ask",
+   "voice": [
+    "अब बताओ, आप त्योहार की online तैयारी, कब शुरू करते हो?",
+    "Comment में लिखो, पहले से, उसी हफ्ते, या कभी नहीं।"
+   ]
+  },
+  {
+   "part": "cta",
+   "voice": [
+    "और अगर free SEO audit चाहिए, तो comment करो AUDIT, या हमें DM करो।"
+   ]
+  }
+ ]
+}

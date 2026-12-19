@@ -1,0 +1,60 @@
+{
+ "day": 43,
+ "date": "2027-01-31",
+ "topic": "Website maintenance",
+ "status": "script",
+ "scenes": [
+  {
+   "part": "hook",
+   "voice": [
+    "क्या आपने website बनवाई, और फिर, भूल गए?",
+    "जैसे दुकान खोल के, कभी झाड़ू ही ना लगाओ?"
+   ]
+  },
+  {
+   "part": "pain",
+   "voice": [
+    "क्या आपकी website पे, टूटे links, या ना खुलने वाले pages हैं?",
+    "क्या form भरने पे, message आता भी है?"
+   ]
+  },
+  {
+   "part": "twist",
+   "voice": [
+    "सच ये है, कि website, एक बार का काम नहीं, लगातार की देखभाल है।",
+    "छोटी गड़बड़ी, बड़ा ग्राहक खो सकती है।"
+   ]
+  },
+  {
+   "part": "p1",
+   "voice": [
+    "पहला, हर महीने, अपनी website खुद, phone और computer पे चलाके देखो।"
+   ]
+  },
+  {
+   "part": "p2",
+   "voice": [
+    "दूसरा, form भर के, test करो, कि message पहुँचता है।"
+   ]
+  },
+  {
+   "part": "p3",
+   "voice": [
+    "तीसरा, पुरानी जानकारी, और टूटे links, ठीक करवाओ।"
+   ]
+  },
+  {
+   "part": "ask",
+   "voice": [
+    "अब बताओ, आपने आखिरी बार, अपनी website का form, कब test किया?",
+    "Comment में लिखो, इस महीने, कभी, या आज करूँगा।"
+   ]
+  },
+  {
+   "part": "cta",
+   "voice": [
+    "और अगर free SEO audit चाहिए, तो comment करो AUDIT, या हमें DM करो।"
+   ]
+  }
+ ]
+}

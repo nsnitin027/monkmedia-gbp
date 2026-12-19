@@ -1,0 +1,60 @@
+{
+ "day": 3,
+ "date": "2026-12-22",
+ "topic": "Mobile pe dheemi website",
+ "status": "script",
+ "scenes": [
+  {
+   "part": "hook",
+   "voice": [
+    "क्या आपकी website, phone पे खुलने में बहुत टाइम लेती है?",
+    "तो ग्राहक इंतज़ार नहीं करता, वो वापस चला जाता है।"
+   ]
+  },
+  {
+   "part": "pain",
+   "voice": [
+    "क्या आपने कभी, अपनी website, अपने ही phone पे खोल के देखी है?",
+    "क्या photos धीरे आती हैं, और button छोटे छोटे हैं?"
+   ]
+  },
+  {
+   "part": "twist",
+   "voice": [
+    "सच ये है, कि आपके ज़्यादातर ग्राहक, phone से ही आते हैं।",
+    "और धीमी website, बिना बोले ग्राहक को भगा देती है।"
+   ]
+  },
+  {
+   "part": "p1",
+   "voice": [
+    "पहला, बड़ी photos को छोटा करो, ताकि page जल्दी खुले।"
+   ]
+  },
+  {
+   "part": "p2",
+   "voice": [
+    "दूसरा, phone पे बड़े और साफ़ button रखो, call और WhatsApp के।"
+   ]
+  },
+  {
+   "part": "p3",
+   "voice": [
+    "तीसरा, फालतू के slider और popup हटाओ।"
+   ]
+  },
+  {
+   "part": "ask",
+   "voice": [
+    "अब बताओ, आपकी website phone पे कितनी जल्दी खुलती है?",
+    "Comment में लिखो, फटाफट, ठीक ठाक, या बहुत धीरे।"
+   ]
+  },
+  {
+   "part": "cta",
+   "voice": [
+    "और अगर free SEO audit चाहिए, तो comment करो AUDIT, या हमें DM करो।"
+   ]
+  }
+ ]
+}

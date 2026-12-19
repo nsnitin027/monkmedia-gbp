@@ -1,0 +1,60 @@
+{
+ "day": 58,
+ "date": "2027-02-15",
+ "topic": "Website par galat jaankari",
+ "status": "script",
+ "scenes": [
+  {
+   "part": "hook",
+   "voice": [
+    "क्या आपकी website पे, वो service अभी भी लिखी है, जो आपने बंद कर दी?",
+    "और ग्राहक, उसी के लिए call करता है?"
+   ]
+  },
+  {
+   "part": "pain",
+   "voice": [
+    "क्या timing बदल गई, पर website पे पुरानी है?",
+    "और ग्राहक, बंद दुकान पे पहुँच जाता है?"
+   ]
+  },
+  {
+   "part": "twist",
+   "voice": [
+    "सच ये है, कि गलत जानकारी, कोई जानकारी ना होने से भी बुरी है।",
+    "ग्राहक नाराज़, और भरोसा खत्म।"
+   ]
+  },
+  {
+   "part": "p1",
+   "voice": [
+    "पहला, हर तीन महीने में, website की सारी जानकारी check करो।"
+   ]
+  },
+  {
+   "part": "p2",
+   "voice": [
+    "दूसरा, timing, rate, या service बदले, तो उसी दिन update करो।"
+   ]
+  },
+  {
+   "part": "p3",
+   "voice": [
+    "तीसरा, यही बदलाव, Google profile पे भी करो।"
+   ]
+  },
+  {
+   "part": "ask",
+   "voice": [
+    "अब बताओ, आपकी website पे, सब जानकारी आज की है?",
+    "Comment में लिखो, हाँ, शायद, या check करूँगा।"
+   ]
+  },
+  {
+   "part": "cta",
+   "voice": [
+    "और अगर free SEO audit चाहिए, तो comment करो AUDIT, या हमें DM करो।"
+   ]
+  }
+ ]
+}

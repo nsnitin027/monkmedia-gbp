@@ -1,0 +1,60 @@
+{
+ "day": 29,
+ "date": "2027-01-17",
+ "topic": "Real estate website",
+ "status": "script",
+ "scenes": [
+  {
+   "part": "hook",
+   "voice": [
+    "क्या आप property का काम करते हो, और ग्राहक हर बार, WhatsApp पे photos माँगता है?",
+    "और आप, हर बार, वही photos भेजते हो?"
+   ]
+  },
+  {
+   "part": "pain",
+   "voice": [
+    "क्या आपकी listings, बस groups में घूमती हैं?",
+    "जहाँ आपका नाम, कहीं पीछे छूट जाता है?"
+   ]
+  },
+  {
+   "part": "twist",
+   "voice": [
+    "सच ये है, कि अपनी website, आपकी अपनी showroom है।",
+    "Group में आप भीड़ हो, website पे आप brand हो।"
+   ]
+  },
+  {
+   "part": "p1",
+   "voice": [
+    "पहला, हर property का, photos, location, और details के साथ अलग page बनाओ।"
+   ]
+  },
+  {
+   "part": "p2",
+   "voice": [
+    "दूसरा, इलाके के हिसाब से, listings को बाँटो।"
+   ]
+  },
+  {
+   "part": "p3",
+   "voice": [
+    "तीसरा, हर page पे, site visit के लिए, call और WhatsApp button रखो।"
+   ]
+  },
+  {
+   "part": "ask",
+   "voice": [
+    "अब बताओ, आप listings कहाँ share करते हो?",
+    "Comment में लिखो, groups, portal, या अपनी website।"
+   ]
+  },
+  {
+   "part": "cta",
+   "voice": [
+    "और अगर free SEO audit चाहिए, तो comment करो AUDIT, या हमें DM करो।"
+   ]
+  }
+ ]
+}

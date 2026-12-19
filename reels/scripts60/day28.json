@@ -1,0 +1,60 @@
+{
+ "day": 28,
+ "date": "2027-01-16",
+ "topic": "Coaching institute website",
+ "status": "script",
+ "scenes": [
+  {
+   "part": "hook",
+   "voice": [
+    "क्या parents, admission से पहले, आपके institute के बारे में, Google पे पढ़ते हैं?",
+    "तो उन्हें वहाँ क्या मिलता है?"
+   ]
+  },
+  {
+   "part": "pain",
+   "voice": [
+    "क्या आपकी fees, batch timing, और faculty की जानकारी, कहीं online है?",
+    "या सब कुछ, बस pamphlet में है?"
+   ]
+  },
+  {
+   "part": "twist",
+   "voice": [
+    "सच ये है, कि parents, बच्चे के भविष्य का फैसला, जानकारी देख के करते हैं।",
+    "जितनी साफ़ जानकारी, उतना भरोसा।"
+   ]
+  },
+  {
+   "part": "p1",
+   "voice": [
+    "पहला, website पे, courses, batches, और faculty की जानकारी डालो।"
+   ]
+  },
+  {
+   "part": "p2",
+   "voice": [
+    "दूसरा, असली students और parents के reviews दिखाओ, उनकी इजाज़त से।"
+   ]
+  },
+  {
+   "part": "p3",
+   "voice": [
+    "तीसरा, demo class या counselling के लिए, form और WhatsApp button रखो।"
+   ]
+  },
+  {
+   "part": "ask",
+   "voice": [
+    "अब बताओ, आपके institute में admission, कैसे आते हैं?",
+    "Comment में लिखो, Google, pamphlet, या word of mouth।"
+   ]
+  },
+  {
+   "part": "cta",
+   "voice": [
+    "और अगर free SEO audit चाहिए, तो comment करो AUDIT, या हमें DM करो।"
+   ]
+  }
+ ]
+}

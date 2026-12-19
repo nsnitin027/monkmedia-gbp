@@ -1,0 +1,60 @@
+{
+ "day": 18,
+ "date": "2027-01-06",
+ "topic": "Website ka pehla screen",
+ "status": "script",
+ "scenes": [
+  {
+   "part": "hook",
+   "voice": [
+    "क्या ग्राहक आपकी website खोलते ही समझ जाता है, कि आप क्या करते हो?",
+    "या उसे नीचे तक scroll करना पड़ता है?"
+   ]
+  },
+  {
+   "part": "pain",
+   "voice": [
+    "क्या पहली screen पे, बस एक बड़ी photo और welcome लिखा है?",
+    "ना service, ना शहर, ना call button?"
+   ]
+  },
+  {
+   "part": "twist",
+   "voice": [
+    "सच ये है, कि ग्राहक कुछ ही पल में फैसला कर लेता है, रुकना है या जाना है।",
+    "पहली screen ही, आपकी असली दुकान है।"
+   ]
+  },
+  {
+   "part": "p1",
+   "voice": [
+    "पहला, सबसे ऊपर लिखो, आप क्या करते हो, और किस शहर में।"
+   ]
+  },
+  {
+   "part": "p2",
+   "voice": [
+    "दूसरा, उसके ठीक नीचे, call और WhatsApp का button रखो।"
+   ]
+  },
+  {
+   "part": "p3",
+   "voice": [
+    "तीसरा, एक लाइन में बताओ, ग्राहक आपको ही क्यों चुने।"
+   ]
+  },
+  {
+   "part": "ask",
+   "voice": [
+    "अब बताओ, आपकी website की पहली screen पे, क्या लिखा है?",
+    "Comment में लिखो, service, welcome, या पता नहीं।"
+   ]
+  },
+  {
+   "part": "cta",
+   "voice": [
+    "और अगर free SEO audit चाहिए, तो comment करो AUDIT, या हमें DM करो।"
+   ]
+  }
+ ]
+}

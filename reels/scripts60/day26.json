@@ -1,0 +1,60 @@
+{
+ "day": 26,
+ "date": "2027-01-14",
+ "topic": "Clinic ke liye website",
+ "status": "script",
+ "scenes": [
+  {
+   "part": "hook",
+   "voice": [
+    "क्या आप doctor हो, और मरीज़ आपको, बस किसी के कहने पे ढूंढते हैं?",
+    "पर नया मरीज़, पहले Google पे देखता है।"
+   ]
+  },
+  {
+   "part": "pain",
+   "voice": [
+    "क्या मरीज़ phone करके, बार बार timing पूछते हैं?",
+    "और appointment के लिए, लाइन लगती है?"
+   ]
+  },
+  {
+   "part": "twist",
+   "voice": [
+    "सच ये है, कि मरीज़ इलाज से पहले, भरोसा ढूंढता है।",
+    "और वो भरोसा, आपकी website और reviews से आता है।"
+   ]
+  },
+  {
+   "part": "p1",
+   "voice": [
+    "पहला, website पे, अपनी qualification, अनुभव, और clinic की photos डालो।"
+   ]
+  },
+  {
+   "part": "p2",
+   "voice": [
+    "दूसरा, OPD timing, address, और map, साफ़ दिखाओ।"
+   ]
+  },
+  {
+   "part": "p3",
+   "voice": [
+    "तीसरा, online appointment या WhatsApp booking का button रखो।"
+   ]
+  },
+  {
+   "part": "ask",
+   "voice": [
+    "अब बताओ, आपके clinic पे, नए मरीज़ कहाँ से आते हैं?",
+    "Comment में लिखो, Google, जान पहचान, या दोनों।"
+   ]
+  },
+  {
+   "part": "cta",
+   "voice": [
+    "और अगर free SEO audit चाहिए, तो comment करो AUDIT, या हमें DM करो।"
+   ]
+  }
+ ]
+}

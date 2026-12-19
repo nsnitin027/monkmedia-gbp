@@ -1,0 +1,60 @@
+{
+ "day": 57,
+ "date": "2027-02-14",
+ "topic": "Website se WhatsApp catalog",
+ "status": "script",
+ "scenes": [
+  {
+   "part": "hook",
+   "voice": [
+    "क्या आप ग्राहक को, हर बार, एक एक photo, WhatsApp पे भेजते हो?",
+    "और वो, बीच में ही, जवाब देना बंद कर देता है?"
+   ]
+  },
+  {
+   "part": "pain",
+   "voice": [
+    "क्या आपके products या services, एक जगह, सजे हुए नहीं हैं?",
+    "जहाँ ग्राहक, आराम से देख सके?"
+   ]
+  },
+  {
+   "part": "twist",
+   "voice": [
+    "सच ये है, कि ग्राहक, खुद देखना पसंद करता है, बार बार पूछना नहीं।",
+    "एक link, सौ photos से अच्छा है।"
+   ]
+  },
+  {
+   "part": "p1",
+   "voice": [
+    "पहला, website पे, products या services का, साफ़ catalog page बनाओ।"
+   ]
+  },
+  {
+   "part": "p2",
+   "voice": [
+    "दूसरा, WhatsApp पे, photos की जगह, वही link भेजो।"
+   ]
+  },
+  {
+   "part": "p3",
+   "voice": [
+    "तीसरा, catalog में, हर item के साथ, पूछने का button रखो।"
+   ]
+  },
+  {
+   "part": "ask",
+   "voice": [
+    "अब बताओ, आप ग्राहक को, details कैसे भेजते हो?",
+    "Comment में लिखो, photos, PDF, या link।"
+   ]
+  },
+  {
+   "part": "cta",
+   "voice": [
+    "और अगर free SEO audit चाहिए, तो comment करो AUDIT, या हमें DM करो।"
+   ]
+  }
+ ]
+}

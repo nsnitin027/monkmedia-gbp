@@ -1,0 +1,60 @@
+{
+ "day": 45,
+ "date": "2027-02-02",
+ "topic": "Website ka data",
+ "status": "script",
+ "scenes": [
+  {
+   "part": "hook",
+   "voice": [
+    "क्या आपको पता है, आपकी website पे, कितने लोग आते हैं?",
+    "और कहाँ से आते हैं?"
+   ]
+  },
+  {
+   "part": "pain",
+   "voice": [
+    "क्या आप, बिना देखे, बस अंदाज़े से, marketing का पैसा लगाते हो?",
+    "पता नहीं, क्या काम कर रहा है, क्या नहीं?"
+   ]
+  },
+  {
+   "part": "twist",
+   "voice": [
+    "सच ये है, कि website का data, आपके business का report card है।",
+    "देखोगे, तभी सुधार पाओगे।"
+   ]
+  },
+  {
+   "part": "p1",
+   "voice": [
+    "पहला, website पे, Google Analytics और Search Console लगवाओ।"
+   ]
+  },
+  {
+   "part": "p2",
+   "voice": [
+    "दूसरा, हर महीने देखो, लोग किस page पे आते हैं, और कहाँ से।"
+   ]
+  },
+  {
+   "part": "p3",
+   "voice": [
+    "तीसरा, जो काम करे, उस पे ज़्यादा ध्यान दो।"
+   ]
+  },
+  {
+   "part": "ask",
+   "voice": [
+    "अब बताओ, क्या आप अपनी website का data देखते हो?",
+    "Comment में लिखो, हाँ, नहीं, या पता नहीं कैसे।"
+   ]
+  },
+  {
+   "part": "cta",
+   "voice": [
+    "और अगर free SEO audit चाहिए, तो comment करो AUDIT, या हमें DM करो।"
+   ]
+  }
+ ]
+}

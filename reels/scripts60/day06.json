@@ -1,0 +1,60 @@
+{
+ "day": 6,
+ "date": "2026-12-25",
+ "topic": "Sirf Instagram vs apni website",
+ "status": "script",
+ "scenes": [
+  {
+   "part": "hook",
+   "voice": [
+    "क्या आपका पूरा business, सिर्फ़ Instagram पे चलता है?",
+    "तो अगर कल account बंद हो गया, तो क्या होगा?"
+   ]
+  },
+  {
+   "part": "pain",
+   "voice": [
+    "क्या ग्राहक बार बार, rate और address, DM में पूछते हैं?",
+    "और आप हर बार, वही जवाब type करते हो?"
+   ]
+  },
+  {
+   "part": "twist",
+   "voice": [
+    "सच ये है, कि Instagram किराए की दुकान है, website आपकी अपनी जगह।",
+    "दोनों साथ हों, तभी business सुरक्षित है।"
+   ]
+  },
+  {
+   "part": "p1",
+   "voice": [
+    "पहला, Instagram चलाते रहो, पर bio में website का link डालो।"
+   ]
+  },
+  {
+   "part": "p2",
+   "voice": [
+    "दूसरा, rate, services, और address, एक बार website पे लिख दो।"
+   ]
+  },
+  {
+   "part": "p3",
+   "voice": [
+    "तीसरा, website पे enquiry form रखो, ताकि lead आपकी अपनी रहे।"
+   ]
+  },
+  {
+   "part": "ask",
+   "voice": [
+    "अब बताओ, आपका business कहाँ से ज़्यादा ग्राहक लाता है?",
+    "Comment में लिखो, Instagram, Google, या दोस्तों से।"
+   ]
+  },
+  {
+   "part": "cta",
+   "voice": [
+    "और अगर free SEO audit चाहिए, तो comment करो AUDIT, या हमें DM करो।"
+   ]
+  }
+ ]
+}

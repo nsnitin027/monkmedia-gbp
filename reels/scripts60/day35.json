@@ -1,0 +1,60 @@
+{
+ "day": 35,
+ "date": "2027-01-23",
+ "topic": "Online order direct",
+ "status": "script",
+ "scenes": [
+  {
+   "part": "hook",
+   "voice": [
+    "क्या आप हर order पे, marketplace को commission देते हो?",
+    "और ग्राहक का number भी, आपके पास नहीं आता?"
+   ]
+  },
+  {
+   "part": "pain",
+   "voice": [
+    "क्या वही ग्राहक, अगली बार, किसी और seller से खरीद लेता है?",
+    "क्योंकि उसे याद ही नहीं, कि सामान आपका था?"
+   ]
+  },
+  {
+   "part": "twist",
+   "voice": [
+    "सच ये है, कि marketplace पे ग्राहक, platform का होता है, आपका नहीं।",
+    "अपनी website पे, ग्राहक हमेशा आपका रहता है।"
+   ]
+  },
+  {
+   "part": "p1",
+   "voice": [
+    "पहला, marketplace चलाते रहो, पर अपनी website भी बनाओ।"
+   ]
+  },
+  {
+   "part": "p2",
+   "voice": [
+    "दूसरा, हर पैकेट में, अपनी website और WhatsApp की जानकारी डालो।"
+   ]
+  },
+  {
+   "part": "p3",
+   "voice": [
+    "तीसरा, वापस आने वाले ग्राहक को, website पे खास फायदा दो।"
+   ]
+  },
+  {
+   "part": "ask",
+   "voice": [
+    "अब बताओ, आपकी ज़्यादातर sale कहाँ से होती है?",
+    "Comment में लिखो, marketplace, website, या दुकान।"
+   ]
+  },
+  {
+   "part": "cta",
+   "voice": [
+    "और अगर free SEO audit चाहिए, तो comment करो AUDIT, या हमें DM करो।"
+   ]
+  }
+ ]
+}

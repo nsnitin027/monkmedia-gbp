@@ -1,0 +1,60 @@
+{
+ "day": 4,
+ "date": "2026-12-23",
+ "topic": "Google Maps pe na dikhna",
+ "status": "script",
+ "scenes": [
+  {
+   "part": "hook",
+   "voice": [
+    "क्या कोई आपके इलाके में, near me search करता है, और आप दिखते ही नहीं?",
+    "तो वो ग्राहक, सीधा आपके पड़ोसी के पास जाता है।"
+   ]
+  },
+  {
+   "part": "pain",
+   "voice": [
+    "क्या आपकी Google profile, अधूरी पड़ी है?",
+    "ना photos, ना timing, ना कोई नई post?"
+   ]
+  },
+  {
+   "part": "twist",
+   "voice": [
+    "सच ये है, कि Google Maps आज, सबसे बड़ा local बाज़ार है।",
+    "और वहाँ, जो पूरा और active दिखता है, वही आगे आता है।"
+   ]
+  },
+  {
+   "part": "p1",
+   "voice": [
+    "पहला, Google profile में हर जानकारी भरो, category, timing, और services।"
+   ]
+  },
+  {
+   "part": "p2",
+   "voice": [
+    "दूसरा, हर हफ्ते नई photo या post डालो।"
+   ]
+  },
+  {
+   "part": "p3",
+   "voice": [
+    "तीसरा, profile से अपनी website का link जोड़ो।"
+   ]
+  },
+  {
+   "part": "ask",
+   "voice": [
+    "अब बताओ, near me search करने पे, आप कौन से नंबर पे आते हो?",
+    "Comment में लिखो, ऊपर, नीचे, या दिखते ही नहीं।"
+   ]
+  },
+  {
+   "part": "cta",
+   "voice": [
+    "और अगर free SEO audit चाहिए, तो comment करो AUDIT, या हमें DM करो।"
+   ]
+  }
+ ]
+}

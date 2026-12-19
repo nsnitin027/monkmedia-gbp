@@ -1,0 +1,60 @@
+{
+ "day": 11,
+ "date": "2026-12-30",
+ "topic": "Ads ka paisa aur website",
+ "status": "script",
+ "scenes": [
+  {
+   "part": "hook",
+   "voice": [
+    "क्या आप ads पे पैसा लगाते हो, पर enquiry नहीं आती?",
+    "तो शायद, गलती ad में नहीं, website में है।"
+   ]
+  },
+  {
+   "part": "pain",
+   "voice": [
+    "क्या ad click करके, ग्राहक सीधे homepage पे पहुँचता है?",
+    "और वहाँ से, उसे समझ ही नहीं आता, कि आगे क्या करे?"
+   ]
+  },
+  {
+   "part": "twist",
+   "voice": [
+    "सच ये है, कि ad सिर्फ़ ग्राहक को दरवाज़े तक लाता है।",
+    "अंदर बुलाने का काम, आपकी website करती है।"
+   ]
+  },
+  {
+   "part": "p1",
+   "voice": [
+    "पहला, हर ad के लिए, उसी service का अलग page बनाओ।"
+   ]
+  },
+  {
+   "part": "p2",
+   "voice": [
+    "दूसरा, उस page पे, सबसे ऊपर, एक साफ़ offer और call button रखो।"
+   ]
+  },
+  {
+   "part": "p3",
+   "voice": [
+    "तीसरा, page phone पे फटाफट खुले, ये ज़रूर check करो।"
+   ]
+  },
+  {
+   "part": "ask",
+   "voice": [
+    "अब बताओ, आपका ad, ग्राहक को कहाँ भेजता है?",
+    "Comment में लिखो, homepage, WhatsApp, या अलग page।"
+   ]
+  },
+  {
+   "part": "cta",
+   "voice": [
+    "और अगर free SEO audit चाहिए, तो comment करो AUDIT, या हमें DM करो।"
+   ]
+  }
+ ]
+}

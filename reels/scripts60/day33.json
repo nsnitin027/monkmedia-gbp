@@ -1,0 +1,60 @@
+{
+ "day": 33,
+ "date": "2027-01-21",
+ "topic": "Showroom / retail website",
+ "status": "script",
+ "scenes": [
+  {
+   "part": "hook",
+   "voice": [
+    "क्या आपके showroom में, बढ़िया collection है, पर लोगों को पता ही नहीं?",
+    "क्योंकि online, कुछ दिखता ही नहीं।"
+   ]
+  },
+  {
+   "part": "pain",
+   "voice": [
+    "क्या ग्राहक, दुकान आने से पहले, पूछते हैं, ये item है क्या?",
+    "और आप, हर बार, photo भेजते हो?"
+   ]
+  },
+  {
+   "part": "twist",
+   "voice": [
+    "सच ये है, कि ग्राहक, घर से निकलने से पहले, तसल्ली करना चाहता है।",
+    "Website पे catalog, उसे दुकान तक खींच लाता है।"
+   ]
+  },
+  {
+   "part": "p1",
+   "voice": [
+    "पहला, website पे, मुख्य products की photos और range डालो।"
+   ]
+  },
+  {
+   "part": "p2",
+   "voice": [
+    "दूसरा, showroom का address, map, और timing साफ़ दिखाओ।"
+   ]
+  },
+  {
+   "part": "p3",
+   "voice": [
+    "तीसरा, product पूछने के लिए, WhatsApp button रखो।"
+   ]
+  },
+  {
+   "part": "ask",
+   "voice": [
+    "अब बताओ, आपके showroom का collection, online दिखता है?",
+    "Comment में लिखो, हाँ, थोड़ा, या बिल्कुल नहीं।"
+   ]
+  },
+  {
+   "part": "cta",
+   "voice": [
+    "और अगर free SEO audit चाहिए, तो comment करो AUDIT, या हमें DM करो।"
+   ]
+  }
+ ]
+}

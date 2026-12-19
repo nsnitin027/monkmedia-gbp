@@ -1,0 +1,60 @@
+{
+ "day": 30,
+ "date": "2027-01-18",
+ "topic": "CA / professional website",
+ "status": "script",
+ "scenes": [
+  {
+   "part": "hook",
+   "voice": [
+    "क्या आप CA, lawyer, या consultant हो, और काम, सिर्फ़ जान पहचान से आता है?",
+    "तो नए ग्राहक, आप तक कैसे पहुँचेंगे?"
+   ]
+  },
+  {
+   "part": "pain",
+   "voice": [
+    "क्या कोई आपके नाम से search करे, तो कुछ professional दिखता है?",
+    "या बस एक पुराना सा directory page?"
+   ]
+  },
+  {
+   "part": "twist",
+   "voice": [
+    "सच ये है, कि professional services में, भरोसा ही सबसे बड़ी चीज़ है।",
+    "और आज, भरोसा online भी बनता है।"
+   ]
+  },
+  {
+   "part": "p1",
+   "voice": [
+    "पहला, website पे, अपनी services, अनुभव, और qualifications साफ़ लिखो।"
+   ]
+  },
+  {
+   "part": "p2",
+   "voice": [
+    "दूसरा, आम सवालों के जवाब, सीधे शब्दों में डालो।"
+   ]
+  },
+  {
+   "part": "p3",
+   "voice": [
+    "तीसरा, consultation book करने का, आसान रास्ता रखो।"
+   ]
+  },
+  {
+   "part": "ask",
+   "voice": [
+    "अब बताओ, आपके नए clients कहाँ से आते हैं?",
+    "Comment में लिखो, referral, Google, या LinkedIn।"
+   ]
+  },
+  {
+   "part": "cta",
+   "voice": [
+    "और अगर free SEO audit चाहिए, तो comment करो AUDIT, या हमें DM करो।"
+   ]
+  }
+ ]
+}

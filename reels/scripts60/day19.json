@@ -1,0 +1,60 @@
+{
+ "day": 19,
+ "date": "2027-01-07",
+ "topic": "Google profile + website saath",
+ "status": "script",
+ "scenes": [
+  {
+   "part": "hook",
+   "voice": [
+    "क्या आपकी Google profile है, पर website नहीं?",
+    "या website है, पर Google profile नहीं?"
+   ]
+  },
+  {
+   "part": "pain",
+   "voice": [
+    "क्या ग्राहक profile देखता है, और ज़्यादा जानने के लिए, कुछ नहीं मिलता?",
+    "तो वो अगली listing पे चला जाता है।"
+   ]
+  },
+  {
+   "part": "twist",
+   "voice": [
+    "सच ये है, कि Google profile ग्राहक को रोकती है, और website उसे मनाती है।",
+    "दोनों जुड़े हों, तभी पूरा फायदा मिलता है।"
+   ]
+  },
+  {
+   "part": "p1",
+   "voice": [
+    "पहला, Google profile में, website का link ज़रूर डालो।"
+   ]
+  },
+  {
+   "part": "p2",
+   "voice": [
+    "दूसरा, website पे, Google map और reviews का link दिखाओ।"
+   ]
+  },
+  {
+   "part": "p3",
+   "voice": [
+    "तीसरा, दोनों जगह, नाम, पता, और timing, बिल्कुल एक जैसी रखो।"
+   ]
+  },
+  {
+   "part": "ask",
+   "voice": [
+    "अब बताओ, आपके पास दोनों हैं?",
+    "Comment में लिखो, दोनों, सिर्फ़ एक, या कोई नहीं।"
+   ]
+  },
+  {
+   "part": "cta",
+   "voice": [
+    "और अगर free SEO audit चाहिए, तो comment करो AUDIT, या हमें DM करो।"
+   ]
+  }
+ ]
+}

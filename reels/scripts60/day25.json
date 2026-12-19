@@ -1,0 +1,60 @@
+{
+ "day": 25,
+ "date": "2027-01-13",
+ "topic": "Website hack aur backup",
+ "status": "script",
+ "scenes": [
+  {
+   "part": "hook",
+   "voice": [
+    "क्या आपकी website, कभी अचानक खुलनी बंद हुई है?",
+    "या उस पे, अजीब से ads और links दिखने लगे?"
+   ]
+  },
+  {
+   "part": "pain",
+   "voice": [
+    "क्या आपको पता है, आपकी website का backup, कहाँ है?",
+    "अगर आज सब उड़ जाए, तो वापस कैसे आएगा?"
+   ]
+  },
+  {
+   "part": "twist",
+   "voice": [
+    "सच ये है, कि website भी, दुकान की तरह, ताला और देखभाल माँगती है।",
+    "बिना देखभाल, नुकसान हो सकता है।"
+   ]
+  },
+  {
+   "part": "p1",
+   "voice": [
+    "पहला, website पे, https वाला ताला, यानी SSL, ज़रूर लगवाओ।"
+   ]
+  },
+  {
+   "part": "p2",
+   "voice": [
+    "दूसरा, नियमित backup का इंतज़ाम रखो।"
+   ]
+  },
+  {
+   "part": "p3",
+   "voice": [
+    "तीसरा, plugins और software, समय समय पे update करवाओ।"
+   ]
+  },
+  {
+   "part": "ask",
+   "voice": [
+    "अब बताओ, आपकी website का backup होता है?",
+    "Comment में लिखो, हाँ, नहीं, या पता नहीं।"
+   ]
+  },
+  {
+   "part": "cta",
+   "voice": [
+    "और अगर free SEO audit चाहिए, तो comment करो AUDIT, या हमें DM करो।"
+   ]
+  }
+ ]
+}

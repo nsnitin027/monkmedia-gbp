@@ -310,7 +310,7 @@ def build(spec, out, stills=False):
             for v in S["voice"]:
                 k += 1; d_, sr = tts(v, f"{WORK}/vo{k}.wav")
                 ss.append(round(tt, 3)); starts.append((k, round(tcur + tt, 3))); tt += d_ + GAP
-        if i == len(scenes) - 1: tt += 1.2
+        if i == len(scenes) - 1: tt += spec.get("end_hold", 1.2)
         dur = round(tt * FPS) / FPS
         S["_dur"] = dur; S["_i"] = i
         fn_ = types_[S["type"]](S)

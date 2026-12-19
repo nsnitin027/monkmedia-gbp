@@ -1,0 +1,60 @@
+{
+ "day": 34,
+ "date": "2027-01-22",
+ "topic": "Manufacturer / B2B website",
+ "status": "script",
+ "scenes": [
+  {
+   "part": "hook",
+   "voice": [
+    "क्या आप manufacturer हो, और बड़ा buyer, आपको online ढूंढ नहीं पाता?",
+    "तो वो, किसी और supplier से बात कर लेता है।"
+   ]
+  },
+  {
+   "part": "pain",
+   "voice": [
+    "क्या आपका catalog, अभी भी, सिर्फ़ PDF में WhatsApp पे घूमता है?",
+    "और company की website, या तो है नहीं, या बहुत पुरानी?"
+   ]
+  },
+  {
+   "part": "twist",
+   "voice": [
+    "सच ये है, कि बड़े buyers, supplier चुनने से पहले, उसकी website देखते हैं।",
+    "Website कमज़ोर, तो भरोसा कमज़ोर।"
+   ]
+  },
+  {
+   "part": "p1",
+   "voice": [
+    "पहला, हर product की, specifications के साथ, अलग page बनाओ।"
+   ]
+  },
+  {
+   "part": "p2",
+   "voice": [
+    "दूसरा, factory, machines, और certifications की जानकारी दिखाओ।"
+   ]
+  },
+  {
+   "part": "p3",
+   "voice": [
+    "तीसरा, quote माँगने के लिए, एक साफ़ form रखो।"
+   ]
+  },
+  {
+   "part": "ask",
+   "voice": [
+    "अब बताओ, आपको नए buyers कहाँ से मिलते हैं?",
+    "Comment में लिखो, exhibition, portal, या Google।"
+   ]
+  },
+  {
+   "part": "cta",
+   "voice": [
+    "और अगर free SEO audit चाहिए, तो comment करो AUDIT, या हमें DM करो।"
+   ]
+  }
+ ]
+}

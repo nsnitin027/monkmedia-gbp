@@ -1,0 +1,60 @@
+{
+ "day": 8,
+ "date": "2026-12-27",
+ "topic": "Competitor online aage",
+ "status": "script",
+ "scenes": [
+  {
+   "part": "hook",
+   "voice": [
+    "क्या आपका काम अच्छा है, फिर भी ग्राहक competitor के पास जाता है?",
+    "शायद वो online, आपसे आगे खड़ा है।"
+   ]
+  },
+  {
+   "part": "pain",
+   "voice": [
+    "क्या आपने कभी, अपना काम और शहर, Google पे search किया है?",
+    "ऊपर कौन दिखता है, आप या वो?"
+   ]
+  },
+  {
+   "part": "twist",
+   "voice": [
+    "सच ये है, कि ग्राहक सबसे अच्छे को नहीं, सबसे पहले दिखने वाले को चुनता है।",
+    "Online आगे होना, आज काम जितना ही ज़रूरी है।"
+   ]
+  },
+  {
+   "part": "p1",
+   "voice": [
+    "पहला, ऊपर वाले competitor की website और profile ध्यान से देखो।"
+   ]
+  },
+  {
+   "part": "p2",
+   "voice": [
+    "दूसरा, देखो उनके पास क्या है, जो आपके पास नहीं, photos, reviews, या services page।"
+   ]
+  },
+  {
+   "part": "p3",
+   "voice": [
+    "तीसरा, वही कमी, आज से भरनी शुरू करो।"
+   ]
+  },
+  {
+   "part": "ask",
+   "voice": [
+    "अब बताओ, Google पे आपका competitor, आपसे आगे है?",
+    "Comment में लिखो, हाँ, नहीं, या कभी देखा नहीं।"
+   ]
+  },
+  {
+   "part": "cta",
+   "voice": [
+    "और अगर free SEO audit चाहिए, तो comment करो AUDIT, या हमें DM करो।"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "day": 7,
+ "date": "2026-12-26",
+ "topic": "Call aur WhatsApp button",
+ "status": "script",
+ "scenes": [
+  {
+   "part": "hook",
+   "voice": [
+    "क्या ग्राहक आपकी website पे आता है, और number ढूंढता रह जाता है?",
+    "तो वो call नहीं करता, वो चला जाता है।"
+   ]
+  },
+  {
+   "part": "pain",
+   "voice": [
+    "क्या आपका number, page के सबसे नीचे छुपा है?",
+    "या ऐसी photo में लिखा है, जिसे copy ही नहीं कर सकते?"
+   ]
+  },
+  {
+   "part": "twist",
+   "voice": [
+    "सच ये है, कि ग्राहक को जितना कम सोचना पड़े, उतनी जल्दी call आती है।",
+    "एक छोटा सा button, बड़ा फर्क डालता है।"
+   ]
+  },
+  {
+   "part": "p1",
+   "voice": [
+    "पहला, हर page पे ऊपर, call का button रखो।"
+   ]
+  },
+  {
+   "part": "p2",
+   "voice": [
+    "दूसरा, नीचे कोने में, WhatsApp का button रखो, जो हमेशा दिखे।"
+   ]
+  },
+  {
+   "part": "p3",
+   "voice": [
+    "तीसरा, WhatsApp पे पहले से लिखा message रखो, जैसे rate बताइए।"
+   ]
+  },
+  {
+   "part": "ask",
+   "voice": [
+    "अब बताओ, आपकी website पे call button है?",
+    "Comment में लिखो, हाँ, नहीं, या पता नहीं।"
+   ]
+  },
+  {
+   "part": "cta",
+   "voice": [
+    "और अगर free SEO audit चाहिए, तो comment करो AUDIT, या हमें DM करो।"
+   ]
+  }
+ ]
+}

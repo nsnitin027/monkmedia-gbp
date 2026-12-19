@@ -1,0 +1,60 @@
+{
+ "day": 14,
+ "date": "2027-01-02",
+ "topic": "Har service ka alag page",
+ "status": "script",
+ "scenes": [
+  {
+   "part": "hook",
+   "voice": [
+    "क्या आपकी website पे, सारी services, एक ही page पे लिखी हैं?",
+    "तो Google को समझ नहीं आता, कि आप किस काम के expert हो।"
+   ]
+  },
+  {
+   "part": "pain",
+   "voice": [
+    "क्या कोई आपकी specific service search करता है, और आप नहीं दिखते?",
+    "जबकि वो काम, आप सालों से कर रहे हो?"
+   ]
+  },
+  {
+   "part": "twist",
+   "voice": [
+    "सच ये है, कि हर service का अपना page, Google पे अपना दरवाज़ा है।",
+    "जितने दरवाज़े, उतने ग्राहक आने के रास्ते।"
+   ]
+  },
+  {
+   "part": "p1",
+   "voice": [
+    "पहला, हर मुख्य service के लिए, एक अलग page बनाओ।"
+   ]
+  },
+  {
+   "part": "p2",
+   "voice": [
+    "दूसरा, उस page पे, काम की photos, process, और आम सवाल डालो।"
+   ]
+  },
+  {
+   "part": "p3",
+   "voice": [
+    "तीसरा, हर page पे, call और WhatsApp का button रखो।"
+   ]
+  },
+  {
+   "part": "ask",
+   "voice": [
+    "अब बताओ, आप कितनी services देते हो?",
+    "Comment में लिखो, एक, दो से पाँच, या पाँच से ज़्यादा।"
+   ]
+  },
+  {
+   "part": "cta",
+   "voice": [
+    "और अगर free SEO audit चाहिए, तो comment करो AUDIT, या हमें DM करो।"
+   ]
+  }
+ ]
+}
