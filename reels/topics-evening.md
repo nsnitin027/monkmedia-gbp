@@ -1,0 +1,13 @@
+# Evening reel topics — website & SEO value (soft-sell, one per day, top to bottom)
+- Grahak dukaan aane se pehle Google pe kya dekhta hai (local search + website)
+- Website nahi hai toh grahak bharosa kyun nahi karta (trust / credibility)
+- Mobile pe dheemi website = grahak wapas (page speed)
+- Google Maps pe na dikhna kitna mehenga hai (local SEO + profile)
+- Reviews ka asar: grahak kitna padhta hai (reviews + website)
+- Sirf Instagram vs apni website (owned vs rented)
+- Website pe call aur WhatsApp button — chhoti cheez, bada fark
+- Competitor online aage, aap peeche — grahak kahan jaata hai
+- AI search (ChatGPT / AI Overview) mein naam aana kyun zaroori
+- FAQ / blog page grahak ke sawaal pehle hi solve karta hai
+- Ad ka paisa vs website ki quality (landing page)
+- Purani design wali website ka nuksaan

@@ -615,3 +615,43 @@ def sc_compare(S):
     return f
 
 TYPES.update({"search": sc_search, "headline": sc_headline, "checklist": sc_checklist, "compare": sc_compare})
+
+def sc_stat(S):
+    """Big real statistic: number counts up, label lines, optional progress ring, source line (mandatory).
+    Fields: num ("76%", "4 mein se 3", "46%"), label [lines], source "Name, Year", ring: 0-100 (optional)."""
+    import re as _re
+    def f(t, ss):
+        im = frame(S, t, S["_dur"]); d = ImageDraw.Draw(im, "RGBA")
+        dark = S.get("dark", False); ink = WHITE if dark else INK
+        num = S["num"]; m = _re.search(r"\d+(\.\d+)?", num)
+        p = ease((t - 0.3) / 1.2)
+        if m:
+            v = float(m.group()); dec = len(m.group().split(".")[1]) if "." in m.group() else 0
+            cur = f"{v * p:.{dec}f}"; shown = num[:m.start()] + cur + num[m.end():]
+        else: shown = num
+        a = clamp((t - 0.2) / 0.3)
+        cy = 640
+        ring = S.get("ring")
+        if ring is not None:
+            r = 300; bb = (W / 2 - r, cy - r, W / 2 + r, cy + r)
+            d.arc(bb, 0, 360, fill=rgba((255, 255, 255) if dark else (220, 210, 196), a * 0.6), width=34)
+            if p > 0: d.arc(bb, -90, -90 + 360 * ring / 100 * p, fill=MAG, width=34)
+        fn = ANTON(230)
+        while tw(d, shown, fn) > (520 if ring is not None else 940) and fn.size > 80: fn = ANTON(fn.size - 8)
+        d.text((W / 2, cy), shown, font=fn, fill=rgba(MAG if ring is None else ink, a), anchor="mm")
+        y = cy + (360 if ring is not None else 190)
+        for k, ln in enumerate(S.get("label", [])):
+            la = clamp((t - 0.9 - k * 0.25) / 0.3)
+            fl = SANS(52)
+            while tw(d, ln, fl) > 940 and fl.size > 30: fl = SANS(fl.size - 2)
+            d.text((W / 2, y), ln, font=fl, fill=rgba(ink, la), anchor="mm"); y += 70
+        sa = clamp((t - 1.4) / 0.3)
+        src = "Source: " + S["source"]
+        d.rounded_rectangle((W / 2 - tw(d, src, MONO(26)) / 2 - 24, y + 10, W / 2 + tw(d, src, MONO(26)) / 2 + 24, y + 66), 28,
+                            fill=rgba((255, 255, 255) if not dark else (60, 20, 50), sa), outline=rgba(MAG, sa), width=2)
+        d.text((W / 2, y + 38), src, font=MONO(26), fill=rgba(ink, sa), anchor="mm")
+        _stamp_auto(im, S, t, ss, y=min(1420, y + 190))
+        return im
+    return f
+
+TYPES["stat"] = sc_stat

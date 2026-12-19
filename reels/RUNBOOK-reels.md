@@ -10,19 +10,19 @@ Buffer: organization "My organization" (id 6b09854f49dfaac5874f0ed8). Instagram 
 - 55–65 sec. Structure: question HOOK in first 3 sec → pain points asked as questions → twist/insight → 2–3 points → a viewer QUESTION asking them to comment → CTA.
 - CTA is the last voice line, always exactly: `और अगर free SEO audit चाहिए, तो comment करो AUDIT, या हमें DM करो।` The `cta` scene shows "Free SEO Audit · Comment karo AUDIT · ya humein DM karo · THE MONK MEDIA · themonkmedia.in" automatically. **Voice never says the brand name or tagline.**
 - Script text for ElevenLabs: Hindi in Devanagari, English words in English letters (post, reel, Google, SEO, website, AUDIT, DM). Simple words. Each voice line 1 sentence-ish. Total ≈ 140–160 words (Roger reads ~150 words in ~52 s).
-- On-screen text: Hinglish (Roman), short. Never invent client results, stats, prices or awards. Only Sonipat office. Mock-ups use generic names ("Aapki Dukaan", generic handles), never a real business.
+- On-screen text: Hinglish (Roman), short. Never invent client results, stats, prices or awards; real third-party stats only with a visible source (see evening section). Only Sonipat office. Mock-ups use generic names ("Aapki Dukaan", generic handles), never a real business.
 - Add 1–2 Fluent 3D people/icons per reel with the `art` layer (`tools/art.py`, codes in `tools/art/`, skin tone `1f3fc`/`1f3fe`), only in free space (usually y 1250–1450 at the left/right edge, next to the stamp). Don't clutter.
 
 ## Slots (2 reels a day)
-- **Morning** `YYYY-MM-DD-am` → post **09:00 IST**. Topic: business/marketing tip from `reels/topics.md` (first line without `[done]`; if all done add 10 new varied ones).
-- **Evening** `YYYY-MM-DD-pm` → post **20:30 IST**. Topic: **latest Google / SEO / AI-search update** (see "News reels").
+- **Morning** `YYYY-MM-DD-am` → post **09:00 IST**. Topic: **the same subject as today's LinkedIn post** (Nitin Sharma's LinkedIn, channel 6b0986638541f09ecbc19bd3, scheduled 09:30 IST by the LinkedIn task — usually the latest Google / SEO / AI-search update). See "Morning = LinkedIn post reel".
+- **Evening** `YYYY-MM-DD-pm` → post **20:30 IST**. Topic: **why a business needs a good website / SEO** (soft-sell for web development + SEO services), from `reels/topics-evening.md`. See "Evening = website & SEO value reel".
 Morning and evening reels on the same day must have different topics and hooks.
 
 ## Phase A — script (the scheduled run does this, then waits)
 0. **Already done?** If `reels/SLOT.json` exists and `reels/log.md` shows it scheduled/sent, just `get_post` that Buffer id, confirm no error, finish.
-1. Topic (morning: topics.md; evening: news research below). Quick WebSearch for a fresh hook angle if useful.
+1. Topic (morning: today's LinkedIn post; evening: topics-evening.md + stats research). Quick WebSearch for a fresh hook angle if useful.
 2. Write `reels/SLOT.json`: `style: "paper"`, `chapters` (6–8 short labels, e.g. HOOK · SAWAAL · IDEA · 01 · 02 · 03 · BATAO · AUDIT), `scene_pad: 0.45`, scenes with `type`, `ch`, `dark` (mix 2–3 dark scenes), `title` [plain, magenta part], `wm` (one big watermark word), `voice` lines, scene fields, optional `art`, `stamp`. Last scene `{"type": "cta", "voice": [CTA line]}`.
-   Scene types (`tools/paper.py`): `compose` (Instagram composer + stamp), `chat` (incoming customer messages), `convert` (questions → REEL tags), `notes` (typed list), `phone` (recording a reel), `gbp` (Google profile Q&A + website FAQ), `comment` (comments typed), `search` (Google search box typing + optional AI Overview + results), `headline` (news card: tag, date, headline, points, source), `checklist` (rows ticked/crossed), `compare` (PEHLE vs AB), `cta`. Stamps: `stamp`, `stamp_kind` good|bad|tag|white, `stamp_line`/`stamp_at`. Vary the mix every day; don't reuse the same order as the last 2 reels.
+   Scene types (`tools/paper.py`): `compose` (Instagram composer + stamp), `chat` (incoming customer messages), `convert` (questions → REEL tags), `notes` (typed list), `phone` (recording a reel), `gbp` (Google profile Q&A + website FAQ), `stat` (big real number counting up + label + source, optional `ring` 0–100), `comment` (comments typed), `search` (Google search box typing + optional AI Overview + results), `headline` (news card: tag, date, headline, points, source), `checklist` (rows ticked/crossed), `compare` (PEHLE vs AB), `cta`. Stamps: `stamp`, `stamp_kind` good|bad|tag|white, `stamp_line`/`stamp_at`. Vary the mix every day; don't reuse the same order as the last 2 reels.
 3. Validate the JSON loads (`python3 -c "import json;json.load(open(...))"`).
 4. Commit + push the JSON (draft). Then send the owner the ElevenLabs text with **SendUserMessage AND PushNotification** (the notification is how he sees it): slot + post time, the full script as one copy-paste block (one voice line per line, in order, CTA last), and: "ElevenLabs → Roger voice, same settings → MP3 yahin chat mein bhejo, HH:MM tak (30 min before post time)". Then **end the turn and wait** for his reply in this chat.
 
@@ -35,14 +35,22 @@ Morning and evening reels on the same day must have different topics and hooks.
    **If the slot time has already passed** when the MP3 arrives: the owner is in the chat, so ask him "abhi post kar doon?" and use `mode: shareNow` only on his yes.
 10. Caption (Hinglish): hook line + emoji, 3–6 short value lines, the viewer question, then always:
    `🎯 FREE SEO Audit chahiye? Comment karo "AUDIT" ya humein DM karo.` / `🌐 themonkmedia.in (link bio mein)` / 6–9 hashtags (#DigitalMarketing #SEO #Sonipat …; news reels add #GoogleUpdate #SEONews).
-11. `get_post` → `scheduled`/`sent`, no error. Mark topic `[done SLOT]` in topics.md (morning) or add the news item to `reels/log.md`, add the log row (slot, topic, Buffer id, status), commit + push. Notify the owner: topic, hook line, scheduled time.
+11. `get_post` → `scheduled`/`sent`, no error. Mark topic `[done SLOT]` in topics-evening.md (evening) or note the LinkedIn post id (morning), add the log row (slot, topic, Buffer id, status), commit + push. Notify the owner: topic, hook line, scheduled time.
 
 If no MP3 arrives, nothing is posted for that slot (no AI-voice or silent fallback). Log it as `skipped — no voice` when you next run.
 
-## News reels (evening)
-- Research the last 72 h (else last 2 weeks): Search Engine Land (primary), Search Engine Roundtable, Search Engine Journal, Google Search Central blog / Search Status Dashboard. Same kind of news as the owner's daily LinkedIn post: core/spam updates, AI Overviews / AI Mode changes, Google Business Profile changes, Search Console features, Google Ads changes, ChatGPT/Perplexity search changes.
-- Pick one item not already covered in `reels/log.md`. Read the actual article. Explain for local business owners in simple Hinglish: kya badla → kisko farak padega → aaj kya karein (2–3 practical steps). Confirmed vs reported: label unconfirmed news as "report" both in voice and on screen. Never invent numbers, dates or quotes; on-screen `headline` card may show `"source": "<site name>"` and the date, no logos.
-- Good scene mix: `search` / `headline` hook → `compare` (pehle vs ab) → `checklist` (aaj kya karein) → `comment` → `cta`.
+## Morning = LinkedIn post reel
+- Buffer `list_posts` (organization 6b09854f49dfaac5874f0ed8, channelIds [6b0986638541f09ecbc19bd3], status scheduled+sent, dueAt today 00:00–23:59 IST). Use today's post; if none, the most recent sent one from the last 2 days. Read its text.
+- If it is about news, also open its source article (Search Engine Land / Search Engine Roundtable / Search Engine Journal / Google Search Central) to get the facts right. Never invent numbers, dates or quotes; label unconfirmed reports as "report".
+- Turn it into a reel for local business owners in simple Hinglish: kya badla / kya baat hai → kisko farak padega → aaj kya karein (2–3 steps) → viewer question → CTA. Don't copy the LinkedIn wording; same topic, reel language.
+- Good scene mix: `search` / `headline` hook → `compare` (pehle vs ab) → `checklist` → `comment` → `cta`. On-screen source: `"source": "<site name>"`, no logos.
+- Log the LinkedIn post id/topic in the log row so the same post is not reused.
+
+## Evening = website & SEO value reel (soft-sell)
+- Goal: viewer should *feel* how important a good website + SEO is for HIS business. **Never say "hamari service lo" / "humse website banwao"** or similar in voice or on screen. The only ask is the fixed CTA line (free SEO audit → comment AUDIT / DM).
+- Topic: first line in `reels/topics-evening.md` without `[done]` (add 10 new ones when all done: website trust, mobile speed, Google Maps/local search, reviews, AI search, WhatsApp/call buttons, landing pages, blog/FAQ, competitors online, etc.).
+- **Real stats are welcome** (use 1–2 per reel, `stat` scene): only from reputable sources found today with WebSearch/WebFetch (e.g. Google / Think with Google, BrightLocal, HubSpot, Statista, Backlinko, Semrush, Ahrefs, Pew, government/industry reports). Open the source page, copy the number exactly as stated (with what it measures, country/sample if given, and year). Prefer India data when available. Show `"source": "<Name>, <Year>"` on screen and mention the source in the caption. If you can't verify a number on the source page, don't use it. Never present the agency's own results.
+- Structure: pain question hook → stat that makes it real → what the customer does / what a business loses → 2–3 things a good website/SEO fixes (`checklist`/`compare`/`gbp`/`search`/`chat`) → viewer question → CTA.
 
 ## If something fails
 Never post a broken or half-made video. If Buffer rejects, retry once; if still failing, stop and report the error. If anything fails twice, stop and report what failed.
