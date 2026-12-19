@@ -268,7 +268,7 @@ def build(spec, out, stills=False):
     # "cuts": [[start, end], ...] in seconds, one pair per voice line. Then the CTA must have cuts too.
     vfile = spec.get("voice_file")
     if vfile and not os.path.isabs(vfile): vfile = os.path.join(SPEC_DIR, vfile)
-    if not vfile and not spec.get("preview_silent"): scenes[-1]["voice"] = [CTA_VOICE]   # fixed CTA voice, never the brand name
+    if not vfile and not spec.get("preview_silent") and spec.get("voice_engine") != "elevenlabs": scenes[-1]["voice"] = [CTA_VOICE]   # fixed CTA voice, never the brand name
     pad = spec.get("scene_pad", 0.0)
     paper_ = spec.get("style") == "paper"
     if paper_:
@@ -277,7 +277,19 @@ def build(spec, out, stills=False):
     plan, starts, tcur, k, sr = [], [], 0.0, 0, None
     for i, S in enumerate(scenes):
         ss, tt = [], 0.0
-        if spec.get("preview_silent"):
+        if spec.get("voice_engine") == "elevenlabs":
+            import eleven
+            if "_vid" not in spec: spec["_vid"] = eleven.voice_id()
+            cache = os.path.join(SPEC_DIR, "audio", "cache")
+            for v in S["voice"]:
+                k += 1; m_ = f"{WORK}/vo{k}.mp3"; o_ = f"{WORK}/vo{k}.wav"
+                eleven.synth(v, m_, spec["_vid"], cache)
+                subprocess.check_call(["ffmpeg", "-y", "-loglevel", "error", "-i", m_, "-ac", "1", "-ar", "44100",
+                                       "-af", "silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse", o_])
+                w_ = wave.open(o_); d_, sr = w_.getnframes() / w_.getframerate(), w_.getframerate(); w_.close()
+                ss.append(round(tt, 3)); starts.append((k, round(tcur + tt, 3))); tt += d_ + GAP
+            tt += pad
+        elif spec.get("preview_silent"):
             # preview without voice: line length estimated at Roger's pace (~10.4 chars/sec), music only
             from cuts import weight as _w
             for v in S["voice"]:

@@ -5,3 +5,4 @@ reels/tools/_voice/
 reels/tools/__pycache__/
 # Local secrets written by `elevenlabs onboard`
 /.env
+reels/audio/cache/
