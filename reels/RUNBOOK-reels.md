@@ -18,6 +18,10 @@ Buffer: organization "My organization" (id 6b09854f49dfaac5874f0ed8). Instagram 
 - **Evening** `YYYY-MM-DD-pm` → post **20:30 IST**. Topic: **why a business needs a good website / SEO** (soft-sell for web development + SEO services), from `reels/topics-evening.md`. See "Evening = website & SEO value reel".
 Morning and evening reels on the same day must have different topics and hooks.
 
+## Voice engine (check first, every run)
+- Run `python3 tools/eleven.py check`. If it prints "key OK" → **automatic mode**: put `"voice_engine": "elevenlabs"` in the spec (Roger voice, Stability 50, Similarity 75, model eleven_multilingual_v2; one request per voice line; key only from the ELEVENLABS_API_KEY environment variable — never print/commit it). Skip the MP3 wait: write the spec, render stills, render the video, and continue at step 6 of Phase B (no `voice_file`/`cuts` needed). Send the owner a notification only after the reel is scheduled (or if something fails).
+- If the check fails (key missing, 401, or api.elevenlabs.io blocked) → **manual mode**: Phase A + Phase B below (owner sends the MP3). Mention in the notification what the check said.
+
 ## Phase A — script (the scheduled run does this, then waits)
 0. **Already done?** If `reels/SLOT.json` exists and `reels/log.md` shows it scheduled/sent, just `get_post` that Buffer id, confirm no error, finish.
 1. Topic (morning: today's LinkedIn post; evening: topics-evening.md + stats research). Quick WebSearch for a fresh hook angle if useful.
