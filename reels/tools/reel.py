@@ -288,7 +288,10 @@ def build(spec, out, stills=False):
         if i == len(scenes) - 1: tt += 1.2
         dur = round(tt * FPS) / FPS
         S["_dur"] = dur; S["_i"] = i
-        plan.append((TYPES[S["type"]](S), dur, ss)); tcur += dur
+        fn_ = TYPES[S["type"]](S)
+        if S.get("art"):
+            import art; fn_ = art.wrap(fn_, S["art"], dur)
+        plan.append((fn_, dur, ss)); tcur += dur
     TOTAL = tcur
     print("total", round(TOTAL, 1), "sec")
     if stills:
