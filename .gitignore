@@ -6,3 +6,4 @@ reels/tools/__pycache__/
 # Local secrets written by `elevenlabs onboard`
 /.env
 reels/audio/cache/
+__pycache__/
