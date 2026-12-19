@@ -470,3 +470,148 @@ TYPES = {"compose": sc_compose, "chat": sc_chat, "convert": sc_convert, "notes":
 def setup(spec):
     global CHAPTERS
     CHAPTERS = spec.get("chapters", CHAPTERS)
+
+# ------------------------------------------------------------------ generic types (news / tips)
+def _start(S, ss, key_line="stamp_line", key_at="stamp_at", default=None):
+    if key_line in S and S[key_line] < len(ss): return ss[S[key_line]] + S.get(key_at, 0)
+    if key_at in S: return S[key_at]
+    return default
+
+def _stamp_auto(im, S, t, ss, x=W / 2, y=1300, kind="good", size=96, angle=-6):
+    if not S.get("stamp"): return
+    st = _start(S, ss, default=(ss[-1] + 0.6 if ss else 2.5))
+    stamp(im, S["stamp"], S.get("stamp_x", x), S.get("stamp_y", y), S.get("stamp_kind", kind), t - st, S.get("stamp_angle", angle), S.get("stamp_size", size))
+
+def sc_search(S):
+    """Google search box typing a query, then result rows; optional 'AI Overview' box."""
+    def f(t, ss):
+        im = frame(S, t, S["_dur"]); d = ImageDraw.Draw(im, "RGBA"); p, dy = card_in(t, 0.1)
+        if p <= 0: return im
+        box = (90, 330 + dy, W - 90, 1150 + dy)
+        shadow_box(im, box, alpha=int(80 * p)); d.rounded_rectangle(box, 26, fill=rgba((252, 250, 246), p))
+        gx = 140; gy = box[1] + 70
+        for k, (ch, col) in enumerate(zip("Google", [(66, 133, 244), (234, 67, 53), (251, 188, 5), (66, 133, 244), (52, 168, 83), (234, 67, 53)])):
+            d.text((gx, gy), ch, font=SANS(52), fill=rgba(col, p), anchor="lm"); gx += tw(d, ch, SANS(52))
+        sb = (130, box[1] + 120, W - 130, box[1] + 210)
+        d.rounded_rectangle(sb, 45, fill=rgba(WHITE, p), outline=rgba((215, 208, 198), p), width=3)
+        d.ellipse((sb[0] + 30, sb[1] + 28, sb[0] + 60, sb[1] + 58), outline=rgba(MUTE, p), width=5)
+        d.line([(sb[0] + 56, sb[1] + 55), (sb[0] + 70, sb[1] + 69)], fill=rgba(MUTE, p), width=5)
+        q = S.get("query", ""); s = typed(q, t - 0.5, 18); fq = SANS7(36)
+        while tw(d, q, fq) > sb[2] - sb[0] - 140 and fq.size > 24: fq = SANS7(fq.size - 2)
+        d.text((sb[0] + 95, (sb[1] + sb[3]) / 2), s, font=fq, fill=rgba(INK, p), anchor="lm")
+        if len(s) < len(q) and int(t * 3) % 2 == 0:
+            cx = sb[0] + 95 + tw(d, s, fq) + 3; d.rectangle((cx, sb[1] + 25, cx + 4, sb[3] - 25), fill=MAG)
+        t0 = 0.5 + len(q) / 18 + 0.3; y = sb[3] + 40
+        if S.get("ai"):
+            a = clamp((t - t0) / 0.35) * p
+            if a > 0:
+                h = 70 + 52 * len(S["ai"])
+                d.rounded_rectangle((130, y, W - 130, y + h), 22, fill=rgba((243, 236, 252), a), outline=rgba((190, 160, 240), a), width=3)
+                sparkle(d, 170, y + 38, 16, rgba(PUR_, a))
+                d.text((200, y + 38), S.get("ai_label", "AI Overview"), font=SANS(30), fill=rgba((90, 50, 170), a), anchor="lm")
+                for k, ln in enumerate(S["ai"]):
+                    d.text((160, y + 95 + k * 52), typed(ln, t - t0 - 0.3 - k * 0.6, 40), font=SANS7(30), fill=rgba(INK, a), anchor="lm")
+                y += h + 30; t0 += 0.6
+        for k, (title, url) in enumerate(S.get("results", [])):
+            a = clamp((t - t0 - k * 0.35) / 0.3) * p
+            if a <= 0 or y > box[3] - 90: continue
+            hl = S.get("highlight") == k
+            if hl: d.rounded_rectangle((120, y - 14, W - 120, y + 84), 14, fill=rgba((255, 230, 240), a), outline=rgba(MAG, a), width=3)
+            d.text((150, y + 8), url, font=MONO(22), fill=rgba((40, 120, 60), a), anchor="lm")
+            d.text((150, y + 50), title, font=SANS7(32), fill=rgba((30, 60, 170), a), anchor="lm")
+            y += 120
+        _stamp_auto(im, S, t, ss)
+        return im
+    return f
+PUR_ = (130, 80, 230)
+
+def sc_headline(S):
+    """News card: source + date chip, headline typed, key line; stamp CONFIRMED / UPDATE etc."""
+    def f(t, ss):
+        im = frame(S, t, S["_dur"]); d = ImageDraw.Draw(im, "RGBA"); p, dy = card_in(t, 0.1)
+        if p <= 0: return im
+        box = (100, 340 + dy, W - 100, 1100 + dy)
+        top = window(im, box, S.get("app", "seo-news / latest"), dark=S.get("dark", False), a=p, badge=S.get("date"))
+        ink = WHITE if S.get("dark") else INK
+        d.rounded_rectangle((140, top + 40, 140 + tw(d, S.get("tag", "GOOGLE UPDATE"), MONO_B(26)) + 40, top + 95), 26, fill=rgba(MAG, p))
+        d.text((160, top + 68), S.get("tag", "GOOGLE UPDATE"), font=MONO_B(26), fill=rgba(WHITE, p), anchor="lm")
+        y = top + 170
+        for k, ln in enumerate(S.get("headline", [])):
+            fh = SERIF(64)
+            while tw(d, ln, fh) > box[2] - box[0] - 90 and fh.size > 36: fh = SERIF(fh.size - 2)
+            d.text((140, y), typed(ln, t - 0.6 - k * 0.8, 30), font=fh, fill=rgba(ink, p), anchor="ls"); y += 82
+        y += 20
+        for k, ln in enumerate(S.get("points", [])):
+            a = clamp((t - (ss[1] if len(ss) > 1 else 2.0) - k * 0.5) / 0.3) * p
+            if a <= 0: continue
+            d.ellipse((140, y - 14, 168, y + 14), fill=rgba(MAG, a))
+            d.text((190, y), ln, font=SANS7(34), fill=rgba(ink, a), anchor="lm"); y += 64
+        if S.get("source"):
+            d.text((140, box[3] - 45), "Source: " + S["source"], font=MONO(22), fill=rgba(MUTE, p), anchor="lm")
+        _stamp_auto(im, S, t, ss, y=1270, kind=S.get("stamp_kind", "tag"), size=80, angle=-5)
+        return im
+    return f
+
+def sc_checklist(S):
+    """Window with rows that get ticked (good) or crossed (bad) one by one."""
+    def f(t, ss):
+        im = frame(S, t, S["_dur"]); d = ImageDraw.Draw(im, "RGBA"); p, dy = card_in(t)
+        if p <= 0: return im
+        rows = S["rows"]; h = 64 + 60 + len(rows) * 110
+        box = (110, 340 + dy, W - 110, 340 + dy + h)
+        top = window(im, box, S.get("app", "checklist / aaj-hi-karo"), dark=S.get("dark", False), a=p, badge=f"{len(rows)} kaam")
+        ink = WHITE if S.get("dark") else INK; y = top + 75
+        step = S.get("step", 0.9); t0 = S.get("start", 0.6)
+        for k, row in enumerate(rows):
+            txt, ok = (row, True) if isinstance(row, str) else (row[0], row[1])
+            lt = t - t0 - k * step
+            a = clamp(lt / 0.3) * p
+            if a <= 0: continue
+            d.rounded_rectangle((150, y - 30, 210, y + 30), 12, outline=rgba(GREEN if ok else RED, a), width=4)
+            if lt > 0.35:
+                if ok: check(d, 180, y, 34, rgba(GREEN, a), 6)
+                else: cross(d, 180, y, 28, rgba(RED, a), 6)
+            fr = SANS7(36)
+            while tw(d, txt, fr) > box[2] - 280 and fr.size > 24: fr = SANS7(fr.size - 2)
+            d.text((240, y), txt, font=fr, fill=rgba(ink, a), anchor="lm")
+            y += 110
+        _stamp_auto(im, S, t, ss, y=min(1380, box[3] + 150))
+        return im
+    return f
+
+def sc_compare(S):
+    """Pehle vs Ab: two cards, left greyed/struck, right highlighted."""
+    def f(t, ss):
+        im = frame(S, t, S["_dur"]); d = ImageDraw.Draw(im, "RGBA")
+        L, R = S.get("left", ["PEHLE", []]), S.get("right", ["AB", []])
+        t2 = ss[1] if len(ss) > 1 else 2.0
+        for side, (lab, rows) in enumerate([L, R]):
+            st = 0.2 if side == 0 else t2
+            p = ease((t - st) / 0.45)
+            if p <= 0: continue
+            x0 = 80 if side == 0 else 560; x1 = x0 + 440; y0 = 360 + (1 - p) * 60; y1 = y0 + 720
+            shadow_box(im, (x0, y0, x1, y1), alpha=int(70 * p))
+            body = (236, 230, 220) if side == 0 else (252, 250, 246)
+            d.rounded_rectangle((x0, y0, x1, y1), 22, fill=rgba(body, p), outline=rgba(MAG if side else (200, 190, 178), p), width=4 if side else 3)
+            d.rounded_rectangle((x0 + 30, y0 + 30, x0 + 30 + tw(d, lab, ANTON(44)) + 40, y0 + 100), 14, fill=rgba(MAG if side else (150, 140, 130), p))
+            d.text((x0 + 50, y0 + 65), lab, font=ANTON(44), fill=rgba(WHITE, p), anchor="lm")
+            yy = y0 + 170
+            for k, r in enumerate(rows):
+                a = clamp((t - st - 0.4 - k * 0.45) / 0.3) * p
+                if a <= 0: continue
+                fr = SANS7(32)
+                lines = []; cur = ""
+                for wd in r.split():
+                    if tw(d, (cur + " " + wd).strip(), fr) > 360: lines.append(cur); cur = wd
+                    else: cur = (cur + " " + wd).strip()
+                lines.append(cur)
+                for ln in lines:
+                    d.text((x0 + 40, yy), ln, font=fr, fill=rgba(INK if side else (120, 110, 104), a), anchor="lm")
+                    if side == 0: d.line([(x0 + 40, yy + 2), (x0 + 40 + tw(d, ln, fr), yy + 2)], fill=rgba(RED, a * 0.8), width=3)
+                    yy += 46
+                yy += 30
+        _stamp_auto(im, S, t, ss, y=1250)
+        return im
+    return f
+
+TYPES.update({"search": sc_search, "headline": sc_headline, "checklist": sc_checklist, "compare": sc_compare})
