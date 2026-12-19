@@ -9,7 +9,7 @@
 - AI search (ChatGPT, Gemini, Google AI Overviews): will your business be mentioned? (serp) [done 2026-12-16]
 - On-page SEO basics: titles, headings, city + service keywords (checklist) [done 2026-12-17]
 - Meta (Facebook/Instagram) ads for local businesses in Sonipat (ads) [done 2026-12-18]
-- Mobile-first websites: most visitors come from phones (website)
+- Mobile-first websites: most visitors come from phones (website) [done 2026-12-19]
 - Google Business Profile posts and photos keep your listing active (maps)
 - Local keywords: "service + Sonipat" pages (serp)
 - Website launch checklist before going live (checklist)

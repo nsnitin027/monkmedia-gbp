@@ -11,3 +11,4 @@
 | 2026-12-16 | AI search: will your business be mentioned? | serp | 6b221d267015302f331cf518 |
 | 2026-12-17 | On-page SEO basics: titles, headings, city + service keywords | checklist | 6b236e9fdf101201b0d4cb72 |
 | 2026-12-18 | Meta (Facebook/Instagram) ads for local businesses | ads | 6b24c00e4487d8c96922d6e3 |
+| 2026-12-19 | Mobile-first websites: most visitors come from phones | website | 6b26119687352906beffb948 |
