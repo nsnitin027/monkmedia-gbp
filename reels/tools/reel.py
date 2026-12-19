@@ -264,13 +264,27 @@ def build(spec, out, stills=False):
     for f_ in os.listdir(WORK): os.remove(os.path.join(WORK, f_))
     scenes = spec["scenes"]
     if scenes[-1]["type"] != "cta": scenes.append({"type": "cta"})
-    scenes[-1]["voice"] = [CTA_VOICE]           # fixed CTA voice, never the brand name
+    # Optional recorded voice (e.g. ElevenLabs / owner's recording): spec["voice_file"] + per-scene
+    # "cuts": [[start, end], ...] in seconds, one pair per voice line. Then the CTA must have cuts too.
+    vfile = spec.get("voice_file")
+    if vfile and not os.path.isabs(vfile): vfile = os.path.join(SPEC_DIR, vfile)
+    if not vfile: scenes[-1]["voice"] = [CTA_VOICE]   # fixed CTA voice, never the brand name
+    pad = spec.get("scene_pad", 0.0)
     plan, starts, tcur, k, sr = [], [], 0.0, 0, None
     for i, S in enumerate(scenes):
         ss, tt = [], 0.0
-        for v in S["voice"]:
-            k += 1; d_, sr = tts(v, f"{WORK}/vo{k}.wav")
-            ss.append(round(tt, 3)); starts.append((k, round(tcur + tt, 3))); tt += d_ + GAP
+        if vfile:
+            for a_, b_ in S["cuts"]:
+                k += 1; o_ = f"{WORK}/vo{k}.wav"
+                subprocess.check_call(["ffmpeg", "-y", "-loglevel", "error", "-i", vfile, "-ss", str(a_), "-to", str(b_),
+                                       "-ac", "1", "-ar", "44100", "-af", "afade=t=in:d=0.02,areverse,afade=t=in:d=0.04,areverse", o_])
+                w_ = wave.open(o_); d_, sr = w_.getnframes() / w_.getframerate(), w_.getframerate(); w_.close()
+                ss.append(round(tt, 3)); starts.append((k, round(tcur + tt, 3))); tt += d_ + GAP
+            tt += pad
+        else:
+            for v in S["voice"]:
+                k += 1; d_, sr = tts(v, f"{WORK}/vo{k}.wav")
+                ss.append(round(tt, 3)); starts.append((k, round(tcur + tt, 3))); tt += d_ + GAP
         if i == len(scenes) - 1: tt += 1.2
         dur = round(tt * FPS) / FPS
         S["_dur"] = dur; S["_i"] = i
@@ -312,5 +326,6 @@ def build(spec, out, stills=False):
     os.rename(out + ".tmp.mp4", out); print("wrote", out)
 
 if __name__ == "__main__":
+    SPEC_DIR = os.path.dirname(os.path.abspath(sys.argv[1]))
     spec = json.load(open(sys.argv[1], encoding="utf-8"))
     build(spec, sys.argv[2], "--stills" in sys.argv)

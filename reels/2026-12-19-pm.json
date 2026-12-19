@@ -1,0 +1,80 @@
+{
+ "date": "2026-12-19",
+ "slot": "pm",
+ "topic": "Grahak ke sawaal = aapke content ideas",
+ "bpm": 96,
+ "voice_file": "audio/2026-12-19-pm.mp3",
+ "voice_note": "ElevenLabs voice 'Roger' sent by owner on 19 Dec; cuts = [start, end] sec per voice line",
+ "scene_pad": 0.45,
+ "scenes": [
+  {
+   "type": "statement",
+   "voice": ["क्या आपको भी रोज़ सोचना पड़ता है, कि आज post क्या डालूँ?", "और idea न मिले, तो post ही नहीं जाती?"],
+   "cuts": [[0.0, 4.15], [4.45, 6.9]],
+   "lines": ["Aaj post kya", "daalun?"],
+   "big": ["IDEA HI", "NAHI?"],
+   "sub": "toh post hi nahi jaati..."
+  },
+  {
+   "type": "pains",
+   "voice": ["क्या आपके ग्राहक, रोज़ आपसे वही सवाल पूछते हैं?", "Rate क्या है, time कितना लगेगा, delivery होती है या नहीं?"],
+   "cuts": [[7.42, 10.6], [10.9, 14.96]],
+   "title": ["Roz wahi", "sawaal?"],
+   "cards": [
+    ["Rate kya hai?", "Time kitna lagega?", "ROZ?"],
+    ["Delivery hoti hai", "ya nahi?", "WAHI SAWAAL"]
+   ]
+  },
+  {
+   "type": "twist",
+   "voice": ["सच ये है, कि ये सवाल परेशानी नहीं हैं।", "ये आपकी अगली दस reels के idea हैं।"],
+   "cuts": [[15.44, 18.58], [18.85, 21.87]],
+   "l1": "Ye sawaal",
+   "struck": "PARESHANI",
+   "nahi": "NAHI",
+   "l2": "Ye aapke content ideas hain",
+   "big": ["AGLI 10", "REELS"]
+  },
+  {
+   "type": "card",
+   "num": "01",
+   "tone": "good",
+   "voice": ["पहला, एक हफ़्ते तक, ग्राहक जो भी सवाल पूछे, phone में लिख लो।"],
+   "cuts": [[22.32, 26.83]],
+   "title": ["Ek hafte tak", "sawaal likho"],
+   "bullets": ["Grahak jo bhi pooche", "Phone mein note karo", "Ek hafte ki list"]
+  },
+  {
+   "type": "card",
+   "num": "02",
+   "tone": "good",
+   "voice": ["दूसरा, हर सवाल का सीधा जवाब, एक छोटी reel या post में दो।", "जैसे, service में कितना time लगता है?"],
+   "cuts": [[27.21, 31.87], [32.11, 34.62]],
+   "title": ["Har sawaal =", "ek reel"],
+   "bullets": ["Seedha jawab do", "Chhoti reel ya post", "Jaise: kitna time lagta hai?"]
+  },
+  {
+   "type": "card",
+   "num": "03",
+   "tone": "good",
+   "voice": ["तीसरा, वही जवाब अपनी Google profile और website पे भी डालो, ताकि ग्राहक को पूछना ही न पड़े।"],
+   "cuts": [[35.0, 41.48]],
+   "title": ["Google profile +", "website pe bhi"],
+   "bullets": ["Wahi jawab Google profile pe", "Website pe bhi daalo", "Grahak ko poochna na pade"]
+  },
+  {
+   "type": "statement",
+   "voice": ["अब बताओ, आपके ग्राहक सबसे ज़्यादा कौन सा सवाल पूछते हैं?", "Comment में लिखो।"],
+   "cuts": [[41.85, 45.72], [45.99, 46.86]],
+   "lines": ["Ab batao..."],
+   "big": ["SABSE ZYADA", "KAUNSA SAWAAL?"],
+   "sub": "Comment mein likho"
+  },
+  {
+   "type": "cta",
+   "voice": ["और अगर free SEO audit चाहिए, तो comment करो AUDIT, या हमें DM करो।"],
+   "cuts": [[47.15, 52.4]],
+   "q": ["Content ki tension", "khatam karni hai?"]
+  }
+ ]
+}
