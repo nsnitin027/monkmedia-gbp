@@ -2,13 +2,32 @@
  "date": "2026-12-19",
  "slot": "pm",
  "topic": "Grahak ke sawaal = aapke content ideas",
- "bpm": 96,
  "voice_file": "audio/2026-12-19-pm.mp3",
  "voice_note": "ElevenLabs voice 'Roger' sent by owner on 19 Dec; cuts = [start, end] sec per voice line",
  "scene_pad": 0.45,
+ "style": "paper",
+ "bpm": 96,
+ "chapters": [
+  "HOOK",
+  "SAWAAL",
+  "IDEA",
+  "01",
+  "02",
+  "03",
+  "BATAO",
+  "AUDIT"
+ ],
  "scenes": [
   {
-   "type": "statement",
+   "type": "compose",
+   "ch": 0,
+   "title": [
+    "Aaj post ",
+    "kya daalun?"
+   ],
+   "wm": "IDEA",
+   "stamp": "IDEA ZERO",
+   "placeholder": "Aaj kya likhun...",
    "voice": [
     "क्या आपको भी रोज़ सोचना पड़ता है, कि आज post क्या डालूँ?",
     "और idea न मिले, तो post ही नहीं जाती?"
@@ -23,71 +42,55 @@
      6.9
     ]
    ],
-   "lines": [
-    "Aaj post kya",
-    "daalun?"
-   ],
-   "big": [
-    "IDEA HI",
-    "NAHI?"
-   ],
-   "sub": "toh post hi nahi jaati...",
    "art": [
     {
      "e": "1f937-1f3fc-200d-2642-fe0f",
-     "x": 540,
-     "y": 1580,
-     "s": 440,
-     "at": 0.15
-    },
-    {
-     "e": "2753",
-     "x": 290,
-     "y": 1430,
-     "s": 120,
-     "anim": "rise",
-     "at": 0.5,
-     "phase": 0
-    },
-    {
-     "e": "2753",
-     "x": 800,
-     "y": 1400,
-     "s": 100,
-     "anim": "rise",
-     "at": 0.9,
-     "phase": 1.3
-    },
-    {
-     "e": "2753",
-     "x": 660,
+     "x": 905,
      "y": 1330,
-     "s": 80,
-     "anim": "rise",
-     "at": 1.5,
-     "phase": 2.1
-    },
-    {
-     "e": "1f4f1",
-     "x": 200,
-     "y": 1700,
-     "s": 180,
-     "anim": "wiggle",
-     "at": 0.8,
-     "rot": -12
-    },
-    {
-     "typing": true,
-     "x": 820,
-     "y": 1250,
-     "s": 120,
-     "at": 1.2,
-     "tail": "r"
+     "s": 230,
+     "at": 0.4
     }
    ]
   },
   {
-   "type": "pains",
+   "type": "chat",
+   "ch": 1,
+   "dark": true,
+   "title": [
+    "Roz wahi ",
+    "sawaal?"
+   ],
+   "wm": "SAWAAL",
+   "msgs": [
+    {
+     "text": "Bhaiya rate kya hai?",
+     "line": 0,
+     "at": 0.8,
+     "time": "10:02"
+    },
+    {
+     "text": "Kitna time lagega?",
+     "line": 1,
+     "at": 0.6,
+     "time": "11:15"
+    },
+    {
+     "text": "Delivery hoti hai?",
+     "line": 1,
+     "at": 1.9,
+     "time": "12:40"
+    },
+    {
+     "text": "Rate kya hai ji?",
+     "line": 1,
+     "at": 3.0,
+     "time": "1:05"
+    }
+   ],
+   "stamp": "ROZ WAHI",
+   "stamp_kind": "bad",
+   "stamp_line": 1,
+   "stamp_at": 3.5,
    "voice": [
     "क्या आपके ग्राहक, रोज़ आपसे वही सवाल पूछते हैं?",
     "Rate क्या है, time कितना लगेगा, delivery होती है या नहीं?"
@@ -102,76 +105,31 @@
      14.96
     ]
    ],
-   "title": [
-    "Roz wahi",
-    "sawaal?"
-   ],
-   "cards": [
-    [
-     "Rate kya hai?",
-     "Time kitna lagega?",
-     "ROZ?"
-    ],
-    [
-     "Delivery hoti hai",
-     "ya nahi?",
-     "WAHI SAWAAL"
-    ]
-   ],
    "art": [
     {
-     "e": "1f468-1f3fe",
-     "x": 220,
-     "y": 1730,
-     "s": 220,
-     "line": 0,
-     "at": 0.4
-    },
-    {
-     "e": "1f469-1f3fc",
-     "x": 540,
-     "y": 1730,
-     "s": 220,
-     "line": 0,
-     "at": 0.7
-    },
-    {
-     "e": "1f474-1f3fe",
-     "x": 860,
-     "y": 1730,
-     "s": 220,
-     "line": 0,
-     "at": 1.0
-    },
-    {
-     "bubble": "Rate?",
-     "x": 230,
-     "y": 1555,
-     "s": 105,
+     "e": "1f926-1f3fe-200d-2642-fe0f",
+     "x": 160,
+     "y": 1340,
+     "s": 200,
      "line": 1,
-     "at": 0.0
-    },
-    {
-     "bubble": "Time?",
-     "x": 550,
-     "y": 1555,
-     "s": 105,
-     "line": 1,
-     "at": 1.0
-    },
-    {
-     "bubble": "Delivery?",
-     "x": 850,
-     "y": 1555,
-     "s": 95,
-     "line": 1,
-     "at": 2.0,
-     "tail": "r"
+     "at": 2.0
     }
    ]
   },
   {
-   "type": "twist",
+   "type": "convert",
+   "ch": 2,
+   "title": [
+    "Ye sawaal = ",
+    "content ideas"
+   ],
+   "wm": "REELS",
+   "items": [
+    "Rate kya hai?",
+    "Kitna time?",
+    "Delivery?"
+   ],
+   "stamp": "AGLI 10 REELS",
    "voice": [
     "सच ये है, कि ये सवाल परेशानी नहीं हैं।",
     "ये आपकी अगली दस reels के idea हैं।"
@@ -186,71 +144,39 @@
      21.87
     ]
    ],
-   "l1": "Ye sawaal",
-   "struck": "PARESHANI",
-   "nahi": "NAHI",
-   "l2": "Ye aapke content ideas hain",
-   "big": [
-    "AGLI 10",
-    "REELS"
-   ],
    "art": [
     {
-     "e": "2753",
-     "x": 200,
-     "y": 1640,
-     "s": 150,
-     "anim": "wiggle",
-     "at": 0.3,
-     "until": 3.4
-    },
-    {
-     "e": "2753",
-     "x": 880,
-     "y": 1640,
-     "s": 150,
-     "anim": "wiggle",
-     "at": 0.6,
-     "until": 3.4
-    },
-    {
      "rays": true,
-     "x": 540,
-     "y": 1640,
-     "s": 320,
+     "x": 975,
+     "y": 1350,
+     "s": 150,
      "line": 1,
-     "at": 0.0
+     "at": 1.6
     },
     {
      "e": "1f4a1",
-     "x": 540,
-     "y": 1640,
-     "s": 300,
+     "x": 975,
+     "y": 1350,
+     "s": 150,
      "line": 1,
-     "at": 0.0
-    },
-    {
-     "e": "1f3ac",
-     "x": 200,
-     "y": 1640,
-     "s": 170,
-     "line": 1,
-     "at": 0.3
-    },
-    {
-     "e": "1f3ac",
-     "x": 880,
-     "y": 1640,
-     "s": 170,
-     "line": 1,
-     "at": 0.5
+     "at": 1.6
     }
    ]
   },
   {
-   "type": "card",
-   "num": "01",
-   "tone": "good",
+   "type": "notes",
+   "ch": 3,
+   "title": [
+    "Step 1: ",
+    "sawaal likho"
+   ],
+   "wm": "NOTES",
+   "lines": [
+    "Rate kya hai?",
+    "Kitna time lagega?",
+    "Delivery hoti hai?"
+   ],
+   "stamp": "PHONE NOTES",
    "voice": [
     "पहला, एक हफ़्ते तक, ग्राहक जो भी सवाल पूछे, phone में लिख लो।"
    ],
@@ -260,54 +186,36 @@
      26.83
     ]
    ],
-   "title": [
-    "Ek hafte tak",
-    "sawaal likho"
-   ],
-   "bullets": [
-    "Grahak jo bhi pooche",
-    "Phone mein note karo",
-    "Ek hafte ki list"
-   ],
    "art": [
     {
-     "e": "1f4dd",
-     "x": 420,
-     "y": 1690,
-     "s": 300,
-     "at": 0.3
-    },
-    {
      "e": "270d-1f3fc",
-     "x": 560,
-     "y": 1650,
+     "x": 200,
+     "y": 1300,
      "s": 190,
      "anim": "write",
-     "at": 0.7,
+     "at": 0.6,
      "shadow": false
-    },
-    {
-     "e": "1f4f1",
-     "x": 850,
-     "y": 1690,
-     "s": 200,
-     "anim": "bob",
-     "at": 1.2,
-     "rot": 10
-    },
-    {
-     "badge": "3",
-     "x": 925,
-     "y": 1585,
-     "s": 72,
-     "at": 1.7
     }
    ]
   },
   {
-   "type": "card",
-   "num": "02",
-   "tone": "good",
+   "type": "phone",
+   "ch": 4,
+   "dark": true,
+   "title": [
+    "Step 2: ",
+    "har sawaal = reel"
+   ],
+   "wm": "REEL",
+   "q": [
+    "Kitna time",
+    "lagta hai?"
+   ],
+   "caption": [
+    "Kitna time",
+    "lagta hai?"
+   ],
+   "stamp": "SEEDHA JAWAB",
    "voice": [
     "दूसरा, हर सवाल का सीधा जवाब, एक छोटी reel या post में दो।",
     "जैसे, service में कितना time लगता है?"
@@ -321,79 +229,33 @@
      32.11,
      34.62
     ]
-   ],
-   "title": [
-    "Har sawaal =",
-    "ek reel"
-   ],
-   "bullets": [
-    "Seedha jawab do",
-    "Chhoti reel ya post",
-    "Jaise: kitna time lagta hai?"
-   ],
-   "art": [
-    {
-     "e": "1f468-1f3fc-200d-1f4bc",
-     "x": 560,
-     "y": 1680,
-     "s": 340,
-     "at": 0.2
-    },
-    {
-     "e": "1f3a5",
-     "x": 200,
-     "y": 1690,
-     "s": 200,
-     "anim": "slide-l",
-     "at": 0.6
-    },
-    {
-     "bubble": "● REC",
-     "x": 210,
-     "y": 1520,
-     "s": 85,
-     "anim": "blink",
-     "at": 1.0,
-     "tail": "none",
-     "color": [
-      255,
-      70,
-      85
-     ]
-    },
-    {
-     "e": "2764-fe0f",
-     "x": 860,
-     "y": 1740,
-     "s": 90,
-     "anim": "rise",
-     "at": 1.0,
-     "phase": 0
-    },
-    {
-     "e": "2764-fe0f",
-     "x": 910,
-     "y": 1700,
-     "s": 70,
-     "anim": "rise",
-     "at": 1.7,
-     "phase": 1.5
-    },
-    {
-     "e": "1f44d-1f3fe",
-     "x": 820,
-     "y": 1720,
-     "s": 85,
-     "anim": "rise",
-     "at": 2.3,
-     "phase": 2.6
-    }
    ]
   },
   {
-   "type": "card",
-   "num": "03",
-   "tone": "good",
+   "type": "gbp",
+   "ch": 5,
+   "title": [
+    "Step 3: ",
+    "Google + website"
+   ],
+   "wm": "GOOGLE",
+   "biz": "Aapki Dukaan",
+   "qa": [
+    [
+     "Delivery hoti hai?",
+     "Haan, shehar mein"
+    ],
+    [
+     "Timing kya hai?",
+     "Subah 10 se raat 8"
+    ]
+   ],
+   "faq": [
+    "Rate list",
+    "Delivery area",
+    "Timing"
+   ],
+   "stamp": "SAWAAL KHATAM",
    "voice": [
     "तीसरा, वही जवाब अपनी Google profile और website पे भी डालो, ताकि ग्राहक को पूछना ही न पड़े।"
    ],
@@ -403,78 +265,40 @@
      41.48
     ]
    ],
-   "title": [
-    "Google profile +",
-    "website pe bhi"
-   ],
-   "bullets": [
-    "Wahi jawab Google profile pe",
-    "Website pe bhi daalo",
-    "Grahak ko poochna na pade"
-   ],
    "art": [
     {
-     "e": "1f4cd",
-     "x": 210,
-     "y": 1700,
-     "s": 240,
-     "anim": "drop",
-     "at": 0.4
-    },
-    {
-     "e": "1f310",
-     "x": 870,
-     "y": 1700,
-     "s": 220,
-     "anim": "pulse",
-     "at": 1.6
-    },
-    {
-     "e": "2b50",
-     "x": 340,
-     "y": 1490,
-     "s": 80,
-     "at": 2.2
-    },
-    {
-     "e": "2b50",
-     "x": 440,
-     "y": 1490,
-     "s": 80,
-     "at": 2.35
-    },
-    {
-     "e": "2b50",
-     "x": 540,
-     "y": 1490,
-     "s": 80,
-     "at": 2.5
-    },
-    {
-     "e": "2b50",
-     "x": 640,
-     "y": 1490,
-     "s": 80,
-     "at": 2.6500000000000004
-    },
-    {
-     "e": "2b50",
-     "x": 740,
-     "y": 1490,
-     "s": 80,
-     "at": 2.8000000000000003
-    },
-    {
-     "e": "1f646-1f3fe-200d-2642-fe0f",
-     "x": 540,
-     "y": 1720,
-     "s": 270,
-     "at": 4.2
+     "e": "1f646-1f3fc-200d-2642-fe0f",
+     "x": 160,
+     "y": 1390,
+     "s": 200,
+     "at": 5.4
     }
    ]
   },
   {
-   "type": "statement",
+   "type": "comment",
+   "ch": 6,
+   "title": [
+    "Comment ",
+    "karo"
+   ],
+   "wm": "COMMENT",
+   "ask": "Sabse zyada poocha gaya sawaal?",
+   "comments": [
+    [
+     "mobile_shop",
+     "Rate kya hai bhai?"
+    ],
+    [
+     "boutique_wali",
+     "Home delivery hai?"
+    ],
+    [
+     "car_service",
+     "Kitna time lagega?"
+    ]
+   ],
+   "stamp": "COMMENT KARO",
    "voice": [
     "अब बताओ, आपके ग्राहक सबसे ज़्यादा कौन सा सवाल पूछते हैं?",
     "Comment में लिखो।"
@@ -489,96 +313,33 @@
      46.86
     ]
    ],
-   "lines": [
-    "Ab batao..."
-   ],
-   "big": [
-    "SABSE ZYADA",
-    "KAUNSA SAWAAL?"
-   ],
-   "sub": "Comment mein likho",
    "art": [
     {
-     "e": "1f64b-1f3fc-200d-2642-fe0f",
-     "x": 220,
-     "y": 1690,
-     "s": 260,
-     "at": 0.3
-    },
-    {
      "e": "1f64b-1f3fe-200d-2640-fe0f",
-     "x": 540,
-     "y": 1670,
-     "s": 280,
-     "at": 0.5
+     "x": 160,
+     "y": 1340,
+     "s": 200,
+     "at": 0.8
     },
     {
-     "e": "1f64b-1f3fc",
-     "x": 860,
-     "y": 1690,
-     "s": 260,
-     "at": 0.7,
+     "e": "1f64b-1f3fc-200d-2642-fe0f",
+     "x": 925,
+     "y": 1340,
+     "s": 200,
+     "at": 1.2,
      "flip": true
-    },
-    {
-     "typing": true,
-     "x": 230,
-     "y": 1470,
-     "s": 95,
-     "at": 1.0,
-     "until": 4.1
-    },
-    {
-     "typing": true,
-     "x": 550,
-     "y": 1440,
-     "s": 95,
-     "at": 1.3,
-     "until": 4.1
-    },
-    {
-     "typing": true,
-     "x": 850,
-     "y": 1470,
-     "s": 95,
-     "at": 1.6,
-     "until": 4.1,
-     "tail": "r"
-    },
-    {
-     "bubble": "Rate?",
-     "x": 230,
-     "y": 1470,
-     "s": 95,
-     "at": 4.1
-    },
-    {
-     "bubble": "Timing?",
-     "x": 550,
-     "y": 1440,
-     "s": 95,
-     "at": 4.3
-    },
-    {
-     "bubble": "Offer?",
-     "x": 850,
-     "y": 1470,
-     "s": 95,
-     "at": 4.5,
-     "tail": "r"
-    },
-    {
-     "e": "1f447-1f3fe",
-     "x": 540,
-     "y": 1230,
-     "s": 120,
-     "anim": "bob",
-     "line": 1
     }
    ]
   },
   {
    "type": "cta",
+   "ch": 7,
+   "dark": true,
+   "title": [
+    "Free ",
+    "SEO Audit"
+   ],
+   "wm": "AUDIT",
    "voice": [
     "और अगर free SEO audit चाहिए, तो comment करो AUDIT, या हमें DM करो।"
    ],
@@ -587,36 +348,6 @@
      47.15,
      52.4
     ]
-   ],
-   "q": [
-    "Content ki tension",
-    "khatam karni hai?"
-   ],
-   "art": [
-    {
-     "e": "1f381",
-     "x": 540,
-     "y": 1740,
-     "s": 190,
-     "anim": "pop",
-     "at": 0.5
-    },
-    {
-     "e": "1f4c8",
-     "x": 250,
-     "y": 1760,
-     "s": 130,
-     "anim": "slide-l",
-     "at": 0.9
-    },
-    {
-     "e": "1f3af",
-     "x": 830,
-     "y": 1760,
-     "s": 130,
-     "anim": "slide-r",
-     "at": 1.1
-    }
    ]
   }
  ]

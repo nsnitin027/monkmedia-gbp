@@ -270,6 +270,10 @@ def build(spec, out, stills=False):
     if vfile and not os.path.isabs(vfile): vfile = os.path.join(SPEC_DIR, vfile)
     if not vfile: scenes[-1]["voice"] = [CTA_VOICE]   # fixed CTA voice, never the brand name
     pad = spec.get("scene_pad", 0.0)
+    paper_ = spec.get("style") == "paper"
+    if paper_:
+        import paper; paper.setup(spec); types_ = paper.TYPES
+    else: types_ = TYPES
     plan, starts, tcur, k, sr = [], [], 0.0, 0, None
     for i, S in enumerate(scenes):
         ss, tt = [], 0.0
@@ -288,7 +292,7 @@ def build(spec, out, stills=False):
         if i == len(scenes) - 1: tt += 1.2
         dur = round(tt * FPS) / FPS
         S["_dur"] = dur; S["_i"] = i
-        fn_ = TYPES[S["type"]](S)
+        fn_ = types_[S["type"]](S)
         if S.get("art"):
             import art; fn_ = art.wrap(fn_, S["art"], dur)
         plan.append((fn_, dur, ss)); tcur += dur
@@ -306,9 +310,14 @@ def build(spec, out, stills=False):
                                "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", tmp], stdin=subprocess.PIPE)
         for j in range(round(dur * FPS)):
             t = j / FPS; im = fn(t, ss)
-            if i > 0 and t < 0.2: im = Image.blend(Image.new("RGB", (W, H), BG), im, t / 0.2)
-            progress(im, off + t, TOTAL); pr.stdin.write(im.tobytes())
+            if not paper_:
+                if i > 0 and t < 0.2: im = Image.blend(Image.new("RGB", (W, H), BG), im, t / 0.2)
+                progress(im, off + t, TOTAL)
+            elif i > 0 and t < 0.12:
+                im = Image.blend(prev_, im, t / 0.12)
+            pr.stdin.write(im.tobytes())
         pr.stdin.close(); assert pr.wait() == 0
+        if paper_: prev_ = fn(dur - 1 / FPS, ss)
         os.rename(tmp, fin); files.append(fin); off += dur; print("scene", i + 1, "done", flush=True)
     open(f"{WORK}/list.txt", "w").write("".join(f"file '{f_}'\n" for f_ in files))
     subprocess.check_call(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", f"{WORK}/list.txt", "-c", "copy", f"{WORK}/v.mp4"])
