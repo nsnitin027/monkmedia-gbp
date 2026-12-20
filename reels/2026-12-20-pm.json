@@ -1,0 +1,188 @@
+{
+ "date": "2026-12-20",
+ "slot": "pm",
+ "day": 1,
+ "topic": "Grahak pehle Google karta hai",
+ "style": "paper",
+ "bpm": 96,
+ "scene_pad": 0.6,
+ "end_hold": 1.8,
+ "chapters": [
+  "HOOK",
+  "SAWAAL",
+  "SACH",
+  "3 KAAM",
+  "BATAO",
+  "AUDIT"
+ ],
+ "scenes": [
+  {
+   "type": "compare",
+   "ch": 0,
+   "title": [
+    "Grahak pehle ",
+    "kahan dekhta hai?"
+   ],
+   "wm": "GOOGLE",
+   "left": [
+    "PEHLE",
+    [
+     "Dukaan aake dekhta tha",
+     "Board, counter, rate"
+    ]
+   ],
+   "right": [
+    "AB",
+    [
+     "Pehle Google karta hai",
+     "Website, number, address"
+    ]
+   ],
+   "stamp": "GOOGLE PE",
+   "stamp_kind": "tag",
+   "stamp_line": 1,
+   "stamp_at": 1.0,
+   "voice": [
+    "क्या आप जानते हो, ग्राहक दुकान आने से पहले, आपको कहाँ देखता है?",
+    "आपकी दुकान पे नहीं, Google पे।"
+   ],
+   "art": [
+    {
+     "e": "1f933-1f3fc",
+     "x": 975,
+     "y": 1420,
+     "s": 210,
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "type": "search",
+   "ch": 1,
+   "dark": true,
+   "title": [
+    "Naam search kiya, ",
+    "kya mila?"
+   ],
+   "wm": "SEARCH",
+   "query": "aapki dukaan sonipat",
+   "results": [
+    [
+     "Aapki Dukaan - kisi aur ki listing",
+     "directory › listings › sonipat"
+    ],
+    [
+     "Aapki Dukaan  ph: purana number",
+     "old-listing › shop"
+    ],
+    [
+     "Aapki apni website?  nahi mili",
+     "—"
+    ]
+   ],
+   "highlight": 2,
+   "stamp": "WEBSITE GAYAB",
+   "stamp_kind": "bad",
+   "stamp_line": 1,
+   "stamp_at": 1.2,
+   "voice": [
+    "जब वो आपका नाम search करता है, तो क्या उसे आपकी website मिलती है?",
+    "या सिर्फ़ किसी और की listing, और पुराना सा number?"
+   ]
+  },
+  {
+   "type": "stat",
+   "ch": 2,
+   "dark": true,
+   "title": [
+    "Raay pehle hi ",
+    "ban jaati hai"
+   ],
+   "wm": "ONLINE",
+   "num": "98%",
+   "ring": 98,
+   "label": [
+    "log local business ki info",
+    "internet pe dhoondhte hain",
+    "(US survey, 2022)"
+   ],
+   "source": "BrightLocal, 2023",
+   "voice": [
+    "सच ये है, कि ग्राहक मिलने से पहले ही, आपके बारे में राय बना लेता है।",
+    "और वो राय, आपकी online पहचान से बनती है।"
+   ]
+  },
+  {
+   "type": "checklist",
+   "ch": 3,
+   "title": [
+    "Website pe ",
+    "ye 3 cheezein"
+   ],
+   "wm": "WEBSITE",
+   "app": "checklist / website",
+   "rows": [
+    "Naam search: apni website top pe",
+    "Rate, timing, address saaf",
+    "1 click: Call / WhatsApp button"
+   ],
+   "step": 4.5,
+   "start": 0.4,
+   "stamp": "3 KAAM",
+   "stamp_kind": "good",
+   "stamp_line": 2,
+   "stamp_at": 2.0,
+   "voice": [
+    "पहला, आपके नाम से search करने पे, आपकी अपनी website सबसे ऊपर दिखे।",
+    "दूसरा, उस पे rate, timing, और address, साफ़ साफ़ लिखा हो।",
+    "तीसरा, एक click में call या WhatsApp का button हो।"
+   ],
+   "art": [
+    {
+     "e": "1f646-1f3fe-200d-2642-fe0f",
+     "x": 160,
+     "y": 1390,
+     "s": 200,
+     "line": 2,
+     "at": 1.0
+    }
+   ]
+  },
+  {
+   "type": "comment",
+   "ch": 4,
+   "title": [
+    "Aapne kab ",
+    "Google kiya?"
+   ],
+   "wm": "BATAO",
+   "ask": "Apna naam Google karke kab dekha?",
+   "comments": [
+    [
+     "rahul_store",
+     "Aaj hi"
+    ],
+    [
+     "meena.boutique",
+     "Is mahine"
+    ],
+    [
+     "sharma_ji",
+     "Kabhi nahi..."
+    ]
+   ],
+   "stamp": "COMMENT KARO",
+   "voice": [
+    "अब बताओ, अपना नाम Google करके, आखिरी बार कब देखा था?",
+    "Comment में लिखो, आज, इस महीने, या कभी नहीं।"
+   ]
+  },
+  {
+   "type": "cta",
+   "ch": 5,
+   "voice": [
+    "और अगर free SEO audit चाहिए, तो comment करो AUDIT, या हमें DM करो।"
+   ]
+  }
+ ]
+}
