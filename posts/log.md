@@ -13,3 +13,4 @@
 | 2026-12-18 | Meta (Facebook/Instagram) ads for local businesses | ads | 6b24c00e4487d8c96922d6e3 |
 | 2026-12-19 | Mobile-first websites: most visitors come from phones | website | 6b26119687352906beffb948 |
 | 2026-12-20 | Google Business Profile posts and photos keep your listing active | maps | 6b276314544619e160e40897 |
+| 2026-12-21 | Local keywords: "service + Sonipat" pages | serp | 6b28b4881ade8fa540e84933 |
