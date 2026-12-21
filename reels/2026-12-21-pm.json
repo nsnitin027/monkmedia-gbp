@@ -1,0 +1,201 @@
+{
+ "date": "2026-12-21",
+ "slot": "pm",
+ "day": 2,
+ "topic": "Website nahi = bharosa kam",
+ "style": "paper",
+ "bpm": 96,
+ "scene_pad": 0.6,
+ "end_hold": 1.8,
+ "chapters": [
+  "HOOK",
+  "SAWAAL",
+  "SACH",
+  "3 KAAM",
+  "BATAO",
+  "AUDIT"
+ ],
+ "scenes": [
+  {
+   "type": "chat",
+   "ch": 0,
+   "title": [
+    "Bhai, website ",
+    "hai kya?"
+   ],
+   "wm": "WEBSITE",
+   "app": "whatsapp / naya grahak",
+   "msgs": [
+    {
+     "text": "Bhai, aapki website hai kya?",
+     "time": "11:02",
+     "line": 0,
+     "at": 0.4
+    },
+    {
+     "text": "Nahi, bas Instagram hai",
+     "time": "11:03",
+     "me": true,
+     "line": 1,
+     "at": 0.3
+    },
+    {
+     "text": "Achha... dekhte hain",
+     "time": "11:04",
+     "line": 1,
+     "at": 1.8
+    }
+   ],
+   "stamp": "BHAROSA KAM",
+   "stamp_kind": "bad",
+   "stamp_line": 1,
+   "stamp_at": 2.3,
+   "voice": [
+    "क्या ग्राहक आपसे पूछता है, भाई आपकी website है क्या?",
+    "और आप कहते हो, नहीं, बस Instagram है?"
+   ],
+   "art": [
+    {
+     "e": "1f937-1f3fc-200d-2642-fe0f",
+     "x": 170,
+     "y": 1365,
+     "s": 210,
+     "line": 1,
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "ch": 1,
+   "dark": true,
+   "title": [
+    "Bada order ",
+    "kahan gaya?"
+   ],
+   "wm": "ORDER",
+   "left": [
+    "SIRF INSTA",
+    [
+     "Chhota business hai",
+     "Website ki kya zaroorat?"
+    ]
+   ],
+   "right": [
+    "WEBSITE WALA",
+    [
+     "Grahak ne website dekhi",
+     "Bada order wahin gaya"
+    ]
+   ],
+   "stamp": "ORDER GAYA",
+   "stamp_kind": "bad",
+   "stamp_line": 1,
+   "stamp_at": 2.0,
+   "voice": [
+    "क्या आपको लगता है, कि छोटे business को website की ज़रूरत नहीं?",
+    "तो फिर बड़ा order, दूसरे के पास क्यों चला जाता है?"
+   ]
+  },
+  {
+   "type": "headline",
+   "ch": 2,
+   "title": [
+    "Website = dukaan ka ",
+    "sheesha"
+   ],
+   "wm": "SACH",
+   "app": "website / sach",
+   "tag": "SACH YE HAI",
+   "headline": [
+    "Visiting card nahi,",
+    "aapki dukaan ka sheesha"
+   ],
+   "points": [
+    "Grahak website dekhta hai",
+    "Usi se bharosa naapta hai"
+   ],
+   "stamp": "PEHLA BHAROSA",
+   "stamp_kind": "tag",
+   "stamp_line": 1,
+   "stamp_at": 1.8,
+   "voice": [
+    "सच ये है, कि website आज, आपका visiting card नहीं, आपकी दुकान का शीशा है।",
+    "ग्राहक उसी से अंदाज़ा लगाता है, कि आप कितने भरोसेमंद हो।"
+   ]
+  },
+  {
+   "type": "checklist",
+   "ch": 3,
+   "dark": true,
+   "title": [
+    "Bharosa banao, ",
+    "3 kaam"
+   ],
+   "wm": "BHAROSA",
+   "app": "checklist / website",
+   "rows": [
+    "Asli photos: dukaan, team, kaam",
+    "Address, map, GST saaf dikhe",
+    "Grahakon ke asli reviews"
+   ],
+   "step": 5.6,
+   "start": 0.4,
+   "stamp": "BHAROSA PAKKA",
+   "stamp_kind": "good",
+   "stamp_line": 2,
+   "stamp_at": 2.2,
+   "voice": [
+    "पहला, website पे असली photos डालो, अपनी दुकान, अपनी team, अपना काम।",
+    "दूसरा, पूरा address, map, और GST जैसी जानकारी साफ़ दिखे।",
+    "तीसरा, ग्राहकों के असली reviews, अपनी website पे भी दिखाओ।"
+   ],
+   "art": [
+    {
+     "e": "1f468-1f3fe-200d-1f4bc",
+     "x": 165,
+     "y": 1365,
+     "s": 210,
+     "line": 2,
+     "at": 1.0
+    }
+   ]
+  },
+  {
+   "type": "comment",
+   "ch": 4,
+   "title": [
+    "Aapki website ",
+    "hai?"
+   ],
+   "wm": "BATAO",
+   "ask": "Aapke business ki website hai?",
+   "comments": [
+    [
+     "verma_store",
+     "Haan"
+    ],
+    [
+     "kavita.boutique",
+     "Nahi"
+    ],
+    [
+     "guptaji_traders",
+     "Ban rahi hai"
+    ]
+   ],
+   "stamp": "COMMENT KARO",
+   "voice": [
+    "अब बताओ, आपके business की website है?",
+    "Comment में लिखो, हाँ, नहीं, या बन रही है।"
+   ]
+  },
+  {
+   "type": "cta",
+   "ch": 5,
+   "voice": [
+    "और अगर free SEO audit चाहिए, तो comment करो AUDIT, या हमें DM करो।"
+   ]
+  }
+ ]
+}
