@@ -12,7 +12,7 @@
 - Mobile-first websites: most visitors come from phones (website) [done 2026-12-19]
 - Google Business Profile posts and photos keep your listing active (maps) [done 2026-12-20]
 - Local keywords: "service + Sonipat" pages (serp) [done 2026-12-21]
-- Website launch checklist before going live (checklist)
+- Website launch checklist before going live (checklist) [done 2026-12-22]
 - Call-only and call-extension ads for service businesses (ads)
 - WhatsApp click-to-chat buttons on your website (website)
 - NAP consistency: same name, address, phone everywhere online (checklist)
