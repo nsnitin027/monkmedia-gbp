@@ -1,0 +1,108 @@
+{
+ "date": "2026-12-22",
+ "slot": "pm",
+ "day": 3,
+ "topic": "Mobile pe dheemi website",
+ "style": "paper",
+ "bpm": 96,
+ "scene_pad": 0.6,
+ "end_hold": 1.8,
+ "chapters": ["HOOK", "SAWAAL", "SACH", "3 KAAM", "BATAO", "AUDIT"],
+ "scenes": [
+  {
+   "type": "search",
+   "ch": 0,
+   "title": ["Phone pe website ", "khuli kya?"],
+   "wm": "LOADING",
+   "query": "aapki dukaan website",
+   "results": [
+    ["Aapki Dukaan - loading... 6 sec", "aapkidukaan.in"],
+    ["Doosri Dukaan - turant khuli", "doosridukaan.in"]
+   ],
+   "highlight": 0,
+   "stamp": "GRAHAK GAYA",
+   "stamp_kind": "bad",
+   "stamp_line": 1,
+   "stamp_at": 1.0,
+   "voice": [
+    "क्या आपकी website, phone पे खुलने में बहुत टाइम लेती है?",
+    "तो ग्राहक इंतज़ार नहीं करता, वो वापस चला जाता है।"
+   ],
+   "art": [{"e": "1f937-1f3fc-200d-2642-fe0f", "x": 170, "y": 1365, "s": 210, "line": 1, "at": 0.5}]
+  },
+  {
+   "type": "compare",
+   "ch": 1,
+   "title": ["Apne phone pe ", "dekha?"],
+   "wm": "PHONE",
+   "left": ["AAPKO LAGTA HAI", ["Website toh theek hai", "Laptop pe badhiya dikhti hai"]],
+   "right": ["PHONE PE DEKHO", ["Photos dheere aati hain", "Button chhote chhote"]],
+   "stamp": "KHUD CHECK KARO",
+   "stamp_kind": "tag",
+   "stamp_line": 1,
+   "stamp_at": 1.2,
+   "voice": [
+    "क्या आपने कभी, अपनी website, अपने ही phone पे खोल के देखी है?",
+    "क्या photos धीरे आती हैं, और button छोटे छोटे हैं?"
+   ]
+  },
+  {
+   "type": "stat",
+   "ch": 2,
+   "dark": true,
+   "title": ["Dheemi website, ", "grahak gaya"],
+   "wm": "SPEED",
+   "num": "53%",
+   "ring": 53,
+   "label": ["mobile visits chhod di jaati hain", "agar page 3 sec se zyada le"],
+   "source": "Google, 2016",
+   "voice": [
+    "सच ये है, कि आपके ज़्यादातर ग्राहक, phone से ही आते हैं।",
+    "और धीमी website, बिना बोले ग्राहक को भगा देती है।"
+   ]
+  },
+  {
+   "type": "checklist",
+   "ch": 3,
+   "dark": true,
+   "title": ["Website tez karo, ", "3 kaam"],
+   "wm": "TEZ",
+   "app": "checklist / mobile-website",
+   "rows": [
+    "Badi photos chhoti karo",
+    "Call + WhatsApp ke bade button",
+    "Faltu slider aur popup hatao"
+   ],
+   "step": 4.0,
+   "start": 0.4,
+   "stamp": "PAGE TEZ",
+   "stamp_kind": "good",
+   "stamp_line": 2,
+   "stamp_at": 1.5,
+   "voice": [
+    "पहला, बड़ी photos को छोटा करो, ताकि page जल्दी खुले।",
+    "दूसरा, phone पे बड़े और साफ़ button रखो, call और WhatsApp के।",
+    "तीसरा, फालतू के slider और popup हटाओ।"
+   ],
+   "art": [{"e": "1f468-1f3fe-200d-1f4bb", "x": 165, "y": 1365, "s": 210, "line": 2, "at": 0.8}]
+  },
+  {
+   "type": "comment",
+   "ch": 4,
+   "title": ["Phone pe kitni ", "jaldi?"],
+   "wm": "BATAO",
+   "ask": "Website phone pe kitni jaldi khulti hai?",
+   "comments": [["verma_store", "Fatafat"], ["kavita.boutique", "Theek thaak"], ["guptaji_traders", "Bahut dheere"]],
+   "stamp": "COMMENT KARO",
+   "voice": [
+    "अब बताओ, आपकी website phone पे कितनी जल्दी खुलती है?",
+    "Comment में लिखो, फटाफट, ठीक ठाक, या बहुत धीरे।"
+   ]
+  },
+  {
+   "type": "cta",
+   "ch": 5,
+   "voice": ["और अगर free SEO audit चाहिए, तो comment करो AUDIT, या हमें DM करो।"]
+  }
+ ]
+}
