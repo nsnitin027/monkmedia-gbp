@@ -1,0 +1,21 @@
+{
+  "tag": "Launch Checklist",
+  "headline": "Check these <span>before you launch</span>",
+  "sub": "A quick check before your website goes live saves lost enquiries and Google issues later.",
+  "cta": "Plan Your Website →",
+  "layout": "checklist",
+  "visual": {
+    "title": "Website launch checklist",
+    "items": [
+      ["Every form and button tested", true],
+      ["Works well on phones", true],
+      ["HTTPS padlock is on", true],
+      ["Page titles + Google indexing", true],
+      ["No broken links or dummy text", true]
+    ],
+    "icon": "rocket",
+    "chip2": "Ready to go live",
+    "chip2_sub": "check first, launch once"
+  },
+  "caption": "A new website is exciting, but launching it in a hurry can quietly cost you enquiries. A short check before going live catches the small problems customers notice first.\n\nHere is a simple launch checklist:\n\n✅ Test every contact form, call button and WhatsApp link yourself\n✅ Open the site on a phone and check text, buttons and menus\n✅ Make sure HTTPS is active so browsers show the padlock\n✅ Give each page a clear title and description, and remove any \"noindex\" setting so Google can find the site\n✅ Click through every page to catch broken links, sample text and placeholder images\n✅ Check that your business name, address and contact details match your Google Business Profile\n✅ Set up basic analytics so you can see visits and enquiries from day one\n\nOne tip: ask a friend who has never seen the site to find your contact details and send an enquiry. If they get stuck, a customer will too.\n\nThe Monk Media is a digital marketing agency in Sonipat that designs and launches websites built to be found on Google and easy to use.\n\n👉 Click \"Learn more\" to see our website design services."
+}
