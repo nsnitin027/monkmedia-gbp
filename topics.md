@@ -13,7 +13,7 @@
 - Google Business Profile posts and photos keep your listing active (maps) [done 2026-12-20]
 - Local keywords: "service + Sonipat" pages (serp) [done 2026-12-21]
 - Website launch checklist before going live (checklist) [done 2026-12-22]
-- Call-only and call-extension ads for service businesses (ads)
+- Call-only and call-extension ads for service businesses (ads) [done 2026-12-23]
 - WhatsApp click-to-chat buttons on your website (website)
 - NAP consistency: same name, address, phone everywhere online (checklist)
 - Ranking in the Google Maps top 3 (maps)

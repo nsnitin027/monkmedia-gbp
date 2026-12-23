@@ -15,3 +15,4 @@
 | 2026-12-20 | Google Business Profile posts and photos keep your listing active | maps | 6b276314544619e160e40897 |
 | 2026-12-21 | Local keywords: "service + Sonipat" pages | serp | 6b28b4881ade8fa540e84933 |
 | 2026-12-22 | Website launch checklist before going live | checklist | 6b2a0755b73269c56622fa09 |
+| 2026-12-23 | Call-only and call-extension ads for service businesses | ads | 6b2b5798a30292cd834c9fb0 |
