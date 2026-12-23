@@ -1,0 +1,112 @@
+{
+ "date": "2026-12-23",
+ "slot": "pm",
+ "day": 4,
+ "topic": "Google Maps pe na dikhna",
+ "style": "paper",
+ "bpm": 96,
+ "scene_pad": 0.6,
+ "end_hold": 1.8,
+ "chapters": ["HOOK", "SAWAAL", "SACH", "3 KAAM", "BATAO", "AUDIT"],
+ "scenes": [
+  {
+   "type": "search",
+   "ch": 0,
+   "title": ["Near me pe ", "dikhte ho?"],
+   "wm": "MAPS",
+   "query": "dukaan near me",
+   "results": [
+    ["Padosi ki Dukaan - 4.6 stars, open now", "maps.google.com"],
+    ["Doosri Dukaan - 4.4 stars, 300 m", "maps.google.com"]
+   ],
+   "highlight": 0,
+   "stamp": "AAP GAYAB",
+   "stamp_kind": "bad",
+   "stamp_line": 1,
+   "stamp_at": 0.8,
+   "voice": [
+    "क्या कोई आपके इलाके में, near me search करता है, और आप दिखते ही नहीं?",
+    "तो वो ग्राहक, सीधा आपके पड़ोसी के पास जाता है।"
+   ],
+   "art": [{"e": "1f937-1f3fe-200d-2640-fe0f", "x": 170, "y": 1365, "s": 210, "line": 1, "at": 0.5}]
+  },
+  {
+   "type": "checklist",
+   "ch": 1,
+   "title": ["Google profile ", "adhoori?"],
+   "wm": "ADHOORI",
+   "app": "google / aapki-profile",
+   "rows": [["Photos", false], ["Timing", false], ["Nayi post", false]],
+   "step": 0.9,
+   "start": 2.6,
+   "stamp": "ADHOORI PROFILE",
+   "stamp_kind": "bad",
+   "stamp_line": 1,
+   "stamp_at": 1.6,
+   "voice": [
+    "क्या आपकी Google profile, अधूरी पड़ी है?",
+    "ना photos, ना timing, ना कोई नई post?"
+   ]
+  },
+  {
+   "type": "compare",
+   "ch": 2,
+   "dark": true,
+   "title": ["Google Maps = ", "local bazaar"],
+   "wm": "BAZAAR",
+   "left": ["ADHOORI PROFILE", ["Na photo, na timing", "Peeche reh jaati hai"]],
+   "right": ["POORI + ACTIVE", ["Har jaankari bhari", "Wahi aage aati hai"]],
+   "stamp": "ACTIVE = AAGE",
+   "stamp_kind": "good",
+   "stamp_line": 1,
+   "stamp_at": 1.2,
+   "voice": [
+    "सच ये है, कि Google Maps आज, सबसे बड़ा local बाज़ार है।",
+    "और वहाँ, जो पूरा और active दिखता है, वही आगे आता है।"
+   ]
+  },
+  {
+   "type": "checklist",
+   "ch": 3,
+   "dark": true,
+   "title": ["Maps pe aao, ", "3 kaam"],
+   "wm": "PROFILE",
+   "app": "checklist / google-profile",
+   "rows": [
+    "Category, timing, services bharo",
+    "Har hafte nayi photo ya post",
+    "Profile mein website ka link"
+   ],
+   "step": 3.6,
+   "start": 0.4,
+   "stamp": "PROFILE POORI",
+   "stamp_kind": "good",
+   "stamp_line": 2,
+   "stamp_at": 1.4,
+   "voice": [
+    "पहला, Google profile में हर जानकारी भरो, category, timing, और services।",
+    "दूसरा, हर हफ्ते नई photo या post डालो।",
+    "तीसरा, profile से अपनी website का link जोड़ो।"
+   ],
+   "art": [{"e": "1f468-1f3fc-200d-1f4bb", "x": 165, "y": 1365, "s": 210, "line": 2, "at": 0.6}]
+  },
+  {
+   "type": "comment",
+   "ch": 4,
+   "title": ["Aap kis number ", "pe ho?"],
+   "wm": "BATAO",
+   "ask": "Near me search pe aap kahan aate ho?",
+   "comments": [["sharma_sweets_", "Upar"], ["neha.salon", "Neeche"], ["rk_hardware", "Dikhte hi nahi"]],
+   "stamp": "COMMENT KARO",
+   "voice": [
+    "अब बताओ, near me search करने पे, आप कौन से नंबर पे आते हो?",
+    "Comment में लिखो, ऊपर, नीचे, या दिखते ही नहीं।"
+   ]
+  },
+  {
+   "type": "cta",
+   "ch": 5,
+   "voice": ["और अगर free SEO audit चाहिए, तो comment करो AUDIT, या हमें DM करो।"]
+  }
+ ]
+}
