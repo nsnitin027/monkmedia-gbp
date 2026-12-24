@@ -1,0 +1,110 @@
+{
+ "date": "2026-12-24",
+ "slot": "pm",
+ "day": 5,
+ "topic": "Reviews ka asar",
+ "style": "paper",
+ "bpm": 96,
+ "scene_pad": 0.6,
+ "end_hold": 1.8,
+ "chapters": ["HOOK", "SAWAAL", "SACH", "3 KAAM", "BATAO", "AUDIT"],
+ "scenes": [
+  {
+   "type": "chat",
+   "ch": 0,
+   "title": ["Pehle reviews, ", "phir kharidari"],
+   "wm": "REVIEWS",
+   "app": "whatsapp / grahak",
+   "msgs": [
+    {"text": "Aapke Google reviews padhe", "time": "8:12 pm", "at": 0.5},
+    {"text": "Isliye aapko message kiya", "time": "8:12 pm", "line": 1, "at": 0.3},
+    {"text": "Kal aa sakta hoon?", "time": "8:13 pm", "line": 1, "at": 1.4}
+   ],
+   "stamp": "GRAHAK BHI PADHTA HAI",
+   "stamp_kind": "tag",
+   "stamp_line": 1,
+   "stamp_at": 1.8,
+   "voice": [
+    "क्या आप भी, कुछ खरीदने से पहले, reviews पढ़ते हो?",
+    "तो सोचो, आपके ग्राहक भी यही करते हैं।"
+   ],
+   "art": [{"e": "1f9d1-1f3fe-200d-1f4bc", "x": 170, "y": 1370, "s": 200, "line": 0, "at": 0.8}]
+  },
+  {
+   "type": "checklist",
+   "ch": 1,
+   "title": ["Reviews ", "kam hain?"],
+   "wm": "KAM",
+   "app": "google / aapke-reviews",
+   "rows": [["Bas gine chune reviews", false], ["Gusse wala review, jawab nahi", false]],
+   "step": 2.4,
+   "start": 1.0,
+   "stamp": "BINA JAWAB",
+   "stamp_kind": "bad",
+   "stamp_line": 1,
+   "stamp_at": 1.6,
+   "voice": [
+    "क्या आपके Google पे, बस गिने चुने reviews हैं?",
+    "और किसी गुस्से वाले review का, जवाब ही नहीं दिया?"
+   ]
+  },
+  {
+   "type": "stat",
+   "ch": 2,
+   "dark": true,
+   "title": ["Review = ", "online salah"],
+   "wm": "BHAROSA",
+   "num": "42%",
+   "ring": 42,
+   "label": ["log online reviews pe utna hi bharosa", "karte hain jitna kisi ki salah pe", "(US consumers survey)"],
+   "source": "BrightLocal, 2025",
+   "voice": [
+    "सच ये है, कि reviews आज, मुँह की बात का online रूप हैं।",
+    "अच्छे reviews, ग्राहक का डर कम कर देते हैं।"
+   ]
+  },
+  {
+   "type": "checklist",
+   "ch": 3,
+   "dark": true,
+   "title": ["Reviews badhao, ", "3 kaam"],
+   "wm": "REPLY",
+   "app": "checklist / reviews",
+   "rows": [
+    "Khush grahak se review maango, link bhejo",
+    "Har review ka jawab do, achha ya bura",
+    "Achhe reviews website pe dikhao"
+   ],
+   "step": 3.6,
+   "start": 0.4,
+   "stamp": "REVIEW = BHAROSA",
+   "stamp_kind": "good",
+   "stamp_line": 2,
+   "stamp_at": 1.4,
+   "voice": [
+    "पहला, हर खुश ग्राहक से, प्यार से review माँगो, link भेज के।",
+    "दूसरा, हर review का जवाब दो, अच्छा हो या बुरा।",
+    "तीसरा, अच्छे reviews को, अपनी website पे भी दिखाओ।"
+   ],
+   "art": [{"e": "1f469-1f3fc-200d-1f4bc", "x": 165, "y": 1370, "s": 200, "line": 2, "at": 0.6}]
+  },
+  {
+   "type": "comment",
+   "ch": 4,
+   "title": ["Aakhri jawab ", "kab diya?"],
+   "wm": "BATAO",
+   "ask": "Aakhri review ka jawab kab diya?",
+   "comments": [["sharma_sweets_", "Aaj"], ["neha.salon", "Is hafte"], ["rk_hardware", "Yaad nahi"]],
+   "stamp": "COMMENT KARO",
+   "voice": [
+    "अब बताओ, आपने आखिरी review का जवाब कब दिया था?",
+    "Comment में लिखो, आज, इस हफ्ते, या याद नहीं।"
+   ]
+  },
+  {
+   "type": "cta",
+   "ch": 5,
+   "voice": ["और अगर free SEO audit चाहिए, तो comment करो AUDIT, या हमें DM करो।"]
+  }
+ ]
+}
