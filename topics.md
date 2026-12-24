@@ -14,7 +14,7 @@
 - Local keywords: "service + Sonipat" pages (serp) [done 2026-12-21]
 - Website launch checklist before going live (checklist) [done 2026-12-22]
 - Call-only and call-extension ads for service businesses (ads) [done 2026-12-23]
-- WhatsApp click-to-chat buttons on your website (website)
+- WhatsApp click-to-chat buttons on your website (website) [done 2026-12-24]
 - NAP consistency: same name, address, phone everywhere online (checklist)
 - Ranking in the Google Maps top 3 (maps)
 - Blog content that answers customer questions (serp)
