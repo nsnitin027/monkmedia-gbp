@@ -15,7 +15,7 @@
 - Website launch checklist before going live (checklist) [done 2026-12-22]
 - Call-only and call-extension ads for service businesses (ads) [done 2026-12-23]
 - WhatsApp click-to-chat buttons on your website (website) [done 2026-12-24]
-- NAP consistency: same name, address, phone everywhere online (checklist)
+- NAP consistency: same name, address, phone everywhere online (checklist) [done 2026-12-25]
 - Ranking in the Google Maps top 3 (maps)
 - Blog content that answers customer questions (serp)
 - Retargeting ads: bring back visitors who didn't call (ads)
