@@ -1,0 +1,21 @@
+{
+  "tag": "NAP Check",
+  "headline": "Same name, address, phone <span>everywhere</span>",
+  "sub": "When your business details match across Google, your website and directories, customers and Google trust them more.",
+  "cta": "Check Your Listings →",
+  "layout": "checklist",
+  "visual": {
+    "title": "NAP consistency check",
+    "items": [
+      ["Google Business Profile", true],
+      ["Website contact + footer", true],
+      ["Facebook + Instagram pages", true],
+      ["Justdial + local directories", true],
+      ["Old address still online", false]
+    ],
+    "icon": "map-pin",
+    "chip2": "One business, one NAP",
+    "chip2_sub": "match it everywhere"
+  },
+  "caption": "NAP stands for Name, Address and Phone number. It sounds simple, but many local businesses have slightly different details on different websites without realising it.\n\nYour Google Business Profile might say one thing, your website footer another, and an old directory listing might still show the shop you moved out of years ago. That confuses customers, and it makes it harder for Google to be sure which details are correct.\n\nA quick NAP check:\n\n✅ Write down one exact version of your business name, address and phone number\n✅ Match your Google Business Profile to it first\n✅ Update your website contact page and footer\n✅ Check Facebook, Instagram, Justdial and other directories you are listed on\n✅ Fix or remove old listings with a previous address or number\n\nSmall differences count too, like \"Road\" vs \"Rd\" or a missing shop number. Pick one format and use it everywhere.\n\nThe Monk Media is a digital marketing agency in Sonipat that helps local businesses clean up their listings and set up their Google Business Profile properly for local search.\n\n👉 Click \"Learn more\" to see how we can help with local SEO."
+}
