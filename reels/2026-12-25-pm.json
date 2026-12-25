@@ -1,0 +1,109 @@
+{
+ "date": "2026-12-25",
+ "slot": "pm",
+ "day": 6,
+ "topic": "Sirf Instagram vs apni website",
+ "style": "paper",
+ "bpm": 96,
+ "scene_pad": 0.6,
+ "end_hold": 1.8,
+ "chapters": ["HOOK", "SAWAAL", "SACH", "3 KAAM", "BATAO", "AUDIT"],
+ "scenes": [
+  {
+   "type": "compose",
+   "ch": 0,
+   "title": ["Sab kuch ", "sirf Instagram pe?"],
+   "wm": "RISK",
+   "placeholder": "Account band ho gaya to...?",
+   "stamp": "KAL BAND HO GAYA TO?",
+   "stamp_kind": "bad",
+   "stamp_line": 1,
+   "stamp_at": 0.8,
+   "voice": [
+    "क्या आपका पूरा business, सिर्फ़ Instagram पे चलता है?",
+    "तो अगर कल account बंद हो गया, तो क्या होगा?"
+   ],
+   "art": [{"e": "1f937-1f3fe-200d-2642-fe0f", "x": 905, "y": 1330, "s": 220, "line": 0, "at": 0.6}]
+  },
+  {
+   "type": "chat",
+   "ch": 1,
+   "title": ["Roz wahi ", "sawaal?"],
+   "wm": "DM",
+   "app": "instagram / DM",
+   "msgs": [
+    {"text": "Rate kya hai?", "time": "7:41 pm", "at": 0.4},
+    {"text": "Shop kahan hai?", "time": "7:42 pm", "at": 1.6},
+    {"text": "Address bhejo please", "time": "7:44 pm", "line": 1, "at": 0.4}
+   ],
+   "stamp": "WAHI JAWAB, BAAR BAAR",
+   "stamp_kind": "tag",
+   "stamp_line": 1,
+   "stamp_at": 1.4,
+   "voice": [
+    "क्या ग्राहक बार बार, rate और address, DM में पूछते हैं?",
+    "और आप हर बार, वही जवाब type करते हो?"
+   ]
+  },
+  {
+   "type": "compare",
+   "ch": 2,
+   "dark": true,
+   "title": ["Kiraye ki dukaan vs ", "apni jagah"],
+   "wm": "APNI",
+   "left": ["SIRF INSTAGRAM", ["Kiraye ki dukaan", "Niyam kisi aur ke"]],
+   "right": ["APNI WEBSITE", ["Aapki apni jagah", "Control aapka"]],
+   "stamp": "DONO SAATH = SURAKSHIT",
+   "stamp_kind": "good",
+   "stamp_line": 1,
+   "stamp_at": 0.8,
+   "voice": [
+    "सच ये है, कि Instagram किराए की दुकान है, website आपकी अपनी जगह।",
+    "दोनों साथ हों, तभी business सुरक्षित है।"
+   ]
+  },
+  {
+   "type": "checklist",
+   "ch": 3,
+   "dark": true,
+   "title": ["Aaj se ", "3 kaam"],
+   "wm": "WEBSITE",
+   "app": "checklist / website",
+   "rows": [
+    "Instagram chalao, bio mein website link",
+    "Rate, services, address website pe likho",
+    "Enquiry form rakho, lead aapki apni"
+   ],
+   "step": 4.2,
+   "start": 0.4,
+   "stamp": "LEAD = AAPKI",
+   "stamp_kind": "good",
+   "stamp_line": 2,
+   "stamp_at": 1.6,
+   "voice": [
+    "पहला, Instagram चलाते रहो, पर bio में website का link डालो।",
+    "दूसरा, rate, services, और address, एक बार website पे लिख दो।",
+    "तीसरा, website पे enquiry form रखो, ताकि lead आपकी अपनी रहे।"
+   ],
+   "art": [{"e": "1f469-1f3fc-200d-1f4bc", "x": 165, "y": 1370, "s": 200, "line": 2, "at": 0.6}]
+  },
+  {
+   "type": "comment",
+   "ch": 4,
+   "title": ["Grahak kahan se ", "aate hain?"],
+   "wm": "BATAO",
+   "ask": "Sabse zyada grahak kahan se aate hain?",
+   "comments": [["aapki.dukaan_", "Instagram"], ["city_bakers.in", "Google"], ["style_point_", "Doston se"]],
+   "stamp": "COMMENT KARO",
+   "voice": [
+    "अब बताओ, आपका business कहाँ से ज़्यादा ग्राहक लाता है?",
+    "Comment में लिखो, Instagram, Google, या दोस्तों से।"
+   ]
+  },
+  {
+   "type": "cta",
+   "ch": 5,
+   "voice": ["और अगर free SEO audit चाहिए, तो comment करो AUDIT, या हमें DM करो।"]
+  }
+ ]
+}
