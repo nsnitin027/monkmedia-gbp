@@ -1,0 +1,110 @@
+{
+ "date": "2026-12-26",
+ "slot": "pm",
+ "day": 7,
+ "topic": "Call aur WhatsApp button",
+ "style": "paper",
+ "bpm": 96,
+ "scene_pad": 0.6,
+ "end_hold": 1.8,
+ "chapters": ["HOOK", "SAWAAL", "SACH", "3 BUTTON", "BATAO", "AUDIT"],
+ "scenes": [
+  {
+   "type": "search",
+   "ch": 0,
+   "title": ["Number ", "mila kya?"],
+   "wm": "CALL",
+   "query": "aapki dukaan contact number",
+   "results": [["Aapki Dukaan - number kahin nahi dikha", "aapkidukaan.in"], ["Doosri Dukaan - Call Now button", "doosridukaan.in"]],
+   "highlight": 0,
+   "stamp": "GRAHAK CHALA GAYA",
+   "stamp_kind": "bad",
+   "stamp_line": 1,
+   "stamp_at": 0.6,
+   "voice": [
+    "क्या ग्राहक आपकी website पे आता है, और number ढूंढता रह जाता है?",
+    "तो वो call नहीं करता, वो चला जाता है।"
+   ],
+   "art": [{"e": "1f937-1f3fe-200d-2642-fe0f", "x": 905, "y": 1365, "s": 210, "line": 1, "at": 0.3}]
+  },
+  {
+   "type": "chat",
+   "ch": 1,
+   "dark": true,
+   "title": ["Number ", "chhupa hai?"],
+   "wm": "FOOTER",
+   "app": "website / contact",
+   "msgs": [
+    {"text": "Number sabse neeche footer mein...", "time": "scroll", "at": 0.4},
+    {"text": "Photo mein likha, copy nahi hota", "time": "image", "line": 1, "at": 0.3}
+   ],
+   "stamp": "COPY NAHI HOTA",
+   "stamp_kind": "bad",
+   "stamp_line": 1,
+   "stamp_at": 1.2,
+   "voice": [
+    "क्या आपका number, page के सबसे नीचे छुपा है?",
+    "या ऐसी photo में लिखा है, जिसे copy ही नहीं कर सकते?"
+   ]
+  },
+  {
+   "type": "compare",
+   "ch": 2,
+   "title": ["Kam socho, ", "jaldi call"],
+   "wm": "BUTTON",
+   "left": ["NUMBER DHOONDHO", ["Scroll, zoom, type", "Grahak thak gaya"]],
+   "right": ["EK BUTTON", ["Ek tap = call", "Grahak turant baat"]],
+   "stamp": "CHHOTA BUTTON, BADA FARAK",
+   "stamp_kind": "good",
+   "stamp_line": 1,
+   "stamp_at": 0.8,
+   "voice": [
+    "सच ये है, कि ग्राहक को जितना कम सोचना पड़े, उतनी जल्दी call आती है।",
+    "एक छोटा सा button, बड़ा फर्क डालता है।"
+   ]
+  },
+  {
+   "type": "checklist",
+   "ch": 3,
+   "dark": true,
+   "title": ["Website pe ", "3 button"],
+   "wm": "WHATSAPP",
+   "app": "checklist / website",
+   "rows": [
+    "Har page pe upar Call button",
+    "Neeche kone mein WhatsApp button, hamesha dikhe",
+    "Pehle se likha message: \"Rate bataiye\""
+   ],
+   "step": 3.6,
+   "start": 0.4,
+   "stamp": "EK TAP = ENQUIRY",
+   "stamp_kind": "good",
+   "stamp_line": 2,
+   "stamp_at": 1.4,
+   "voice": [
+    "पहला, हर page पे ऊपर, call का button रखो।",
+    "दूसरा, नीचे कोने में, WhatsApp का button रखो, जो हमेशा दिखे।",
+    "तीसरा, WhatsApp पे पहले से लिखा message रखो, जैसे rate बताइए।"
+   ],
+   "art": [{"e": "1f469-1f3fc-200d-1f4bc", "x": 165, "y": 1370, "s": 200, "line": 2, "at": 0.6}]
+  },
+  {
+   "type": "comment",
+   "ch": 4,
+   "title": ["Call button ", "hai?"],
+   "wm": "BATAO",
+   "ask": "Aapki website pe call button hai?",
+   "comments": [["aapki.dukaan_", "Haan"], ["city_bakers.in", "Nahi"], ["style_point_", "Pata nahi"]],
+   "stamp": "COMMENT KARO",
+   "voice": [
+    "अब बताओ, आपकी website पे call button है?",
+    "Comment में लिखो, हाँ, नहीं, या पता नहीं।"
+   ]
+  },
+  {
+   "type": "cta",
+   "ch": 5,
+   "voice": ["और अगर free SEO audit चाहिए, तो comment करो AUDIT, या हमें DM करो।"]
+  }
+ ]
+}
