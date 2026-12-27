@@ -19,3 +19,4 @@
 | 2026-12-24 | WhatsApp click-to-chat buttons on your website | website | 6b2ca917f4651c6202d6db8d |
 | 2026-12-25 | NAP consistency: same name, address, phone everywhere online | checklist | 6b2dfbc12b0a871074ae907b |
 | 2026-12-26 | Ranking in the Google Maps top 3 | maps | 6b2f4c0b6a8dfd2bf7129631 |
+| 2026-12-27 | Blog content that answers customer questions | serp | 6b309d8d6a8dfd2bf789dd0e |

@@ -17,7 +17,7 @@
 - WhatsApp click-to-chat buttons on your website (website) [done 2026-12-24]
 - NAP consistency: same name, address, phone everywhere online (checklist) [done 2026-12-25]
 - Ranking in the Google Maps top 3 (maps) [done 2026-12-26]
-- Blog content that answers customer questions (serp)
+- Blog content that answers customer questions (serp) [done 2026-12-27]
 - Retargeting ads: bring back visitors who didn't call (ads)
 - Landing pages that convert ad clicks into enquiries (website)
 - Google Business Profile categories and services set up right (checklist)
