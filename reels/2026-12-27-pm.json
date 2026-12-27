@@ -1,0 +1,205 @@
+{
+ "date": "2026-12-27",
+ "slot": "pm",
+ "day": 8,
+ "topic": "Competitor online aage",
+ "style": "paper",
+ "bpm": 96,
+ "scene_pad": 0.6,
+ "end_hold": 1.8,
+ "chapters": [
+  "HOOK",
+  "SAWAAL",
+  "SACH",
+  "3 KADAM",
+  "BATAO",
+  "AUDIT"
+ ],
+ "scenes": [
+  {
+   "type": "chat",
+   "ch": 0,
+   "dark": true,
+   "title": [
+    "Kaam accha, ",
+    "grahak gaya?"
+   ],
+   "wm": "COMPETITOR",
+   "app": "whatsapp / grahak",
+   "msgs": [
+    {
+     "text": "Aapka kaam accha suna tha...",
+     "time": "7:40 pm",
+     "at": 0.5
+    },
+    {
+     "text": "Par Google pe doosri dukaan pehle dikhi",
+     "time": "7:41 pm",
+     "line": 1,
+     "at": 0.2
+    },
+    {
+     "text": "Wahin se le liya",
+     "time": "7:41 pm",
+     "line": 1,
+     "at": 1.2
+    }
+   ],
+   "stamp": "ONLINE PEECHHE",
+   "stamp_kind": "bad",
+   "stamp_line": 1,
+   "stamp_at": 1.8,
+   "voice": [
+    "क्या आपका काम अच्छा है, फिर भी ग्राहक competitor के पास जाता है?",
+    "शायद वो online, आपसे आगे खड़ा है।"
+   ]
+  },
+  {
+   "type": "search",
+   "ch": 1,
+   "title": [
+    "Upar kaun ",
+    "dikhta hai?"
+   ],
+   "wm": "SEARCH",
+   "query": "aapka kaam + aapka shehar",
+   "results": [
+    [
+     "Doosri Dukaan - photos, 4.6 stars, website",
+     "doosridukaan.in"
+    ],
+    [
+     "Teesri Dukaan - services page",
+     "teesridukaan.in"
+    ],
+    [
+     "Aapki Dukaan - page 2 pe",
+     "—"
+    ]
+   ],
+   "highlight": 2,
+   "stamp": "AAP YA WOH?",
+   "stamp_kind": "tag",
+   "stamp_line": 1,
+   "stamp_at": 0.6,
+   "voice": [
+    "क्या आपने कभी, अपना काम और शहर, Google पे search किया है?",
+    "ऊपर कौन दिखता है, आप या वो?"
+   ],
+   "art": [
+    {
+     "e": "1f937-1f3fe-200d-2642-fe0f",
+     "x": 905,
+     "y": 1365,
+     "s": 210,
+     "line": 1,
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "ch": 2,
+   "title": [
+    "Pehle dikha, ",
+    "wahi chuna"
+   ],
+   "wm": "UPAR",
+   "left": [
+    "SABSE ACCHA",
+    [
+     "Google pe neeche",
+     "Grahak tak pahuncha hi nahi"
+    ]
+   ],
+   "right": [
+    "SABSE PEHLE DIKHA",
+    [
+     "Google pe upar",
+     "Grahak ne usi ko chuna"
+    ]
+   ],
+   "stamp": "ONLINE = KAAM JITNA ZAROORI",
+   "stamp_kind": "good",
+   "stamp_line": 1,
+   "stamp_at": 0.8,
+   "voice": [
+    "सच ये है, कि ग्राहक सबसे अच्छे को नहीं, सबसे पहले दिखने वाले को चुनता है।",
+    "Online आगे होना, आज काम जितना ही ज़रूरी है।"
+   ]
+  },
+  {
+   "type": "checklist",
+   "ch": 3,
+   "dark": true,
+   "title": [
+    "Competitor se ",
+    "seekho"
+   ],
+   "wm": "CHECK",
+   "app": "checklist / competitor",
+   "rows": [
+    "Upar wale ki website + Google profile dekho",
+    "Unke paas kya hai: photos, reviews, services page",
+    "Wahi kami aaj se bharo"
+   ],
+   "step": 3.6,
+   "start": 0.4,
+   "stamp": "AAJ SE SHURU",
+   "stamp_kind": "good",
+   "stamp_line": 2,
+   "stamp_at": 1.0,
+   "voice": [
+    "पहला, ऊपर वाले competitor की website और profile ध्यान से देखो।",
+    "दूसरा, देखो उनके पास क्या है, जो आपके पास नहीं, photos, reviews, या services page।",
+    "तीसरा, वही कमी, आज से भरनी शुरू करो।"
+   ],
+   "art": [
+    {
+     "e": "1f469-1f3fc-200d-1f4bc",
+     "x": 165,
+     "y": 1370,
+     "s": 200,
+     "line": 2,
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "type": "comment",
+   "ch": 4,
+   "title": [
+    "Competitor ",
+    "aage hai?"
+   ],
+   "wm": "BATAO",
+   "ask": "Google pe competitor aapse aage hai?",
+   "comments": [
+    [
+     "aapki.dukaan_",
+     "Haan"
+    ],
+    [
+     "city_bakers.in",
+     "Nahi"
+    ],
+    [
+     "style_point_",
+     "Kabhi dekha nahi"
+    ]
+   ],
+   "stamp": "COMMENT KARO",
+   "voice": [
+    "अब बताओ, Google पे आपका competitor, आपसे आगे है?",
+    "Comment में लिखो, हाँ, नहीं, या कभी देखा नहीं।"
+   ]
+  },
+  {
+   "type": "cta",
+   "ch": 5,
+   "voice": [
+    "और अगर free SEO audit चाहिए, तो comment करो AUDIT, या हमें DM करो।"
+   ]
+  }
+ ]
+}
