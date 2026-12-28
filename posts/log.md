@@ -20,3 +20,4 @@
 | 2026-12-25 | NAP consistency: same name, address, phone everywhere online | checklist | 6b2dfbc12b0a871074ae907b |
 | 2026-12-26 | Ranking in the Google Maps top 3 | maps | 6b2f4c0b6a8dfd2bf7129631 |
 | 2026-12-27 | Blog content that answers customer questions | serp | 6b309d8d6a8dfd2bf789dd0e |
+| 2026-12-28 | Retargeting ads: bring back visitors who didn't call | ads | 6b31ef237b4f623d92c5810d |
