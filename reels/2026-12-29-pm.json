@@ -1,0 +1,220 @@
+{
+ "date": "2026-12-29",
+ "slot": "pm",
+ "day": 10,
+ "topic": "FAQ page ka fayda",
+ "style": "paper",
+ "bpm": 96,
+ "scene_pad": 0.6,
+ "end_hold": 1.8,
+ "chapters": [
+  "HOOK",
+  "SAWAAL",
+  "SACH",
+  "01 · 02",
+  "03",
+  "BATAO",
+  "AUDIT"
+ ],
+ "scenes": [
+  {
+   "type": "chat",
+   "ch": 0,
+   "dark": true,
+   "title": [
+    "Roz wahi ",
+    "sawaal?"
+   ],
+   "wm": "SAWAAL",
+   "app": "whatsapp / grahak",
+   "msgs": [
+    {
+     "text": "Rate kya hai?",
+     "time": "10:02",
+     "line": 1,
+     "at": 0.2
+    },
+    {
+     "text": "Delivery hai kya?",
+     "time": "10:05",
+     "line": 1,
+     "at": 1.1
+    },
+    {
+     "text": "Kitna time lagega?",
+     "time": "10:09",
+     "line": 1,
+     "at": 2.1
+    }
+   ],
+   "stamp": "THAK GAYE?",
+   "stamp_kind": "bad",
+   "stamp_line": 0,
+   "stamp_at": 0.6,
+   "voice": [
+    "क्या आप दिन भर, एक ही सवाल का जवाब देते देते थक जाते हो?",
+    "Rate क्या है, delivery है क्या, कितना टाइम लगेगा?"
+   ]
+  },
+  {
+   "type": "compare",
+   "ch": 1,
+   "title": [
+    "Jawab late, ",
+    "grahak gaya"
+   ],
+   "wm": "TIME",
+   "left": [
+    "ABHI",
+    [
+     "Kaam chhod ke jawab",
+     "Late jawab = grahak gaya"
+    ]
+   ],
+   "right": [
+    "FAQ PAGE",
+    [
+     "Jawab pehle se ready",
+     "Grahak ruk jaata hai"
+    ]
+   ],
+   "stamp": "TIME BACHAO",
+   "stamp_kind": "good",
+   "stamp_line": 1,
+   "stamp_at": 0.8,
+   "voice": [
+    "क्या ये सवाल, आपका काम का टाइम खा जाते हैं?",
+    "और जवाब late हो, तो ग्राहक कहीं और चला जाता है?"
+   ],
+   "art": [
+    {
+     "e": "1f937-1f3fc-200d-2642-fe0f",
+     "x": 905,
+     "y": 1365,
+     "s": 210,
+     "line": 0,
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "type": "notes",
+   "ch": 2,
+   "dark": true,
+   "title": [
+    "Sawaal = ",
+    "kaam ka page"
+   ],
+   "wm": "FAQ",
+   "app": "website / faq",
+   "lines": [
+    "Rate kya hai?  > jawab ready",
+    "Delivery hai?  > jawab ready",
+    "Kitna time?  > jawab ready"
+   ],
+   "stamp": "24 GHANTE JAWAB",
+   "voice": [
+    "सच ये है, कि ये सवाल, आपकी website के सबसे काम के page बन सकते हैं।",
+    "एक FAQ page, चौबीस घंटे, आपकी जगह जवाब देता है।"
+   ]
+  },
+  {
+   "type": "checklist",
+   "ch": 3,
+   "title": [
+    "FAQ page, ",
+    "aise banao"
+   ],
+   "wm": "CHECK",
+   "app": "checklist / faq-page",
+   "rows": [
+    "1 hafta: grahak ke saare sawaal likho",
+    "Har sawaal: seedha, chhota jawab"
+   ],
+   "step": 3.6,
+   "start": 0.4,
+   "stamp": "WEBSITE PE DAALO",
+   "stamp_kind": "good",
+   "stamp_line": 1,
+   "stamp_at": 1.0,
+   "voice": [
+    "पहला, एक हफ्ते तक, ग्राहकों के सारे सवाल लिख लो।",
+    "दूसरा, हर सवाल का, सीधा और छोटा जवाब, website पे डालो।"
+   ],
+   "art": [
+    {
+     "e": "1f469-1f3fe-200d-1f4bc",
+     "x": 165,
+     "y": 1370,
+     "s": 200,
+     "line": 1,
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "type": "search",
+   "ch": 4,
+   "title": [
+    "Google pe ",
+    "bhi dikho"
+   ],
+   "wm": "GOOGLE",
+   "query": "delivery hai kya? aas paas ki dukaan",
+   "results": [
+    [
+     "Aapki Dukaan - FAQ: rate, delivery, time",
+     "aapkidukaan.in/faq"
+    ],
+    [
+     "Doosri Dukaan - Home",
+     "doosridukaan.in"
+    ]
+   ],
+   "highlight": 0,
+   "stamp": "SAWAAL = SEARCH",
+   "stamp_kind": "tag",
+   "stamp_line": 0,
+   "stamp_at": 1.2,
+   "voice": [
+    "तीसरा, यही सवाल, Google पे भी search होते हैं, तो आप वहाँ भी दिखोगे।"
+   ]
+  },
+  {
+   "type": "comment",
+   "ch": 5,
+   "title": [
+    "Sabse zyada ",
+    "kaunsa sawaal?"
+   ],
+   "wm": "BATAO",
+   "ask": "Grahak sabse zyada kya poochta hai?",
+   "comments": [
+    [
+     "aapki.dukaan_",
+     "Rate kya hai?"
+    ],
+    [
+     "city_bakers.in",
+     "Delivery hai?"
+    ],
+    [
+     "style_point_",
+     "Kab tak milega?"
+    ]
+   ],
+   "stamp": "BAS EK SAWAAL",
+   "voice": [
+    "अब बताओ, ग्राहक आपसे सबसे ज़्यादा, कौन सा सवाल पूछता है?",
+    "Comment में लिखो, बस एक सवाल।"
+   ]
+  },
+  {
+   "type": "cta",
+   "ch": 6,
+   "voice": [
+    "और अगर free SEO audit चाहिए, तो comment करो AUDIT, या हमें DM करो।"
+   ]
+  }
+ ]
+}

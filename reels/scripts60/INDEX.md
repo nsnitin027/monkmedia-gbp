@@ -13,7 +13,7 @@ MP3 files go to `reels/audio/days/dayNN.mp3`. Status: script → voice → sched
 | 07 | 26 Dec 2026 | Call aur WhatsApp button | script |
 | 08 | 27 Dec 2026 | Competitor online aage | script |
 | 09 | 28 Dec 2026 | AI search mein naam | script |
-| 10 | 29 Dec 2026 | FAQ page ka fayda | script |
+| 10 | 29 Dec 2026 | FAQ page ka fayda | spec ready (2026-12-29-pm.json), waiting for MP3 |
 | 11 | 30 Dec 2026 | Ads ka paisa aur website | script |
 | 12 | 31 Dec 2026 | Purani design wali website | script |
 | 13 | 01 Jan 2027 | Website = 24 ghante ka salesman | script |
