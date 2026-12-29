@@ -19,7 +19,7 @@
 - Ranking in the Google Maps top 3 (maps) [done 2026-12-26]
 - Blog content that answers customer questions (serp) [done 2026-12-27]
 - Retargeting ads: bring back visitors who didn't call (ads) [done 2026-12-28]
-- Landing pages that convert ad clicks into enquiries (website)
+- Landing pages that convert ad clicks into enquiries (website) [done 2026-12-29]
 - Google Business Profile categories and services set up right (checklist)
 - Schema markup helps Google and AI understand your business (serp)
 - Q&A and review replies on your Google profile (maps)
